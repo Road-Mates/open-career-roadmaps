@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://roadmates.co/?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps"><img src="docs/assets/mark.png" width="64" alt="Road Mates"></a>
+  <a href="https://roadmates.co/?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps"><img src="docs/assets/mark.png" width="88" alt="Road Mates"></a>
 </p>
 
 <h1 align="center">Open Career Roadmaps</h1>
@@ -12,7 +12,7 @@
   <a href="#the-roadmaps"><img src="https://img.shields.io/badge/phases-1%2C026-b8975a?style=flat-square" alt="1,026 phases"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/content-CC%20BY%204.0-3e5c6b?style=flat-square" alt="Content: CC BY 4.0"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-2ea043?style=flat-square" alt="PRs welcome"></a>
-  <a href="https://roadmates.co/?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps"><img src="https://img.shields.io/badge/built%20by-Road%20Mates-0d0b09?style=flat-square" alt="Built by Road Mates"></a>
+  <a href="https://roadmates.co/?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps"><img src="https://img.shields.io/badge/built%20by-Road%20Mates-c0392b?style=flat-square" alt="Built by Road Mates"></a>
 </p>
 
 <p align="center"><b>175 careers, 1,026 phases.</b> For every phase: what you do, how long it typically takes, and the proof that shows it's done.</p>
