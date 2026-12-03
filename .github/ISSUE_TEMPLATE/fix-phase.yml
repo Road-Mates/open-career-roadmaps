@@ -1,0 +1,42 @@
+name: Fix a phase
+description: A phase that's wrong, out of date, out of order, or missing.
+title: "Fix a phase: "
+labels: ["fix-phase"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Phases are exported from Road Mates, so we fix them at the source and the next export brings the fix here. Please don't edit the generated part of a road file.
+  - type: input
+    id: road
+    attributes:
+      label: Road
+      description: The road's slug or link, e.g. `data-scientist`.
+    validations:
+      required: true
+  - type: input
+    id: phase
+    attributes:
+      label: Phase
+      description: Which phase (number or name). Leave empty if a phase is missing.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong
+      options:
+        - The duration is off
+        - The "done when" proof is wrong or too weak
+        - The phase is out of order
+        - A phase is missing
+        - A phase should not be there
+        - A resource is broken or not free
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What it should say, and why
+      description: Your experience counts. Links to sources help.
+    validations:
+      required: true

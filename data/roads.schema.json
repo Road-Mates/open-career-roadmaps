@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/road-mates/open-career-roadmaps/blob/main/data/roads.schema.json",
+  "title": "Open Career Roadmaps",
+  "description": "Phase-by-phase career roadmaps exported from Road Mates (https://roadmates.co). Content licensed CC BY 4.0: credit Road Mates with a link to https://roadmates.co.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "name", "license", "attribution", "source", "categories", "roads"],
+  "properties": {
+    "$schema": { "const": "./roads.schema.json" },
+    "name": { "const": "Open Career Roadmaps" },
+    "license": { "const": "CC-BY-4.0" },
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "url"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "url": { "const": "https://roadmates.co" }
+      }
+    },
+    "source": { "const": "https://roadmates.co/roadmaps" },
+    "categories": {
+      "description": "The categories in display order (the order of the All roadmaps page on roadmates.co).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slug", "label", "roads"],
+        "properties": {
+          "slug": { "$ref": "#/$defs/slug" },
+          "label": { "type": "string", "minLength": 1 },
+          "roads": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "roads": {
+      "description": "Every road, sorted by category order, then title, then slug.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/road" }
+    }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "road": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "title", "category", "summary", "url", "guide_url", "embed_url", "phases", "resources"],
+      "properties": {
+        "slug": { "$ref": "#/$defs/slug" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "category": { "$ref": "#/$defs/slug" },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "url": { "type": "string", "pattern": "^https://roadmates\\.co/roadmaps/[a-z0-9]+(-[a-z0-9]+)*$" },
+        "guide_url": {
+          "description": "The road's full \"how to become\" guide on roadmates.co, or null when it has none. The guide text is never copied here.",
+          "type": ["string", "null"],
+          "pattern": "^https://roadmates\\.co/roadmaps/[a-z0-9]+(-[a-z0-9]+)*/how-to-become$"
+        },
+        "embed_url": { "type": "string", "pattern": "^https://roadmates\\.co/roadmaps/[a-z0-9]+(-[a-z0-9]+)*/embed$" },
+        "phases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["position", "name", "duration", "done_when", "url"],
+            "properties": {
+              "position": { "type": "integer", "minimum": 1 },
+              "name": { "type": "string", "minLength": 1 },
+              "duration": { "description": "Typical duration, as written on roadmates.co.", "type": ["string", "null"] },
+              "done_when": { "description": "The proof that shows the phase is done.", "type": ["string", "null"] },
+              "url": { "type": "string", "pattern": "^https://roadmates\\.co/roadmaps/[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$" }
+            }
+          }
+        },
+        "resources": {
+          "description": "Up to 3 free, hand-picked resources from the road's phases.",
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "url", "type", "phase"],
+            "properties": {
+              "title": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "pattern": "^https?://" },
+              "type": { "type": ["string", "null"] },
+              "phase": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

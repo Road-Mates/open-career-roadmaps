@@ -1,0 +1,42 @@
+name: Suggest a sticking point
+description: Where people get stuck on a road, and what got them past it.
+title: "Sticking point: "
+labels: ["sticking-point"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! A sticking point is something you (or someone you coached) actually hit on this road. One or two sentences.
+  - type: input
+    id: road
+    attributes:
+      label: Road
+      description: The road's slug or link, e.g. `data-scientist` or https://roadmates.co/roadmaps/data-scientist
+    validations:
+      required: true
+  - type: input
+    id: phase
+    attributes:
+      label: Phase
+      description: Which phase it happens in (number or name).
+    validations:
+      required: true
+  - type: textarea
+    id: stuck
+    attributes:
+      label: What blocked you
+    validations:
+      required: true
+  - type: textarea
+    id: unstuck
+    attributes:
+      label: What got you past it
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: I agree my suggestion is published under CC BY 4.0.
+          required: true

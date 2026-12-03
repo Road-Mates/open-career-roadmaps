@@ -34,7 +34,19 @@ def main():
     if len(slugs) != len(set(slugs)):
         print("duplicate slugs in data/roads.json")
         return 1
-    key = [(r["category"]["order"], r["title"].lower(), r["slug"]) for r in data["roads"]]
+    order = {c["slug"]: i for i, c in enumerate(data["categories"])}
+    unknown = sorted({r["category"] for r in data["roads"]} - set(order))
+    if unknown:
+        print(f"roads use categories missing from the categories list: {unknown}")
+        return 1
+    counts = {}
+    for r in data["roads"]:
+        counts[r["category"]] = counts.get(r["category"], 0) + 1
+    wrong = [c["slug"] for c in data["categories"] if counts.get(c["slug"], 0) != c["roads"]]
+    if wrong:
+        print(f"category road counts do not match the roads: {wrong}")
+        return 1
+    key = [(order[r["category"]], r["title"].lower(), r["slug"]) for r in data["roads"]]
     if key != sorted(key):
         print("data/roads.json is not in its deterministic order (category order, title, slug)")
         return 1
