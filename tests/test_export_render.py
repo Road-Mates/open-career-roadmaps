@@ -269,5 +269,22 @@ class Render(unittest.TestCase):
             self.assertNotIn("nofollow", text)
 
 
+    def test_every_page_has_the_social_card(self):
+        files = render.plan(self.data)
+        pages = [t for p, t in files.items() if t and p.suffix == ".html"]
+        self.assertTrue(pages)
+        for text in pages:
+            self.assertIn('<meta property="og:image" content="https://road-mates.github.io/open-career-roadmaps/'
+                          'assets/social-card.png">', text)
+            self.assertIn('<meta name="twitter:card" content="summary_large_image">', text)
+
+    def test_badges_group_thousands(self):
+        road = self.data["roads"][0]
+        data = dict(self.data, roads=[dict(road, phases=road["phases"] * (1200 // len(road["phases"]) + 1))])
+        stats = render.readme_blocks(data)["stats"]
+        n = len(data["roads"][0]["phases"])
+        self.assertIn(f"badge/phases-{n // 1000}%2C{n % 1000:03d}-", stats)
+        self.assertIn(f'alt="{n:,} phases"', stats)
+
 if __name__ == "__main__":
     unittest.main()

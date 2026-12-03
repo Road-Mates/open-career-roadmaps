@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these roadmaps, please cite them as below and link to https://roadmates.co."
+type: dataset
+title: "Open Career Roadmaps"
+abstract: >-
+  Phase-by-phase roadmaps for 175 careers and goals (1,026 phases). Every phase
+  says what you do, how long it typically takes and the proof that shows it is
+  done, with hand-picked free resources. Exported from Road Mates.
+authors:
+  - name: "Road Mates"
+    website: "https://roadmates.co"
+    email: "hello@roadmates.co"
+repository-code: "https://github.com/road-mates/open-career-roadmaps"
+url: "https://road-mates.github.io/open-career-roadmaps/"
+license: CC-BY-4.0
+keywords:
+  - career roadmaps
+  - career change
+  - learning paths
+  - open data
+  - roadmap

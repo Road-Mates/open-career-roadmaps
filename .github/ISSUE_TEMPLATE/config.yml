@@ -3,3 +3,6 @@ contact_links:
   - name: Browse every roadmap on Road Mates
     url: https://roadmates.co/roadmaps?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps
     about: Every road with each phase on its own page, and the full "how to become" guides.
+  - name: Ask a question or show what you built
+    url: https://github.com/road-mates/open-career-roadmaps/discussions
+    about: Questions about a road, ideas, or something you made with the data.

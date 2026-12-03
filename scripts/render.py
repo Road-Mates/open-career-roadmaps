@@ -203,14 +203,15 @@ def has_contributions(text):
 def readme_blocks(data):
     roads, cats = data["roads"], data["categories"]
     n_phases = sum(len(r["phases"]) for r in roads)
+    thousands = lambda n: format(n, ",").replace(",", "%2C")  # noqa: E731  (a comma, URL-encoded for shields.io)
     badge = lambda label, msg, color: f"https://img.shields.io/badge/{label}-{msg}-{color}?style=flat-square"  # noqa: E731
     stats = "\n".join([
         '<p align="center">',
-        f'  <a href="#the-roadmaps"><img src="{badge("roadmaps", len(roads), "e8552d")}" alt="{len(roads)} roadmaps"></a>',
-        f'  <a href="#the-roadmaps"><img src="{badge("phases", n_phases, "b8975a")}" alt="{n_phases} phases"></a>',
+        f'  <a href="#the-roadmaps"><img src="{badge("roadmaps", thousands(len(roads)), "e8552d")}" alt="{len(roads):,} roadmaps"></a>',
+        f'  <a href="#the-roadmaps"><img src="{badge("phases", thousands(n_phases), "b8975a")}" alt="{n_phases:,} phases"></a>',
         f'  <a href="LICENSE"><img src="{badge("content", "CC%20BY%204.0", "3e5c6b")}" alt="Content: CC BY 4.0"></a>',
         f'  <a href="CONTRIBUTING.md"><img src="{badge("PRs", "welcome", "2ea043")}" alt="PRs welcome"></a>',
-        f'  <a href="{HOME_GITHUB}"><img src="{badge("built%20by", "Road%20Mates", "0d0b09")}" alt="Built by Road Mates"></a>',
+        f'  <a href="{HOME_GITHUB}"><img src="{badge("built%20by", "Road%20Mates", "c0392b")}" alt="Built by Road Mates"></a>',
         "</p>",
         "",
         f'<p align="center"><b>{len(roads)} careers, {n_phases:,} phases.</b> For every phase: what you do, how long it '
@@ -241,6 +242,11 @@ def page(title, description, body, rel_root="", canonical_path=""):
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{esc(PAGES_URL + canonical_path)}">
+<meta property="og:image" content="{PAGES_URL}assets/social-card.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Open Career Roadmaps: 175 careers, 1,026 phases, CC BY 4.0">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d0b09">
 <link rel="icon" href="{rel_root}assets/mark.png">
 <link rel="stylesheet" href="{rel_root}assets/site.css">
