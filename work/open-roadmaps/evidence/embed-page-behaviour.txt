@@ -1,16 +1,18 @@
-# Embed page behaviour at b31d243 (2026-12-03T06:04:51Z)
+# Embed page behaviour at 1ae90d1 (2026-12-03T06:09:22Z), fresh page loads
 
-## 1. A messy hash (#AI-Engineer%20) still selects the road
-select.value = ai-engineer   (fresh page load)
-iframe snippet starts: <iframe src="https://roadmates.co/roadmaps/ai-engineer/embed" title="AI Eng
+## 1. A messy hash (#AI-Engineer%20) selects the road
+select.value = ai-engineer
+iframe snippet: <iframe src="https://roadmates.co/roadmaps/ai-engineer/embed" title="AI Eng
 
 ## 2. Picking another road updates the hash, all three snippets and the preview
 hash = #registered-nurse
-card mentions: How to become a Registered Nurse
+card: How to become a Registered Nurse
 attribution: <p>Roadmap: <a href="https://roadmates.co/roadmaps/registered-nurse">Registered 
 preview src = https://roadmates.co/roadmaps/registered-nurse/embed
-copy buttons disabled? false,false,false
+copy buttons disabled = false,false,false
 
-## 3. embeds.json fails to load (served copy with the file removed)
+## 3. embeds.json fails to load (a served copy with the file removed), then the user picks a road
 iframe box: Couldn't load the embed code. Reload the page, or copy it from the road's page on GitHub.
-copy buttons disabled? true,true,true
+copy buttons disabled = true,true,true
+preview src = https://roadmates.co/roadmaps/registered-nurse/embed
+after picking data-scientist: preview src = https://roadmates.co/roadmaps/data-scientist/embed | box: Couldn't load the embed code. Reload the

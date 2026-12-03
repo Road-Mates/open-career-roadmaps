@@ -1,4 +1,4 @@
-# Export + verify transcript at ea4ae77 (2026-12-03T05:56:01Z)
+# Export + verify transcript at 1ae90d1 (2026-12-03T06:08:52Z)
 
 $ SUPABASE_URL=... SUPABASE_ANON_KEY=... python3 scripts/export.py --dry-run   # read-only, writes nothing
 175 roads in 12 categories, 1026 phases, 522 resources, 170 with a guide
@@ -23,14 +23,14 @@ $ (no credentials in env) python3 scripts/export.py --dry-run
 export failed: set SUPABASE_URL and SUPABASE_ANON_KEY (the public anon key) in the environment
 exit=1
 
-$ ./scripts/verify.sh
+$ ./scripts/verify.sh   (Python 3.12)
 
 ──  python syntax
   ok  python syntax
 
 ──  unit tests
 ----------------------------------------------------------------------
-Ran 19 tests in 0.126s
+Ran 24 tests in 0.235s
 
 OK
   ok  unit tests
@@ -40,7 +40,7 @@ data/roads.json valid: 175 roads
   ok  json schema
 
 ──  road links
-5895 roadmates.co road links, all to real slugs (175 roads known)
+5823 roadmates.co road links, all to real slugs (175 roads known)
   ok  road links
 
 ──  no secrets
@@ -51,5 +51,19 @@ no secrets found in tracked files
 191 generated files in sync with data/roads.json
   ok  generated files in sync
 
+VERIFY PASSED
+exit=0
+
+$ ./scripts/verify.sh   (Python 3.9 venv)
+  ok  python syntax
+----------------------------------------------------------------------
+Ran 24 tests in 0.287s
+
+OK
+  ok  unit tests
+  ok  json schema
+  ok  road links
+  ok  no secrets
+  ok  generated files in sync
 VERIFY PASSED
 exit=0
