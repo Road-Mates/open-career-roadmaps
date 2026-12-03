@@ -1,7 +1,7 @@
 name: Add a career
 description: Suggest a career or goal that has no roadmap yet.
 title: "Add a career: "
-labels: ["add-career"]
+labels: ["new-career"]
 body:
   - type: markdown
     attributes:

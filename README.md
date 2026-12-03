@@ -9,7 +9,7 @@
 <!-- BEGIN GENERATED:stats — generated from data/roads.json by scripts/render.py; edit outside these markers -->
 <p align="center">
   <a href="#the-roadmaps"><img src="https://img.shields.io/badge/roadmaps-175-e8552d?style=flat-square" alt="175 roadmaps"></a>
-  <a href="#the-roadmaps"><img src="https://img.shields.io/badge/phases-1026-b8975a?style=flat-square" alt="1026 phases"></a>
+  <a href="#the-roadmaps"><img src="https://img.shields.io/badge/phases-1%2C026-b8975a?style=flat-square" alt="1,026 phases"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/content-CC%20BY%204.0-3e5c6b?style=flat-square" alt="Content: CC BY 4.0"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-2ea043?style=flat-square" alt="PRs welcome"></a>
   <a href="https://roadmates.co/?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps"><img src="https://img.shields.io/badge/built%20by-Road%20Mates-0d0b09?style=flat-square" alt="Built by Road Mates"></a>
@@ -329,6 +329,9 @@ credit Road Mates **with a link to roadmates.co** ([how to credit](ATTRIBUTION.m
 
 Reusing a single road? Link that road's page instead (`https://roadmates.co/roadmaps/<slug>`); each road file's
 embed section has the code. The scripts and site code are under the [MIT License](LICENSE-CODE).
+
+Citing it in a paper or report? GitHub's **Cite this repository** button (from [`CITATION.cff`](CITATION.cff)) gives
+APA and BibTeX.
 
 ## How the data gets here
 
