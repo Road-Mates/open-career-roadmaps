@@ -25,7 +25,7 @@
 ## Go deeper on Road Mates
 
 - **[The full US Green Card Holder roadmap](https://roadmates.co/roadmaps/us-green-card-holder?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: every phase, what you do in it, and its resources. Join the road free and walk it with a coach.
-- **[How to become an US Green Card Holder](https://roadmates.co/roadmaps/us-green-card-holder/how-to-become?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: the full guide.
+- **[How to become a US Green Card Holder](https://roadmates.co/roadmaps/us-green-card-holder/how-to-become?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: the full guide.
 
 ## Put this roadmap on your site
 
@@ -43,7 +43,7 @@
 <summary>Link card (no iframe, for Medium, Substack and site builders that strip iframes)</summary>
 
 ```html
-<a href="https://roadmates.co/roadmaps/us-green-card-holder" style="display:block;max-width:560px;padding:18px 20px;border:1px solid #332c26;border-radius:14px;background:#0d0b09;color:#ece7df;text-decoration:none;font:15px/1.45 system-ui,sans-serif"><span style="display:block;font:600 11px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#e8552d">Career roadmap · 6 phases</span><strong style="display:block;font-size:19px;margin:8px 0 4px">How to become an US Green Card Holder</strong><span style="display:block;color:#9c9082">Choosing an Eligibility Pathway → … → Receiving and Maintaining Residency</span><span style="display:block;margin-top:10px;color:#d9b978">See the full roadmap on Road Mates →</span></a>
+<a href="https://roadmates.co/roadmaps/us-green-card-holder" style="display:block;max-width:560px;padding:18px 20px;border:1px solid #332c26;border-radius:14px;background:#0d0b09;color:#ece7df;text-decoration:none;font:15px/1.45 system-ui,sans-serif"><span style="display:block;font:600 11px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#e8552d">Career roadmap · 6 phases</span><strong style="display:block;font-size:19px;margin:8px 0 4px">How to become a US Green Card Holder</strong><span style="display:block;color:#9c9082">Choosing an Eligibility Pathway → … → Receiving and Maintaining Residency</span><span style="display:block;margin-top:10px;color:#d9b978">See the full roadmap on Road Mates →</span></a>
 ```
 
 </details>

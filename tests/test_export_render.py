@@ -65,6 +65,15 @@ class FakeReader:
         return self.tables[table]
 
 
+VALID_BODY = {
+    "opening": ["Intro."],
+    "sections": [{"key": "what", "heading": "What it is", "blocks": [{"kind": "paragraph", "text": "x", "items": []}]}],
+    "phases": [{"name": "Learning", "duration": "3 months", "blocks": [], "done_when": "A repo."}],
+    "faq": [{"question": "Q?", "answer": "A."}],
+    "sources": [{"title": "S", "publisher": "P", "url": "https://example.com"}],
+}
+
+
 def tables(road_on=True):
     res = lambda i, ph, t, kind: {"id": f"r{i}", "template_phase_id": ph, "title": t, "url": f"https://ex.com/{t}",  # noqa: E731
                                   "resource_type": kind, "created_at": f"2026-01-0{i}"}
@@ -85,7 +94,7 @@ def tables(road_on=True):
             res(4, "p1", "video", "video"), res(5, "p1", "fifth", "tool"),
             res(6, "p2", "tool", "tool"),
         ],
-        "road_articles": [{"template_id": "t1"}],
+        "road_articles": [{"template_id": "t1", "body": VALID_BODY}, {"template_id": "t2", "body": {"opening": "not a list"}}],
     }
 
 
@@ -116,9 +125,43 @@ class Build(unittest.TestCase):
         self.assertEqual(a, b)
 
 
+class ReviewFindings(unittest.TestCase):
+    def test_a_road_without_a_stored_slug_is_skipped(self):
+        t = tables()
+        t["goal_templates"][1]["slug"] = None
+        self.assertEqual([r["slug"] for r in export.build(FakeReader(t))["roads"]], ["zoo-keeper"])
+
+    def test_a_guide_the_site_would_hide_is_not_linked(self):
+        self.assertTrue(export.guide_is_valid(VALID_BODY))
+        for bad in [None, {}, {**VALID_BODY, "sections": [{"key": "nope", "heading": "h", "blocks": []}]},
+                    {**VALID_BODY, "sources": [{"title": "t", "publisher": "p", "url": "javascript:alert(1)"}]},
+                    {**VALID_BODY, "faq": [{"question": "", "answer": "a"}]}]:
+            self.assertFalse(export.guide_is_valid(bad), bad)
+
+    def test_a_phase_name_with_no_latin_letters_links_its_section(self):
+        self.assertEqual(export.phase_url("https://roadmates.co/roadmaps/x", "Öğrenme", 2), "https://roadmates.co/roadmaps/x/renme")
+        self.assertEqual(export.phase_url("https://roadmates.co/roadmaps/x", "日本語", 3), "https://roadmates.co/roadmaps/x#phase-3")
+
+    def test_an_invalid_export_is_refused_before_writing(self):
+        data = export.build(FakeReader(tables()))
+        export.validate(data)
+        data["roads"][0]["title"] = "x" * 200
+        with self.assertRaises(export.ExportError):
+            export.validate(data)
+
+
 class Text(unittest.TestCase):
+    def test_articles_for_acronyms(self):
+        cases = {"UK Skilled Worker": "a", "US Green Card Holder": "a", "UI/UX Designer": "a", "SEO Specialist": "an",
+                 "MMA Fighter": "an", "HVAC Technician": "an", "AI Engineer": "an", "GRE High Scorer": "a",
+                 "IELTS-ready English Learner": "an", "University Lecturer": "a", "Engineer": "an", "DJ": "a"}
+        for title, article in cases.items():
+            self.assertEqual(roadlib.with_article(title), f"{article} {title}")
+
+
     def test_display_name(self):
         self.assertEqual(roadlib.display_name("ui/ux designer"), "UI/UX Designer")
+        self.assertEqual(roadlib.display_name("ux engineer"), "UX Engineer")
         self.assertEqual(roadlib.display_name("learning SQL and the basics"), "Learning SQL and the Basics")
 
     def test_markdown_escaping(self):

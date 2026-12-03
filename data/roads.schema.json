@@ -72,7 +72,7 @@
               "name": { "type": "string", "minLength": 1 },
               "duration": { "description": "Typical duration, as written on roadmates.co.", "type": ["string", "null"] },
               "done_when": { "description": "The proof that shows the phase is done.", "type": ["string", "null"] },
-              "url": { "type": "string", "pattern": "^https://roadmates\\.co/roadmaps/[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$" }
+              "url": { "type": "string", "pattern": "^https://roadmates\\.co/roadmaps/[a-z0-9]+(-[a-z0-9]+)*(/[a-z0-9]+(-[a-z0-9]+)*|#phase-[0-9]+)$" }
             }
           }
         },

@@ -8,13 +8,17 @@ on:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # 3.9 = the oldest python3 contributors are likely to have (macOS system Python); 3.12 = current.
+        python: ["3.9", "3.12"]
     steps:
       - uses: actions/checkout@v4
 
       # Static content + Python 3 stdlib scripts; jsonschema for the schema check.
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python }}
       - run: pip install -r requirements-dev.txt
 
       # CI runs the script itself, never a copy of its steps. That is the whole

@@ -24,7 +24,7 @@
 ## Go deeper on Road Mates
 
 - **[The full UI/UX Designer roadmap](https://roadmates.co/roadmaps/ui-ux-designer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: every phase, what you do in it, and its resources. Join the road free and walk it with a coach.
-- **[How to become an UI/UX Designer](https://roadmates.co/roadmaps/ui-ux-designer/how-to-become?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: the full guide.
+- **[How to become a UI/UX Designer](https://roadmates.co/roadmaps/ui-ux-designer/how-to-become?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: the full guide.
 
 ## Put this roadmap on your site
 
@@ -42,7 +42,7 @@
 <summary>Link card (no iframe, for Medium, Substack and site builders that strip iframes)</summary>
 
 ```html
-<a href="https://roadmates.co/roadmaps/ui-ux-designer" style="display:block;max-width:560px;padding:18px 20px;border:1px solid #332c26;border-radius:14px;background:#0d0b09;color:#ece7df;text-decoration:none;font:15px/1.45 system-ui,sans-serif"><span style="display:block;font:600 11px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#e8552d">Career roadmap · 5 phases</span><strong style="display:block;font-size:19px;margin:8px 0 4px">How to become an UI/UX Designer</strong><span style="display:block;color:#9c9082">Learning Design Fundamentals and Tools → … → Shipping Features Within Teams</span><span style="display:block;margin-top:10px;color:#d9b978">See the full roadmap on Road Mates →</span></a>
+<a href="https://roadmates.co/roadmaps/ui-ux-designer" style="display:block;max-width:560px;padding:18px 20px;border:1px solid #332c26;border-radius:14px;background:#0d0b09;color:#ece7df;text-decoration:none;font:15px/1.45 system-ui,sans-serif"><span style="display:block;font:600 11px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#e8552d">Career roadmap · 5 phases</span><strong style="display:block;font-size:19px;margin:8px 0 4px">How to become a UI/UX Designer</strong><span style="display:block;color:#9c9082">Learning Design Fundamentals and Tools → … → Shipping Features Within Teams</span><span style="display:block;margin-top:10px;color:#d9b978">See the full roadmap on Road Mates →</span></a>
 ```
 
 </details>

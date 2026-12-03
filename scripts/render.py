@@ -31,6 +31,8 @@ ROADS_DIR = ROOT / "roads"
 DOCS = ROOT / "docs"
 README = ROOT / "README.md"
 
+HOME_GITHUB = with_utm(SITE + "/", UTM_GITHUB)
+HOME_PAGES = with_utm(SITE + "/", UTM_PAGES)
 BLOCK = re.compile(r"(<!-- BEGIN GENERATED:(?P<name>[a-z-]+)[^>]*-->)\n(?P<body>.*?)(<!-- END GENERATED:(?P=name) -->)", re.S)
 STICKING_PLACEHOLDER = "_None yet."
 
@@ -189,7 +191,7 @@ def readme_blocks(data):
         f'  <a href="#the-roadmaps"><img src="{badge("phases", n_phases, "b8975a")}" alt="{n_phases} phases"></a>',
         f'  <a href="LICENSE"><img src="{badge("content", "CC%20BY%204.0", "3e5c6b")}" alt="Content: CC BY 4.0"></a>',
         f'  <a href="CONTRIBUTING.md"><img src="{badge("PRs", "welcome", "2ea043")}" alt="PRs welcome"></a>',
-        f'  <a href="{with_utm(SITE + '/', UTM_GITHUB)}"><img src="{badge("built%20by", "Road%20Mates", "0d0b09")}" alt="Built by Road Mates"></a>',
+        f'  <a href="{HOME_GITHUB}"><img src="{badge("built%20by", "Road%20Mates", "0d0b09")}" alt="Built by Road Mates"></a>',
         "</p>",
         "",
         f'<p align="center"><b>{len(roads)} careers, {n_phases:,} phases.</b> For every phase: what you do, how long it '
@@ -233,7 +235,7 @@ def page(title, description, body, rel_root="", canonical_path=""):
       <a class="nav-cats" href="{rel_root}index.html#categories">Categories</a>
       <a href="{rel_root}embed.html">Embed</a>
       <a href="{REPO_URL}">GitHub</a>
-      <a class="nav-cta" href="{with_utm(SITE + '/', UTM_PAGES)}">Road Mates ↗</a>
+      <a class="nav-cta" href="{HOME_PAGES}">Road Mates ↗</a>
     </nav>
   </div>
 </header>
@@ -243,7 +245,7 @@ def page(title, description, body, rel_root="", canonical_path=""):
 <footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <p class="foot-brand">Built by <a href="{with_utm(SITE + '/', UTM_PAGES)}">Road Mates</a></p>
+      <p class="foot-brand">Built by <a href="{HOME_PAGES}">Road Mates</a></p>
       <p class="muted">Type who you want to become and get a phase-by-phase roadmap to get there. Walk it with a coach and people on the same road. Free to start.</p>
     </div>
     <div>

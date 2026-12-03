@@ -39,7 +39,7 @@ PROPER = {
     "ai": "AI", "cfa": "CFA", "dj": "DJ", "gmat": "GMAT", "gre": "GRE", "hvac": "HVAC", "it": "IT", "mma": "MMA",
     "phd": "PhD", "qa": "QA", "sat": "SAT", "seo": "SEO", "uk": "UK", "us": "US", "ui/ux": "UI/UX", "3d": "3D",
     "devops": "DevOps", "e-commerce": "E-commerce", "ielts-ready": "IELTS-ready", "toefl-ready": "TOEFL-ready",
-    "esports": "Esports",
+    "esports": "Esports", "ux": "UX", "ui": "UI",
 }
 SMALL = {"and", "or", "of", "the", "for", "in", "on", "to", "a", "an"}
 NUMBERS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine",
@@ -69,9 +69,15 @@ def display_name(name):
 
 
 def with_article(name):
-    lower = name.strip().lower()
-    an = re.match(r"^[aeiou]", lower) and not re.match(r"^(uni|use|usu|uti|eu|one)", lower)
-    return f"{'an' if an else 'a'} {name.strip()}"
+    """"a data scientist", "an AI engineer", "a UK skilled worker", "an SEO specialist"."""
+    name = name.strip()
+    first = re.split(r"[\s/-]", name, maxsplit=1)[0]
+    if len(first) >= 2 and first.isupper():  # an acronym is read letter by letter: the article follows the letter's name
+        an = first[0] in "AEFHILMNORSX"
+    else:
+        lower = name.lower()
+        an = bool(re.match(r"^[aeiou]", lower)) and not re.match(r"^(uni|use|usu|uti|eu|one)", lower)
+    return f"{'an' if an else 'a'} {name}"
 
 
 def summary(title, phase_names):

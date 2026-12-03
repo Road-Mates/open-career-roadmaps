@@ -104,6 +104,57 @@ def safe_href(url):
     return url.strip() if parsed.scheme in ("http", "https") and parsed.netloc else None
 
 
+def phase_url(road_url, name, position):
+    """A phase's own page; a name with no a-z/0-9 has none, so its section on the road page instead."""
+    slug = slugify(name)
+    return f"{road_url}/{slug}" if slug and slug != "how-to-become" else f"{road_url}#phase-{position}"
+
+
+def guide_is_valid(body):
+    """The shape roadmates.co checks before showing a guide (Road Mates src/lib/road-article.ts, Body)."""
+    strs = lambda v: isinstance(v, list) and all(isinstance(x, str) for x in v)  # noqa: E731
+    text = lambda v, min1=False: isinstance(v, str) and (not min1 or len(v) >= 1)  # noqa: E731
+
+    def block(b):
+        return (isinstance(b, dict) and b.get("kind") in ("paragraph", "bullets", "steps")
+                and text(b.get("text")) and strs(b.get("items")))
+
+    def blocks(v):
+        return isinstance(v, list) and all(block(b) for b in v)
+
+    if not isinstance(body, dict) or not strs(body.get("opening")):
+        return False
+    sections, phases, faq, sources = (body.get(k) for k in ("sections", "phases", "faq", "sources"))
+    if not all(isinstance(v, list) for v in (sections, phases, faq, sources)):
+        return False
+    return (
+        all(isinstance(x, dict) and x.get("key") in ("what", "fit", "time", "cost", "first_week")
+            and text(x.get("heading"), True) and blocks(x.get("blocks")) for x in sections)
+        and all(isinstance(x, dict) and text(x.get("name"), True) and text(x.get("duration"))
+                and blocks(x.get("blocks")) and text(x.get("done_when")) for x in phases)
+        and all(isinstance(x, dict) and text(x.get("question"), True) and text(x.get("answer"), True) for x in faq)
+        and all(isinstance(x, dict) and text(x.get("title"), True) and text(x.get("publisher"))
+                and isinstance(x.get("url"), str) and re.match(r"^https?://\S+$", x["url"], re.I) for x in sources)
+    )
+
+
+def validate(data):
+    """The written file must pass its own schema: a bad export fails here, before anything is written."""
+    try:
+        from jsonschema import Draft202012Validator
+    except ImportError:
+        raise ExportError("jsonschema is not installed: pip install -r requirements-dev.txt") from None
+    schema = json.loads((ROOT / "data" / "roads.schema.json").read_text(encoding="utf-8"))
+    errors = sorted(Draft202012Validator(schema).iter_errors(data), key=lambda e: list(e.absolute_path))
+    if errors:
+        where = "; ".join(f"{'/'.join(str(p) for p in e.absolute_path)}: {e.message}" for e in errors[:5])
+        raise ExportError(f"the export does not match data/roads.schema.json ({len(errors)} errors): {where}")
+    slugs = [r["slug"] for r in data["roads"]]
+    dupes = sorted({s for s in slugs if slugs.count(s) > 1})
+    if dupes:
+        raise ExportError(f"duplicate road slugs: {dupes}")
+
+
 def pick_resources(phases, resources_by_phase):
     """Up to 3 free resources: the first eligible one of each phase, in phase order, then a second round, deduped."""
     shown = [resources_by_phase.get(p["id"], [])[:RESOURCES_SHOWN_PER_PHASE] for p in phases]
@@ -148,7 +199,10 @@ def build(reader):
             "order": "template_phase_id,created_at,id",
         },
     )
-    guides = {r["template_id"] for r in reader.get("road_articles", {"select": "template_id", "order": "template_id"})}
+    # A guide is linked only when roadmates.co would show it: the site hides one whose stored body doesn't parse.
+    # The body is read to check its shape and is never written anywhere.
+    guides = {r["template_id"] for r in reader.get("road_articles", {"select": "template_id,body", "order": "template_id"})
+              if guide_is_valid(r.get("body"))}
 
     phases_by_road, resources_by_phase = {}, {}
     for p in phases:
@@ -161,10 +215,12 @@ def build(reader):
     known = {c["slug"] for c in CATEGORIES}
     roads = []
     for t in templates:
-        slug = t.get("slug") or slugify(t["canonical_name"])
+        slug = t.get("slug") or ""
         road_phases = sorted(phases_by_road.get(t["id"], []), key=lambda p: (p["order_index"], p["id"]))
+        # roadmates.co finds a road only by its stored slug: a road without one has no page, so it isn't exported.
+        # A road with no phases has nothing to show.
         if not road_phases or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
-            continue  # a road with no phases has nothing to show
+            continue
         category = t.get("category") if t.get("category") in known else "more"
         title = display_name(t["canonical_name"])
         url = f"{SITE}/roadmaps/{slug}"
@@ -182,7 +238,7 @@ def build(reader):
                     "name": display_name(p["name"]),
                     "duration": (p.get("typical_duration") or "").strip() or None,
                     "done_when": (p.get("proof_needed") or "").strip() or None,
-                    "url": f"{url}/{slugify(p['name'])}",
+                    "url": phase_url(url, p["name"], i),
                 }
                 for i, p in enumerate(road_phases, 1)
             ],
@@ -214,6 +270,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
     try:
         data = build(Reader(*credentials()))
+        validate(data)
     except ExportError as e:
         print(f"export failed: {e}", file=sys.stderr)
         return 1

@@ -183,7 +183,7 @@ missing.
 | [Photographer](roads/photographer.md) | 5 | A booking calendar or income record showing consistent monthly paid work. | [Open ↗](https://roadmates.co/roadmaps/photographer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) |
 | [Tattoo Artist](roads/tattoo-artist.md) | 6 | A booking page or waitlist showing books filled for several weeks in advance. | [Open ↗](https://roadmates.co/roadmaps/tattoo-artist?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) |
 | [UI/UX Designer](roads/ui-ux-designer.md) | 5 | A case study of a shipped feature you owned, with before/after metrics. | [Open ↗](https://roadmates.co/roadmaps/ui-ux-designer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) |
-| [Ux Engineer](roads/ux-engineer.md) | 7 | A merged pull request or release note for a design-system feature you owned in production. | [Open ↗](https://roadmates.co/roadmaps/ux-engineer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) |
+| [UX Engineer](roads/ux-engineer.md) | 7 | A merged pull request or release note for a design-system feature you owned in production. | [Open ↗](https://roadmates.co/roadmaps/ux-engineer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) |
 
 <p align="right"><a href="#the-roadmaps">back to the index ↑</a></p>
 

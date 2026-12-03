@@ -129,3 +129,4 @@ a.card:hover { border-color: var(--ember); background: var(--raised-hover); text
   .preview { height: 560px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } a.card { transition: none; } }
+.copy-btn:disabled { opacity: 0.5; cursor: default; border-color: var(--border-lit); }
