@@ -9,6 +9,7 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         # 3.9 = the oldest python3 contributors are likely to have (macOS system Python); 3.12 = current.
         python: ["3.9", "3.12"]
@@ -16,10 +17,13 @@ jobs:
       - uses: actions/checkout@v4
 
       # Static content + Python 3 stdlib scripts; jsonschema for the schema check.
-      - uses: actions/setup-python@v5
+      # uv installs any CPython on any runner image (the default image no longer ships 3.9).
+      - uses: astral-sh/setup-uv@v6
         with:
           python-version: ${{ matrix.python }}
-      - run: pip install -r requirements-dev.txt
+          activate-environment: true
+      - run: uv pip install -r requirements-dev.txt
+      - run: python3 --version
 
       # CI runs the script itself, never a copy of its steps. That is the whole
       # point: add a check to verify.sh and CI picks it up with no second edit,
