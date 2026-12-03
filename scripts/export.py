@@ -232,6 +232,7 @@ def main(argv=None):
         print("wrote data/roads.json")
     if args.no_render:
         return 0
+    sys.stdout.flush()
     return subprocess.run([sys.executable, str(ROOT / "scripts" / "render.py")], cwd=ROOT).returncode
 
 
