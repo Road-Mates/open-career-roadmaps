@@ -1,0 +1,45 @@
+name: Add a career
+description: Suggest a career or goal that has no roadmap yet.
+title: "Add a career: "
+labels: ["add-career"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [index](https://github.com/road-mates/open-career-roadmaps#the-roadmaps) first. Roads are created on Road Mates and arrive here with the next export.
+  - type: input
+    id: career
+    attributes:
+      label: Career or goal
+      description: Who you want to become, e.g. "Sommelier" or "UX Researcher".
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Tech & Data
+        - Engineering & Trades
+        - Health & Medicine
+        - Business, Finance & Law
+        - Marketing, Media & Writing
+        - Art, Design & Food
+        - Music & Performance
+        - Sports, Fitness & Games
+        - Languages & Exams
+        - Education & Academia
+        - Moving Abroad
+        - Aviation & Public Service
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: phases
+    attributes:
+      label: Phases you'd expect (optional)
+      description: If you've walked this road, the phases in order, and what proves each one is done.
+  - type: textarea
+    id: why
+    attributes:
+      label: Anything else (optional)

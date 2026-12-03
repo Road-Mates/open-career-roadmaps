@@ -1,0 +1,65 @@
+<!-- BEGIN GENERATED:road — generated from data/roads.json by scripts/render.py; edit outside these markers -->
+# UX Engineer roadmap
+
+> Seven phases, from building HTML, CSS, JavaScript fundamentals to shipping production UI with designers.
+
+**Category:** [Art, Design & Food](../README.md#art-design--food) · **Phases:** 7 · **Full roadmap:** [roadmates.co/roadmaps/ux-engineer](https://roadmates.co/roadmaps/ux-engineer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+## Phases
+
+| # | Phase | Typical time | Done when |
+|---:|---|---|---|
+| 1 | [Building HTML, CSS, JavaScript Fundamentals](https://roadmates.co/roadmaps/ux-engineer/building-html-css-javascript-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–3 months | A live link to three hand-coded responsive pages rebuilt from real-site screenshots. |
+| 2 | [Learning Design and Usability Principles](https://roadmates.co/roadmaps/ux-engineer/learning-design-and-usability-principles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 months | A Figma file of a redesigned flow with usability test notes and rationale annotations. |
+| 3 | [Building Components in a Framework](https://roadmates.co/roadmaps/ux-engineer/building-components-in-a-framework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–3 months | A public Storybook link for a self-built accessible component library. |
+| 4 | [Prototyping Interactions in Code](https://roadmates.co/roadmaps/ux-engineer/prototyping-interactions-in-code?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 months | A deployed interactive prototype link plus a short write-up of test findings and iterations. |
+| 5 | [Assembling Portfolio Case Studies](https://roadmates.co/roadmaps/ux-engineer/assembling-portfolio-case-studies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1 month | A live portfolio site link with at least two complete design-to-code case studies. |
+| 6 | [Applying and Interviewing for Roles](https://roadmates.co/roadmaps/ux-engineer/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A signed offer letter for a UX engineer or design technologist role. |
+| 7 | [Shipping Production UI With Designers](https://roadmates.co/roadmaps/ux-engineer/shipping-production-ui-with-designers?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A merged pull request or release note for a design-system feature you owned in production. |
+
+## Free resources
+
+- [freeCodeCamp Responsive Web Design Certification](https://www.freecodecamp.org/learn/responsive-web-design-v9/) (Course, phase 1)
+- [Figma Help Center: Courses and collections](https://help.figma.com/hc/en-us/sections/23691657321239-Courses-and-collections) (Course, phase 2)
+- [React Docs: Learn](https://react.dev/learn) (Doc, phase 3)
+
+## Go deeper on Road Mates
+
+- **[The full UX Engineer roadmap](https://roadmates.co/roadmaps/ux-engineer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: every phase, what you do in it, and its resources. Join the road free and walk it with a coach.
+- **[How to become a UX Engineer](https://roadmates.co/roadmaps/ux-engineer/how-to-become?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)**: the full guide.
+
+## Put this roadmap on your site
+
+<details>
+<summary>Embed (an iframe that stays up to date)</summary>
+
+```html
+<iframe src="https://roadmates.co/roadmaps/ux-engineer/embed" title="UX Engineer roadmap — Road Mates" width="100%" height="560" style="border:0;border-radius:16px;max-width:720px" loading="lazy"></iframe>
+<p><a href="https://roadmates.co/roadmaps/ux-engineer">UX Engineer roadmap</a> by <a href="https://roadmates.co">Road Mates</a></p>
+```
+
+</details>
+
+<details>
+<summary>Link card (no iframe, for Medium, Substack and site builders that strip iframes)</summary>
+
+```html
+<a href="https://roadmates.co/roadmaps/ux-engineer" style="display:block;max-width:560px;padding:18px 20px;border:1px solid #332c26;border-radius:14px;background:#0d0b09;color:#ece7df;text-decoration:none;font:15px/1.45 system-ui,sans-serif"><span style="display:block;font:600 11px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#e8552d">Career roadmap · 7 phases</span><strong style="display:block;font-size:19px;margin:8px 0 4px">How to become a UX Engineer</strong><span style="display:block;color:#9c9082">Building HTML, CSS, JavaScript Fundamentals → … → Shipping Production UI With Designers</span><span style="display:block;margin-top:10px;color:#d9b978">See the full roadmap on Road Mates →</span></a>
+```
+
+</details>
+<!-- END GENERATED:road -->
+
+## Sticking points
+
+<!-- Where do people get stuck on this road, and what got them past it? Add one line under this heading:
+- **Phase 1, Building HTML, CSS, JavaScript Fundamentals:** what blocked you. What got you past it.
+Keep it to your own experience, one or two sentences. See CONTRIBUTING.md. -->
+
+_None yet. Stuck somewhere on this road, or got past a wall? [Add it](../CONTRIBUTING.md#add-a-sticking-point) or [suggest it in an issue](https://github.com/road-mates/open-career-roadmaps/issues/new?template=sticking-point.yml&road=ux-engineer)._
+
+<!-- BEGIN GENERATED:footer — generated from data/roads.json by scripts/render.py; edit outside these markers -->
+---
+
+<sub>Phases and resources are exported weekly from [Road Mates](https://roadmates.co); fix a phase by [opening an issue](https://github.com/road-mates/open-career-roadmaps/issues/new?template=fix-phase.yml&road=ux-engineer). Content is [CC BY 4.0](../LICENSE): [credit Road Mates](../ATTRIBUTION.md) with a link to [roadmates.co/roadmaps/ux-engineer](https://roadmates.co/roadmaps/ux-engineer).</sub>
+<!-- END GENERATED:footer -->

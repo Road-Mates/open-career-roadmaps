@@ -1,0 +1,122 @@
+# Live link check (2026-12-03)
+
+## roadmates.co: every generated URL (175 roads, 175 embeds, 170 guides, 1026 phase pages = 1546)
+Ran with 6 parallel requests. The first 100 answered 200; then the Vercel firewall put this server's IP under a
+bot challenge (x-vercel-mitigated: challenge) and every later request got 403. The 403s are the rate limit, not
+broken links. Offline, verify.sh's road-links step checks all 5,895 links against the exported slugs, and the
+URLs use the same slug transform as roadmates.co (src/lib/slug.ts).
+
+Responses before the challenge (200 = OK):
+200 https://roadmates.co/roadmaps/ai-engineer
+200 https://roadmates.co/roadmaps/ai-engineer/building-programming-and-math-foundations
+200 https://roadmates.co/roadmaps/ai-engineer/delivering-production-ai-features
+200 https://roadmates.co/roadmaps/ai-engineer/embed
+200 https://roadmates.co/roadmaps/ai-engineer/how-to-become
+200 https://roadmates.co/roadmaps/ai-engineer/implementing-deep-learning-models
+200 https://roadmates.co/roadmaps/ai-engineer/landing-an-ai-role
+200 https://roadmates.co/roadmaps/ai-engineer/productionizing-and-deploying-systems
+200 https://roadmates.co/roadmaps/ai-engineer/shipping-llm-powered-applications
+200 https://roadmates.co/roadmaps/ai-engineer/training-classical-ml-models
+200 https://roadmates.co/roadmaps/anesthesiologist/completing-premedical-science-coursework
+200 https://roadmates.co/roadmaps/anesthesiologist/matching-into-anesthesia-training
+200 https://roadmates.co/roadmaps/blockchain-developer
+200 https://roadmates.co/roadmaps/blockchain-developer/contributing-to-live-protocols
+200 https://roadmates.co/roadmaps/blockchain-developer/embed
+200 https://roadmates.co/roadmaps/blockchain-developer/how-to-become
+200 https://roadmates.co/roadmaps/blockchain-developer/landing-a-paid-role
+200 https://roadmates.co/roadmaps/blockchain-developer/learning-programming-and-blockchain-fundamentals
+200 https://roadmates.co/roadmaps/blockchain-developer/shipping-full-stack-dapps
+200 https://roadmates.co/roadmaps/blockchain-developer/studying-security-and-auditing-code
+200 https://roadmates.co/roadmaps/blockchain-developer/writing-and-testing-smart-contracts
+200 https://roadmates.co/roadmaps/cardiologist/how-to-become
+200 https://roadmates.co/roadmaps/cardiologist/learning-foundational-medical-sciences
+200 https://roadmates.co/roadmaps/cardiologist/rotating-through-clinical-clerkships
+200 https://roadmates.co/roadmaps/carpenter
+200 https://roadmates.co/roadmaps/civil-engineer/passing-the-fundamentals-exam
+200 https://roadmates.co/roadmaps/civil-engineer/producing-supervised-design-work
+200 https://roadmates.co/roadmaps/cloud-engineer
+200 https://roadmates.co/roadmaps/cloud-engineer/automating-infrastructure-as-code
+200 https://roadmates.co/roadmaps/cloud-engineer/building-on-one-cloud
+200 https://roadmates.co/roadmaps/cloud-engineer/designing-systems-and-specializing
+200 https://roadmates.co/roadmaps/cloud-engineer/embed
+200 https://roadmates.co/roadmaps/cloud-engineer/how-to-become
+200 https://roadmates.co/roadmaps/cloud-engineer/landing-first-cloud-role
+200 https://roadmates.co/roadmaps/cloud-engineer/learning-linux-and-networking
+200 https://roadmates.co/roadmaps/cloud-engineer/operating-production-infrastructure
+200 https://roadmates.co/roadmaps/cyber-security-specialist
+200 https://roadmates.co/roadmaps/cyber-security-specialist/building-a-security-portfolio
+200 https://roadmates.co/roadmaps/cyber-security-specialist/embed
+200 https://roadmates.co/roadmaps/cyber-security-specialist/handling-real-incidents-daily
+200 https://roadmates.co/roadmaps/cyber-security-specialist/how-to-become
+200 https://roadmates.co/roadmaps/cyber-security-specialist/landing-first-security-role
+200 https://roadmates.co/roadmaps/cyber-security-specialist/learning-networking-and-systems
+200 https://roadmates.co/roadmaps/cyber-security-specialist/practicing-hands-on-attack-defense
+200 https://roadmates.co/roadmaps/cyber-security-specialist/specializing-in-a-domain
+200 https://roadmates.co/roadmaps/data-analyst
+200 https://roadmates.co/roadmaps/data-analyst/applying-and-interviewing-for-roles
+200 https://roadmates.co/roadmaps/data-analyst/building-end-to-end-portfolio-projects
+200 https://roadmates.co/roadmaps/data-analyst/delivering-analyses-for-stakeholders
+200 https://roadmates.co/roadmaps/data-analyst/drilling-sql-and-spreadsheets
+200 https://roadmates.co/roadmaps/data-analyst/embed
+200 https://roadmates.co/roadmaps/data-analyst/how-to-become
+200 https://roadmates.co/roadmaps/data-analyst/learning-python-and-statistics
+200 https://roadmates.co/roadmaps/data-scientist
+200 https://roadmates.co/roadmaps/data-scientist/applying-and-interviewing-for-roles
+200 https://roadmates.co/roadmaps/data-scientist/building-end-to-end-analysis-projects
+200 https://roadmates.co/roadmaps/data-scientist/delivering-business-impact-on-the-job
+200 https://roadmates.co/roadmaps/data-scientist/embed
+200 https://roadmates.co/roadmaps/data-scientist/how-to-become
+200 https://roadmates.co/roadmaps/data-scientist/learning-python-and-statistics
+200 https://roadmates.co/roadmaps/data-scientist/shipping-a-deployed-data-product
+200 https://roadmates.co/roadmaps/data-scientist/training-and-evaluating-models
+200 https://roadmates.co/roadmaps/dentist/mastering-preclinical-biomedical-sciences
+200 https://roadmates.co/roadmaps/dentist/treating-patients-in-school-clinic
+200 https://roadmates.co/roadmaps/dermatologist
+200 https://roadmates.co/roadmaps/dermatologist/how-to-become
+200 https://roadmates.co/roadmaps/devops-engineer
+200 https://roadmates.co/roadmaps/devops-engineer/codifying-infrastructure-and-orchestration
+200 https://roadmates.co/roadmaps/devops-engineer/containerizing-and-deploying-apps
+200 https://roadmates.co/roadmaps/devops-engineer/embed
+200 https://roadmates.co/roadmaps/devops-engineer/how-to-become
+200 https://roadmates.co/roadmaps/devops-engineer/landing-first-devops-role
+200 https://roadmates.co/roadmaps/devops-engineer/learning-linux-and-scripting
+200 https://roadmates.co/roadmaps/devops-engineer/running-production-systems
+200 https://roadmates.co/roadmaps/electrician/logging-supervised-on-site-hours
+200 https://roadmates.co/roadmaps/embedded-systems-engineer/learning-c-and-electronics
+200 https://roadmates.co/roadmaps/ethical-hacker
+200 https://roadmates.co/roadmaps/ethical-hacker/embed
+200 https://roadmates.co/roadmaps/ethical-hacker/learning-networking-and-systems
+200 https://roadmates.co/roadmaps/ethical-hacker/passing-a-hands-on-certification
+200 https://roadmates.co/roadmaps/hvac-technician
+200 https://roadmates.co/roadmaps/hvac-technician/passing-refrigerant-handling-certification
+200 https://roadmates.co/roadmaps/it-support-specialist/learning-hardware-and-os-fundamentals
+200 https://roadmates.co/roadmaps/it-support-specialist/passing-an-entry-certification
+200 https://roadmates.co/roadmaps/machine-learning-engineer/embed
+200 https://roadmates.co/roadmaps/mechanical-engineer/how-to-become
+200 https://roadmates.co/roadmaps/microarchitecture-engineer/interviewing-for-architecture-roles
+200 https://roadmates.co/roadmaps/mobile-app-developer/building-complete-solo-apps
+200 https://roadmates.co/roadmaps/mobile-money-agent/registering-with-operator
+200 https://roadmates.co/roadmaps/network-engineer/embed
+200 https://roadmates.co/roadmaps/plumber/working-jobs-independently
+200 https://roadmates.co/roadmaps/python-developer
+200 https://roadmates.co/roadmaps/qa-engineer/how-to-become
+200 https://roadmates.co/roadmaps/robotics-engineer/learning-math-and-programming
+200 https://roadmates.co/roadmaps/software-developer
+200 https://roadmates.co/roadmaps/software-developer/collaborating-on-real-codebases
+200 https://roadmates.co/roadmaps/software-developer/shipping-production-code-professionally
+200 https://roadmates.co/roadmaps/welder/burning-rod-on-coupons
+200 https://roadmates.co/roadmaps/welder/passing-certification-weld-tests
+200 https://roadmates.co/roadmaps/welder/qualifying-for-specialized-work
+
+## Third-party resource links (500 unique)
+      6 000
+    408 200
+      2 202
+     80 403
+      3 404
+      1 522
+403 = bot wall (mostly Cloudflare), 000 = timeout on slow government sites; both open in a browser.
+Real 404s (upstream data in Road Mates' phase_resources, to fix at the source):
+404 https://reads.alibaba.com/inside-tips-to-source-on-alibaba/
+404 https://www.eatrightpro.org/acend/accreditation-process/frequently-asked-questions/faqs-about-types-of-acend-accredited-programs
+404 https://www.fda.gov/cosmetics/potential-contaminants-cosmetics/microbiological-safety-and-cosmetics

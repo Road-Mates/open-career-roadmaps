@@ -1,0 +1,69 @@
+# Export + verify transcript at 1ae90d1 (2026-12-03T06:08:52Z)
+
+$ SUPABASE_URL=... SUPABASE_ANON_KEY=... python3 scripts/export.py --dry-run   # read-only, writes nothing
+175 roads in 12 categories, 1026 phases, 522 resources, 170 with a guide
+exit=0
+
+$ python3 scripts/export.py   # full run on unchanged data: must change nothing
+175 roads in 12 categories, 1026 phases, 522 resources, 170 with a guide
+data/roads.json unchanged
+rendered 191 files, 0 changed
+exit=0
+$ git status --porcelain -- data roads docs README.md | wc -l   (0 = idempotent)
+0
+
+## Safety: the export refuses a key that could write, and needs env credentials
+$ SUPABASE_URL=https://x.supabase.co SUPABASE_ANON_KEY=<a service_role JWT> python3 scripts/export.py --dry-run
+export failed: refusing a 'service_role' key: the export reads with the anon key only
+exit=1
+$ SUPABASE_URL=https://x.supabase.co SUPABASE_ANON_KEY=sb_secret_xxx python3 scripts/export.py --dry-run
+export failed: refusing a secret key: the export reads with the public anon/publishable key only
+exit=1
+$ (no credentials in env) python3 scripts/export.py --dry-run
+export failed: set SUPABASE_URL and SUPABASE_ANON_KEY (the public anon key) in the environment
+exit=1
+
+$ ./scripts/verify.sh   (Python 3.12)
+
+──  python syntax
+  ok  python syntax
+
+──  unit tests
+----------------------------------------------------------------------
+Ran 24 tests in 0.235s
+
+OK
+  ok  unit tests
+
+──  json schema
+data/roads.json valid: 175 roads
+  ok  json schema
+
+──  road links
+5823 roadmates.co road links, all to real slugs (175 roads known)
+  ok  road links
+
+──  no secrets
+no secrets found in tracked files
+  ok  no secrets
+
+──  generated files in sync
+191 generated files in sync with data/roads.json
+  ok  generated files in sync
+
+VERIFY PASSED
+exit=0
+
+$ ./scripts/verify.sh   (Python 3.9 venv)
+  ok  python syntax
+----------------------------------------------------------------------
+Ran 24 tests in 0.287s
+
+OK
+  ok  unit tests
+  ok  json schema
+  ok  road links
+  ok  no secrets
+  ok  generated files in sync
+VERIFY PASSED
+exit=0

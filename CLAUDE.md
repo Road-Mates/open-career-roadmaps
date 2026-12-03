@@ -33,10 +33,12 @@ Hard rules:
 | Merge a PR (the only way) | `./scripts/merge.sh` |
 | Tag after a merge (on `main`) | `./scripts/tag-release.sh` |
 | Unattended build, survives usage limits | `./scripts/ship-loop.sh` |
-
 | Install the check dependency | `pip install -r requirements-dev.txt` |
 | Unit tests | `python3 -m unittest discover -s tests -t . -q` |
 | Schema / links / secrets checks | `python3 scripts/checks/check_schema.py` (and `check_links.py`, `check_secrets.py`) |
+| Export from prod (read-only, anon key in env) | `python3 scripts/export.py` (`--dry-run` writes nothing) |
+| Re-render README / roads / docs from data | `python3 scripts/render.py` (`--check` in verify) |
+| Preview the site | `python3 -m http.server -d docs 8765` |
 
 ## The verify contract
 
