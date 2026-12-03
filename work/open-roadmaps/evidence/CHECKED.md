@@ -1,6 +1,6 @@
 # Hands-on check: open career roadmaps
 
-CHECKED: 1ae90d1ad500ac69cad98d1006e1ae72fd87773a
+CHECKED: 3c1c9fd7d9aa4f81feb14189874587bfe349b7c8
 
 ## What I did
 1. **Export, the way the weekly job will run it.** A read-only dry run against production as a signed-out visitor,
@@ -45,3 +45,5 @@ CHECKED: 1ae90d1ad500ac69cad98d1006e1ae72fd87773a
 - README index: the "roadmates.co ↗" cell wrapped, now "Open ↗"; "1026" now "1,026"; homepage links now `roadmates.co/?utm…`.
 - Resource picking relied on the DB's sort order; it now sorts locally too (a determinism test caught it).
 - The export printed its summary after the render's output (stdout buffering); it now flushes first.
+
+Screenshots and transcripts were taken at 1ae90d1. The only change after that is `.github/workflows/verify.yml` (Python installed with uv so the 3.9 leg runs); CI at 3c1c9fd: verify (3.9) and verify (3.12) both VERIFY PASSED.
