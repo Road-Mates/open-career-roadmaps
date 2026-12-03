@@ -230,7 +230,7 @@ def page(title, description, body, rel_root="", canonical_path=""):
   <div class="wrap top-row">
     <a class="brand" href="{rel_root}index.html"><img src="{rel_root}assets/mark.png" alt="" width="24" height="25"><span>Open Career Roadmaps</span></a>
     <nav class="nav" aria-label="Site">
-      <a href="{rel_root}index.html#categories">Categories</a>
+      <a class="nav-cats" href="{rel_root}index.html#categories">Categories</a>
       <a href="{rel_root}embed.html">Embed</a>
       <a href="{REPO_URL}">GitHub</a>
       <a class="nav-cta" href="{with_utm(SITE + '/', UTM_PAGES)}">Road Mates ↗</a>

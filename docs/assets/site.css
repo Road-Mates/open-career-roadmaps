@@ -122,6 +122,7 @@ a.card:hover { border-color: var(--ember); background: var(--raised-hover); text
   .top-row { flex-direction: column; align-items: flex-start; gap: 6px; padding-top: 12px; padding-bottom: 10px; }
   .nav { justify-content: flex-start; flex-wrap: nowrap; gap: 2px; margin-left: -8px; max-width: calc(100% + 8px); overflow-x: auto; }
   .nav a { font-size: 13px; padding: 6px 8px; white-space: nowrap; }
+  .nav .nav-cats { display: none; }
   .hero .wrap { padding-top: 44px; padding-bottom: 40px; }
   .roads { grid-template-columns: 1fr; }
   .embed-grid, .foot-grid { grid-template-columns: 1fr; }
