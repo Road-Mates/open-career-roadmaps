@@ -6,3 +6,6 @@ __pycache__/
 *.pem
 node_modules/
 .claude/worktrees/
+work/.shipping
+work/.ship-loop.log
+work/BLOCKED.md
