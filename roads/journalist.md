@@ -16,11 +16,91 @@
 | 5 | [Landing Staff Reporting Role](https://roadmates.co/roadmaps/journalist/landing-staff-reporting-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–6 months | A signed offer letter for a staff reporter, fellowship, or contract position. |
 | 6 | [Filing Daily Newsroom Coverage](https://roadmates.co/roadmaps/journalist/filing-daily-newsroom-coverage?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A link to your outlet author page showing a year of regular bylines. |
 
-## Free resources
+## Phase by phase
 
-- [Purdue OWL: Journalism and Journalistic Writing](https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/index.html) (Course, phase 1)
-- [On the Media (WNYC podcast)](https://podcasts.apple.com/us/podcast/on-the-media/id73330715) (Podcast, phase 2)
-- [Nieman Lab](https://www.niemanlab.org/) (Article, phase 3)
+### 1. Writing Practice News Stories
+
+Reading news critically and writing short stories on local events, practicing inverted pyramid structure, attribution, and AP-style or house-style conventions. By the end you have a handful of polished practice pieces that follow professional news format.
+
+**Typical time:** 1–2 months · **Done when:** A folder of 5 practice news stories edited to a recognized style guide.
+
+**Resources:**
+
+- [Purdue OWL: Journalism and Journalistic Writing](https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/index.html) (Course)
+- [Poynter News University courses](https://courses.poynter.org/) (Course)
+- [Purdue OWL: AP Style Guide](https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/ap_style.html) (Doc)
+- [The Elements of Journalism (Kovach & Rosenstiel)](https://www.penguinrandomhouse.com/books/671513/the-elements-of-journalism-revised-and-updated-4th-edition-by-bill-kovach-and-tom-rosenstiel/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/journalist/writing-practice-news-stories?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Reporting for Student/local Outlets
+
+Pitching and reporting real stories for a student paper, community newsletter, or local blog, which means interviewing sources, verifying facts, and meeting deadlines under an editor. You produce your first published clips with your byline.
+
+**Typical time:** 3–6 months · **Done when:** Links to 3 published bylined articles in an edited outlet.
+
+**Resources:**
+
+- [On the Media (WNYC podcast)](https://podcasts.apple.com/us/podcast/on-the-media/id73330715) (Podcast)
+- [Student Press Law Center](https://splc.org/) (Doc)
+- [Knight Center for Journalism free online courses](https://journalismcourses.org/eb-courses/) (Course)
+- [SPJ Code of Ethics](https://www.spj.org/spj-code-of-ethics/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/journalist/reporting-for-student-local-outlets?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Pitching Freelance Stories
+
+Researching outlets, writing targeted pitches to editors, and reporting commissioned pieces for paid publications. You build editor relationships and prove you can land and deliver assignments independently.
+
+**Typical time:** 4–8 months · **Done when:** A published paid freelance article with your byline in a professional outlet.
+
+**Resources:**
+
+- [Nieman Lab](https://www.niemanlab.org/) (Article)
+- [The Open Notebook Pitch Database](https://www.theopennotebook.com/pitch-database/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/journalist/pitching-freelance-stories?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building Beat Expertise Portfolio
+
+Focusing on one beat, cultivating recurring sources, filing public records requests, and breaking original stories rather than rewriting news. You assemble a portfolio site of strong clips showing a clear specialty.
+
+**Typical time:** 6–12 months · **Done when:** A portfolio website showing 10+ clips, including at least one original scoop.
+
+**Resources:**
+
+- [Investigative Reporters and Editors (IRE)](https://www.ire.org/) (Community)
+- [MuckRock (public records requests)](https://www.muckrock.com/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/journalist/building-beat-expertise-portfolio?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Landing Staff Reporting Role
+
+Applying to internships, fellowships, and staff positions, completing edit tests and interviews, and leveraging editor references. You end with a paid newsroom position or a steady contract.
+
+**Typical time:** 2–6 months · **Done when:** A signed offer letter for a staff reporter, fellowship, or contract position.
+
+**Resources:**
+
+- [Report for America Corps Member Application](https://www.reportforamerica.org/2026-corps-member-application/) (Doc)
+- [Dow Jones News Fund (internships)](https://x.com/DJNF) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/journalist/landing-staff-reporting-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Filing Daily Newsroom Coverage
+
+Producing stories on deadline for your outlet, handling corrections, working with editors, and gradually taking on enterprise and investigative work alongside daily assignments. You prove you can sustain consistent, accurate output and own a beat.
+
+**Typical time:** 1–2 years · **Done when:** A link to your outlet author page showing a year of regular bylines.
+
+**Resources:**
+
+- [DataJournalism.com](https://datajournalism.com/) (Course)
+- [Nieman Lab on X](https://x.com/NiemanLab) (Person)
+- [Verification Handbook (DataJournalism.com)](https://datajournalism.com/read/handbook/verification-1) (Book)
+- [Global Investigative Journalism Network (GIJN)](https://gijn.org/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/journalist/filing-daily-newsroom-coverage?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

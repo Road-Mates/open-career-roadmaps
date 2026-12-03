@@ -15,11 +15,74 @@
 | 4 | [Applying and Interviewing for Roles](https://roadmates.co/roadmaps/mobile-app-developer/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A signed job offer letter or freelance contract for mobile development work. |
 | 5 | [Delivering Features on Teams](https://roadmates.co/roadmaps/mobile-app-developer/delivering-features-on-teams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | Release notes or a merged pull request credited to them for a shipped production feature. |
 
-## Free resources
+## Phase by phase
 
-- [Develop in Swift Tutorials (Apple)](https://developer.apple.com/tutorials/develop-in-swift/welcome-to-develop-in-swift-tutorials) (Course, phase 1)
-- [Now in Android sample app (official reference app)](https://github.com/android/nowinandroid) (Tool, phase 2)
-- [Play Console Help: Publish your app](https://support.google.com/googleplay/android-developer/answer/9859751?hl=en) (Doc, phase 3)
+### 1. Learning Language and Platform Fundamentals
+
+Working through structured lessons in Swift, Kotlin, or a cross-platform framework like Flutter or React Native, writing small exercises daily. By the end, the person can build simple screens, handle user input, and run apps on a simulator or device.
+
+**Typical time:** 2–3 months · **Done when:** A GitHub repo of completed tutorial exercises and small practice apps.
+
+**Resources:**
+
+- [Develop in Swift Tutorials (Apple)](https://developer.apple.com/tutorials/develop-in-swift/welcome-to-develop-in-swift-tutorials) (Course)
+- [Flutter Documentation](https://docs.flutter.dev/) (Doc)
+- [Android Basics with Compose (Google)](https://developer.android.com/courses/android-basics-compose/course) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/mobile-app-developer/learning-language-and-platform-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Complete Solo Apps
+
+Designing and coding two or three full apps from scratch that use networking, local storage, navigation, and third-party APIs, debugging their own problems without a tutorial to follow. They produce polished, working apps that show real architectural decisions.
+
+**Typical time:** 3–4 months · **Done when:** A GitHub repo with a README and screenshots for a fully functional original app.
+
+**Resources:**
+
+- [Now in Android sample app (official reference app)](https://github.com/android/nowinandroid) (Tool)
+- [Android Basics with Compose and Firebase](https://developer.android.com/courses/android-basics-compose-firebase/course) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/mobile-app-developer/building-complete-solo-apps?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Shipping to App Stores
+
+Preparing an app for release by handling signing, store listings, privacy policies, crash reporting, and review feedback, then publishing it and pushing updates based on real user reports. This proves they can take software all the way to production.
+
+**Typical time:** 1–2 months · **Done when:** A live App Store or Google Play listing link for their published app.
+
+**Resources:**
+
+- [Play Console Help: Publish your app](https://support.google.com/googleplay/android-developer/answer/9859751?hl=en) (Doc)
+- [App Store Connect Help: Add a new app](https://developer.apple.com/help/app-store-connect/create-an-app-record/add-a-new-app/) (Doc)
+- [fastlane docs](https://docs.fastlane.tools/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/mobile-app-developer/shipping-to-app-stores?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Applying and Interviewing for Roles
+
+Packaging the portfolio, contributing to open-source or freelance gigs for references, practicing coding and system design interviews, and applying to mobile developer positions. The phase ends with a signed offer or paid contract.
+
+**Typical time:** 2–4 months · **Done when:** A signed job offer letter or freelance contract for mobile development work.
+
+**Resources:**
+
+- [Tech Interview Handbook](https://www.techinterviewhandbook.org/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/mobile-app-developer/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Delivering Features on Teams
+
+Working inside a production codebase, shipping features through code review, CI pipelines, testing, and release cycles while collaborating with designers and backend engineers. They prove they can own features end to end in a professional team environment.
+
+**Typical time:** 1–2 years · **Done when:** Release notes or a merged pull request credited to them for a shipped production feature.
+
+**Resources:**
+
+- [GitHub Actions Quickstart](https://docs.github.com/en/actions/get-started/quickstart) (Doc)
+- [Fundamentals of testing Android apps](https://developer.android.com/training/testing/fundamentals) (Doc)
+- [Now in Android (production-quality codebase)](https://github.com/android/nowinandroid) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/mobile-app-developer/delivering-features-on-teams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

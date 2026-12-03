@@ -17,11 +17,106 @@
 | 6 | [Passing Licensing Examinations](https://roadmates.co/roadmaps/veterinarian/passing-licensing-examinations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | A veterinary license or professional registration certificate. |
 | 7 | [Practicing As Treating Veterinarian](https://roadmates.co/roadmaps/veterinarian/practicing-as-treating-veterinarian?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | An employment contract or practice listing naming you as a licensed veterinarian. |
 
-## Free resources
+## Phase by phase
 
-- [AAVMC Pre-Vet Students: How to Apply](https://www.aavmc.org/becoming-a-veterinarian/how-to-apply/) (Doc, phase 1)
-- [Veterinary Partner (VIN)](https://veterinarypartner.vin.com/default.asp) (Doc, phase 2)
-- [AVMA Accredited Veterinary Colleges](https://www.avma.org/education/center-for-veterinary-accreditation/accredited-veterinary-colleges) (Doc, phase 3)
+### 1. Completing Prerequisite Science Coursework
+
+Taking biology, chemistry, organic chemistry, physics, and biochemistry while keeping grades competitive. Ends with all prerequisite courses done for target vet programs.
+
+**Typical time:** 2–4 years · **Done when:** An academic transcript showing completed prerequisite courses with grades.
+
+**Resources:**
+
+- [AAVMC Pre-Vet Students: How to Apply](https://www.aavmc.org/becoming-a-veterinarian/how-to-apply/) (Doc)
+- [Khan Academy (Biology, Chemistry, Physics)](https://www.khanacademy.org/) (Course)
+- [Khan Academy Organic Chemistry](https://www.khanacademy.org/science/organic-chemistry-essentials/x1918b84b5bb1f2e6:welcome-to-organic-chemistry) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/veterinarian/completing-prerequisite-science-coursework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Logging Hands-on Animal Hours
+
+Working or volunteering alongside veterinarians in clinics, shelters, farms, or labs to build supervised experience across species. Produces documented hours and relationships that lead to recommendation letters.
+
+**Typical time:** 1–2 years · **Done when:** A signed log of supervised veterinary and animal experience hours.
+
+**Resources:**
+
+- [Veterinary Partner (VIN)](https://veterinarypartner.vin.com/default.asp) (Doc)
+- [AAVMC Pre-Vet Students Guidance](https://www.aavmc.org/becoming-a-veterinarian/how-to-apply/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/veterinarian/logging-hands-on-animal-hours?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Applying to Veterinary Schools
+
+Taking any required entrance exams, writing personal statements, securing references, and interviewing at accredited programs. Ends with an offer of admission.
+
+**Typical time:** 6–12 months · **Done when:** An acceptance letter from an accredited veterinary school.
+
+**Resources:**
+
+- [AVMA Accredited Veterinary Colleges](https://www.avma.org/education/center-for-veterinary-accreditation/accredited-veterinary-colleges) (Doc)
+- [VMCAS – How to Apply (AAVMC)](https://www.aavmc.org/additional-pages/vmcas.aspx) (Doc)
+- [AAVMC How to Apply to Veterinary School (PDF)](https://www.aavmc.org/wp-content/uploads/2024/11/How-to-Apply.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/veterinarian/applying-to-veterinary-schools?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Studying Preclinical Veterinary Sciences
+
+Mastering anatomy, physiology, pharmacology, pathology, and microbiology through lectures, labs, and dissections. Proves foundational knowledge by passing preclinical exams.
+
+**Typical time:** 2–3 years · **Done when:** A transcript showing passed preclinical years of the veterinary program.
+
+**Resources:**
+
+- [Miller's Anatomy of the Dog (Elsevier)](https://shop.elsevier.com/books/millers-anatomy-of-the-dog/evans/978-1-4377-0812-7) (Book)
+- [Merck Veterinary Manual](https://www.merckvetmanual.com/) (Doc)
+- [WikiVet](https://en.wikivet.net/WikiVet_Introduction) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/veterinarian/studying-preclinical-veterinary-sciences?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Rotating Through Clinical Cases
+
+Working supervised clinical rotations in surgery, internal medicine, emergency, and large or small animal practice, managing real patients. Ends with graduation as a veterinary degree holder.
+
+**Typical time:** 1–2 years · **Done when:** A veterinary degree diploma (e.g. DVM, VMD, or BVSc).
+
+**Resources:**
+
+- [VETgirl Veterinary Continuing Education Podcasts](https://podcasts.apple.com/us/podcast/vetgirl-veterinary-continuing-education-podcasts/id890669474) (Podcast)
+- [Merck Veterinary Manual](https://www.merckvetmanual.com/) (Doc)
+- [Veterinary Information Network (VIN)](https://vin.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/veterinarian/rotating-through-clinical-cases?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Passing Licensing Examinations
+
+Preparing for and sitting the national licensing exam and any regional requirements (e.g. NAVLE in the US, or registration with the RCVS in the UK). Ends with legal authorization to practice.
+
+**Typical time:** 3–6 months · **Done when:** A veterinary license or professional registration certificate.
+
+**Resources:**
+
+- [RCVS – Join the Register of Veterinary Surgeons](https://www.rcvs.org.uk/veterinary-professionals/registration/join-the-register-of-veterinary-surgeons) (Doc)
+- [ICVA – NAVLE](https://www.icva.net/navle/) (Doc)
+- [CVMA – NAVLE (Canada)](https://www.canadianveterinarians.net/accreditation-and-national-examining-board/national-examining-board/north-american-veterinary-licensing-examination-navle/) (Doc)
+- [NAVLE Candidate Handbook](https://www.icva.net/image/cache/NAVLE_Candidate_Handbook.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/veterinarian/passing-licensing-examinations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Practicing As Treating Veterinarian
+
+Diagnosing and treating patients independently in a clinic, hospital, or field practice, often starting under mentorship or an internship. Proves competence by managing a full caseload on your own.
+
+**Typical time:** 1–2 years · **Done when:** An employment contract or practice listing naming you as a licensed veterinarian.
+
+**Resources:**
+
+- [AVMA MyVetLife – New Veterinarian Career](https://myvetlife.avma.org/new-veterinarian/your-career) (Doc)
+- [AAHA Guidelines](https://www.aaha.org/for-veterinary-professionals/aaha-guidelines/) (Doc)
+- [VETgirl Veterinary Continuing Education Podcasts](https://podcasts.apple.com/us/podcast/vetgirl-veterinary-continuing-education-podcasts/id890669474) (Podcast)
+- [Veterinary Information Network (VIN)](https://vin.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/veterinarian/practicing-as-treating-veterinarian?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

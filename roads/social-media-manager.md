@@ -15,11 +15,77 @@
 | 4 | [Landing a Paid Role](https://roadmates.co/roadmaps/social-media-manager/landing-a-paid-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | A signed offer letter or a paid monthly retainer contract. |
 | 5 | [Owning Strategy and Reporting](https://roadmates.co/roadmaps/social-media-manager/owning-strategy-and-reporting?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A quarterly performance report showing goals set versus results achieved for an account you manage. |
 
-## Free resources
+## Phase by phase
 
-- [Social Media Marketing Podcast (Social Media Examiner)](https://podcasts.apple.com/us/podcast/social-media-marketing-podcast/id549899114) (Podcast, phase 1)
-- [Canva](https://www.canva.com/) (Tool, phase 2)
-- [Later Blog for Social Media Managers](https://later.com/blog/category/social-media-managers/) (Article, phase 3)
+### 1. Studying Platforms and Analytics
+
+Learning how each major platform's algorithm, content formats, and native analytics work by consuming and dissecting top-performing brand accounts. Produces a written teardown of several brands' strategies and a basic grasp of metrics like reach, engagement rate, and conversions.
+
+**Typical time:** 3–4 weeks · **Done when:** A shared document with teardowns of 3–5 brand social accounts and their key metrics.
+
+**Resources:**
+
+- [Social Media Marketing Podcast (Social Media Examiner)](https://podcasts.apple.com/us/podcast/social-media-marketing-podcast/id549899114) (Podcast)
+- [How Meta Business Suite Works (Meta Business Help Center)](https://www.facebook.com/business/help/205614130852988) (Doc)
+- [Sprout Social Data Reports & Index](https://sproutsocial.com/insights/data/) (Article)
+- [HubSpot Academy Social Media Courses](https://www.hubspot.com/resources/courses/social-media) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/social-media-manager/studying-platforms-and-analytics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Growing a Test Account
+
+Running your own niche account or a mock brand account, posting consistently, experimenting with formats, and tracking what moves the numbers. Ends with measurable growth and a clear record of what worked and why.
+
+**Typical time:** 2–3 months · **Done when:** Analytics screenshots showing follower and engagement growth over 60+ days of consistent posting.
+
+**Resources:**
+
+- [Canva](https://www.canva.com/) (Tool)
+- [Later Blog: Social Media & Influencer Marketing Tips](https://later.com/blog/) (Article)
+- [Social Media Examiner Shows](https://www.socialmediaexaminer.com/shows/) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/social-media-manager/growing-a-test-account?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Managing Real Client Accounts
+
+Taking on volunteer, freelance, or small-business clients and planning content calendars, creating posts, scheduling, and handling community replies for them. Produces before-and-after results and client testimonials.
+
+**Typical time:** 3–6 months · **Done when:** A portfolio case study with a client's before-and-after metrics plus a testimonial.
+
+**Resources:**
+
+- [Later Blog for Social Media Managers](https://later.com/blog/category/social-media-managers/) (Article)
+- [Hug Your Haters by Jay Baer](https://www.penguinrandomhouse.com/books/533148/hug-your-haters-by-jay-baer/) (Book)
+- [Buffer: Social Media Scheduling Tools Guide](https://buffer.com/resources/social-media-scheduling-tools/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/social-media-manager/managing-real-client-accounts?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing a Paid Role
+
+Packaging case studies into a portfolio site, applying to in-house or agency social media roles, and completing strategy tasks in interviews. Ends with a signed offer or retainer-based freelance contracts.
+
+**Typical time:** 1–3 months · **Done when:** A signed offer letter or a paid monthly retainer contract.
+
+**Resources:**
+
+- [Rachel Karten (Link in Bio)](https://substack.com/@rachelkarten) (Person)
+- [Hootsuite: Social Media Training Courses & Certifications](https://blog.hootsuite.com/brand-certifications-social-media-marketing/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/social-media-manager/landing-a-paid-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Owning Strategy and Reporting
+
+Running a brand's full social strategy: setting quarterly goals, managing budgets and paid campaigns, coordinating creators or designers, and reporting results to stakeholders. Proves you can tie social activity to business outcomes.
+
+**Typical time:** 6–12 months · **Done when:** A quarterly performance report showing goals set versus results achieved for an account you manage.
+
+**Resources:**
+
+- [Google Analytics Documentation](https://developers.google.com/analytics) (Doc)
+- [Sprout Social Index Edition XVII](https://media.sproutsocial.com/uploads/Sprout-Social-Index-Edition-XVII-Accelerate.pdf) (Article)
+- [Social Media Marketing Talk Show](https://podcasts.apple.com/us/podcast/social-media-marketing-talk-show/id1260066861) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/social-media-manager/owning-strategy-and-reporting?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

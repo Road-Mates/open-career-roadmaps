@@ -16,11 +16,75 @@
 | 5 | [Building Residencies and Following](https://roadmates.co/roadmaps/dj/building-residencies-and-following?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A press kit link plus a confirmed recurring residency or booking calendar. |
 | 6 | [Producing Tracks and Touring](https://roadmates.co/roadmaps/dj/producing-tracks-and-touring?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A label release link or tour poster with out-of-town headline or support dates. |
 
-## Free resources
+## Phase by phase
 
-- [Mixxx free DJ software (wiki)](https://github.com/mixxxdj/mixxx/wiki) (Tool, phase 1)
-- [Bandcamp](https://bandcamp.com/about_playlists) (Tool, phase 2)
-- [Mixcloud: How to upload](https://help.mixcloud.com/hc/en-us/articles/360005918580-How-do-I-upload-on-Mixcloud) (Doc, phase 3)
+### 1. Learning Beatmatching and Controller Basics
+
+Practicing daily on a controller or decks to beatmatch by ear, phrase-match, use EQs and set gain levels cleanly. By the end, the person can blend two tracks smoothly without relying on the sync button.
+
+**Typical time:** 1–2 months · **Done when:** A 10-minute unedited recording of clean transitions mixed without sync.
+
+**Resources:**
+
+- [How to DJ Right – Broughton & Brewster](https://openlibrary.org/books/OL24747160M/How_to_DJ_right) (Book)
+- [Mixxx free DJ software (wiki)](https://github.com/mixxxdj/mixxx/wiki) (Tool)
+- [Digital DJ Tips (YouTube)](https://www.youtube.com/@digitaldjtips) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dj/learning-beatmatching-and-controller-basics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Digging and Building a Library
+
+Shifting focus from technique to sourcing music: buying tracks, organizing crates, tagging by key, energy and genre, and defining a personal sound. Produces a curated, cue-pointed library ready for real sets.
+
+**Typical time:** 1–2 months · **Done when:** A screenshot of an organized library with 300+ tagged, cue-pointed tracks.
+
+**Resources:**
+
+- [Bandcamp](https://bandcamp.com/about_playlists) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dj/digging-and-building-a-library?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Recording and Publishing Mixes
+
+Planning and recording full 60-minute sets that tell a story with energy flow, then publishing them online. Produces a portfolio of mixes that shows a consistent style to promoters.
+
+**Typical time:** 2–3 months · **Done when:** A Mixcloud or SoundCloud link with at least 3 published hour-long mixes.
+
+**Resources:**
+
+- [Mixcloud: How to upload](https://help.mixcloud.com/hc/en-us/articles/360005918580-How-do-I-upload-on-Mixcloud) (Doc)
+- [Resident Advisor podcast (RA.300 DJ Harvey)](https://soundcloud.com/resident-advisor/ra300-dj-harvey) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dj/recording-and-publishing-mixes?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Playing First Live Gigs
+
+Networking with local promoters, playing house parties, bar nights and opening slots, and learning to read a real crowd on club equipment. Proves the person can handle a live room under pressure.
+
+**Typical time:** 3–6 months · **Done when:** A flyer or video clip from a public gig where you were on the lineup.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dj/playing-first-live-gigs?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Building Residencies and Following
+
+Securing recurring slots, growing social media and a mailing list, and creating a press kit with photos, bio and mixes. The person turns one-off gigs into regular, paid bookings.
+
+**Typical time:** 6–12 months · **Done when:** A press kit link plus a confirmed recurring residency or booking calendar.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dj/building-residencies-and-following?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Producing Tracks and Touring
+
+Releasing original tracks or edits to stand out, getting booked outside the home city, and negotiating fees. This establishes the person as a recognized artist rather than only a local selector.
+
+**Typical time:** 1–3 years · **Done when:** A label release link or tour poster with out-of-town headline or support dates.
+
+**Resources:**
+
+- [Making Music – Dennis DeSantis (Ableton)](https://www.ableton.com/en/press/press-archive/ableton-publishes-making-music-book/) (Book)
+- [Ableton Learning Music](https://www.ableton.com/en/blog/learn-music-in-your-browser/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dj/producing-tracks-and-touring?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -15,11 +15,73 @@
 | 4 | [Landing an SEO Role](https://roadmates.co/roadmaps/seo-specialist/landing-an-seo-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | A signed job offer or contracts with at least two retained SEO clients. |
 | 5 | [Owning Organic Growth Strategy](https://roadmates.co/roadmaps/seo-specialist/owning-organic-growth-strategy?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A report showing year-over-year organic traffic and conversion growth attributed to your strategy. |
 
-## Free resources
+## Phase by phase
 
-- [Google Search Central SEO Learning Paths (curated YouTube playlists)](https://developers.google.com/search/blog/2026/10/seo-learning-paths) (Course, phase 1)
-- [Ahrefs Webmaster Tools (free)](https://ahrefs.com/webmaster-tools) (Tool, phase 2)
-- [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) (Tool, phase 3)
+### 1. Learning Search Fundamentals
+
+Studying how search engines crawl, index and rank pages through Google's documentation and free courses, and learning keyword research, on-page optimization and basic technical SEO concepts. By the end, the person can explain ranking factors and run a basic audit on any page.
+
+**Typical time:** 1–2 months · **Done when:** A written on-page audit of a real website with prioritized recommendations.
+
+**Resources:**
+
+- [Google Search Central SEO Learning Paths (curated YouTube playlists)](https://developers.google.com/search/blog/2026/10/seo-learning-paths) (Course)
+- [Google Search Central YouTube Channel](https://m.youtube.com/c/GoogleSearchCentral) (Video)
+- [How Google Search Works (Google Search Central)](https://developers.google.com/search/docs/fundamentals/how-search-works) (Doc)
+- [Search Off the Record (Google Search podcast)](https://developers.google.com/search/podcasts/search-off-the-record) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/seo-specialist/learning-search-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Ranking Your Own Site
+
+Building and optimizing a personal website or niche blog: doing keyword research, publishing targeted content, fixing technical issues, and setting up Google Search Console and analytics. This produces firsthand evidence that the person can move pages up in search results.
+
+**Typical time:** 3–6 months · **Done when:** Search Console screenshot showing growing impressions and pages ranking for target keywords.
+
+**Resources:**
+
+- [Ahrefs Webmaster Tools (free)](https://ahrefs.com/webmaster-tools) (Tool)
+- [Ahrefs Academy](https://ahrefs.com/academy) (Course)
+- [Ahrefs YouTube Channel](https://www.youtube.com/c/AhrefsCom) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/seo-specialist/ranking-your-own-site?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Optimizing Sites for Clients
+
+Taking on real projects for small businesses, nonprofits or freelance clients: conducting technical audits, implementing fixes, building links, and reporting results. The person produces measurable traffic or ranking improvements for sites they don't own.
+
+**Typical time:** 3–6 months · **Done when:** A case study showing before-and-after organic traffic for a client site.
+
+**Resources:**
+
+- [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) (Tool)
+- [The Art of SEO, 4th Edition (O'Reilly)](https://www.oreilly.com/library/view/the-art-of/9781098102609/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/seo-specialist/optimizing-sites-for-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing an SEO Role
+
+Packaging case studies into a portfolio, earning tool certifications like Google Analytics or Semrush, and applying to agency or in-house SEO positions while doing tool-based assessment tasks. The phase ends with a signed offer or a steady roster of paying clients.
+
+**Typical time:** 1–3 months · **Done when:** A signed job offer or contracts with at least two retained SEO clients.
+
+**Resources:**
+
+- [Semrush Academy Courses & Certifications](https://www.semrush.com/academy/courses/career/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/seo-specialist/landing-an-seo-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Owning Organic Growth Strategy
+
+Running full SEO strategy for sites at scale: prioritizing technical, content and link-building work, forecasting traffic, and coordinating with developers and writers. The person proves they can deliver sustained organic growth and tie it to business revenue.
+
+**Typical time:** 1–2 years · **Done when:** A report showing year-over-year organic traffic and conversion growth attributed to your strategy.
+
+**Resources:**
+
+- [Aleyda Solis](https://www.aleydasolis.com/en/) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/seo-specialist/owning-organic-growth-strategy?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

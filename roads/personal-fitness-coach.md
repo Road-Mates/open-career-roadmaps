@@ -16,11 +16,92 @@
 | 5 | [Building an Independent Client Base](https://roadmates.co/roadmaps/personal-fitness-coach/building-an-independent-client-base?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A client roster or booking dashboard showing 15+ recurring paying clients you acquired yourself. |
 | 6 | [Specializing and Scaling Offerings](https://roadmates.co/roadmaps/personal-fitness-coach/specializing-and-scaling-offerings?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A live sales page or class schedule for a niche group or online program with paying members. |
 
-## Free resources
+## Phase by phase
 
-- [ExRx.net Exercise Directory](https://exrx.net/WorkoutWebApp/BrowseExercises) (Tool, phase 1)
-- [ExRx.net Exercise, Muscle and Program Notes](https://exrx.net/Notes/Notes) (Article, phase 2)
-- [ExRx.net Exercises Panel](https://exrx.net/WorkoutWebApp/Exercises) (Tool, phase 3)
+### 1. Training Your Own Body
+
+Follow a structured strength and conditioning program consistently while logging every session, learning technique for the core lifts and movement patterns firsthand. By the end you have months of training data and a visible, measurable change in your own performance.
+
+**Typical time:** 3–6 months · **Done when:** A training log spanning at least 3 months showing progressive load increases on core lifts.
+
+**Resources:**
+
+- [ExRx.net Exercise Directory](https://exrx.net/WorkoutWebApp/BrowseExercises) (Tool)
+- [Starting Strength – Get Started (Mark Rippetoe)](https://startingstrength.com/get-started) (Book)
+- [Jeff Nippard (YouTube)](https://www.youtube.com/c/JeffNippard) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/personal-fitness-coach/training-your-own-body?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Studying for Certification Exam
+
+Work through anatomy, exercise physiology, program design, and client safety material from an accredited personal training body (e.g. NASM or ACE in the US, a Level 3 qualification in the UK), alongside CPR/first aid. You finish with a recognized credential that makes you insurable and hireable.
+
+**Typical time:** 2–4 months · **Done when:** An accredited personal trainer certificate plus a current CPR/first aid card.
+
+**Resources:**
+
+- [ExRx.net Exercise, Muscle and Program Notes](https://exrx.net/Notes/Notes) (Article)
+- [The Stronger By Science Podcast](https://www.strongerbyscience.com/podcast/) (Podcast)
+- [NASM Certified Personal Trainer (CPT)](https://www.nasm.org/products/become-a-personal-trainer) (Doc)
+- [ACE Certification Accreditation (NCCA)](https://www.acefitness.org/fitness-certifications/accreditation/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/personal-fitness-coach/studying-for-certification-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Coaching Free Practice Clients
+
+Take on a handful of friends or volunteers, run assessments, write individualized programs, and coach them through sessions while tracking their progress. You learn cueing, adjusting for injuries, and keeping people consistent, and you produce documented results and testimonials.
+
+**Typical time:** 2–3 months · **Done when:** Before/after progress records and written testimonials from at least 3 practice clients.
+
+**Resources:**
+
+- [ExRx.net Exercises Panel](https://exrx.net/WorkoutWebApp/Exercises) (Tool)
+- [Renaissance Periodization (YouTube)](https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg) (Video)
+- [ACSM Physical Activity Guidelines](https://acsm.org/education-resources/trending-topics-resources/physical-activity-guidelines/) (Doc)
+- [The Strength Coach Podcast (Mike Boyle)](https://podcasts.apple.com/us/podcast/the-strength-coach-podcast/id267200514) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/personal-fitness-coach/coaching-free-practice-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Working Gym Floor Shifts
+
+Get hired at a commercial gym or studio and coach paying members under an established system, handling sales consults, scheduling, and back-to-back sessions. You prove you can retain clients and fill a session calendar week after week.
+
+**Typical time:** 6–18 months · **Done when:** A schedule or payroll record showing 15+ paid client sessions per week.
+
+**Resources:**
+
+- [The Strength Coach Podcast](https://podcasts.apple.com/us/podcast/the-strength-coach-podcast/id267200514) (Podcast)
+- [Fitness Business Musings with Mark Fisher](https://podcasts.apple.com/us/podcast/fitness-business-musings-with-mark-fisher/id1683392695) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/personal-fitness-coach/working-gym-floor-shifts?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Building an Independent Client Base
+
+Set up your own business with liability insurance, pricing, payment systems, and a marketing channel such as referrals, local partnerships, or online content. You shift from being handed clients to generating and converting your own leads, ending with a self-sustaining roster.
+
+**Typical time:** 6–12 months · **Done when:** A client roster or booking dashboard showing 15+ recurring paying clients you acquired yourself.
+
+**Resources:**
+
+- [Business for Unicorns Podcast](https://businessforunicorns.com/podcast/mark-fisher-fitness-marketing-mistakes-with-mark-fisher/) (Podcast)
+- [Fitness Business Musings with Mark Fisher](https://podcasts.apple.com/us/podcast/fitness-business-musings-with-mark-fisher/id1683392695) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/personal-fitness-coach/building-an-independent-client-base?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Specializing and Scaling Offerings
+
+Pick a niche such as strength, pre/postnatal, or athletic performance, add specialized education, and build scalable offers like small-group classes or online programs. You produce a distinct offering that raises income per hour beyond one-to-one sessions.
+
+**Typical time:** 6–12 months · **Done when:** A live sales page or class schedule for a niche group or online program with paying members.
+
+**Resources:**
+
+- [NSCA Certification Handbook](https://www.nsca.com/globalassets/certification/certification-pdfs/certification-handbook.pdf) (Doc)
+- [NSCA Coaching Podcast: Brianna Battles on Pregnant & Postpartum Athletes](https://www.nsca.com/education/podcasts/nsca-coaching-podcast/season-8/season-8-episode-18/) (Podcast)
+- [ACE Personal Trainer + Active Aging Coach Bundle](https://www.acefitness.org/fitness-certifications/bundles/personal-training-active-aging-coach/) (Doc)
+- [NSCA CSCS Certification](https://www.nsca.com/certification/cscs/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/personal-fitness-coach/specializing-and-scaling-offerings?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

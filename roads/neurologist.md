@@ -18,11 +18,107 @@
 | 7 | [Passing Specialty Board Certification](https://roadmates.co/roadmaps/neurologist/passing-specialty-board-certification?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | Board certification certificate in neurology and full medical license. |
 | 8 | [Practicing Independently As Attending](https://roadmates.co/roadmaps/neurologist/practicing-independently-as-attending?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | Hospital privileges letter or employment contract as attending neurologist. |
 
-## Free resources
+## Phase by phase
 
-- [AAMC Premed Resources and Medical Career Fairs](https://students-residents.aamc.org/applying-medical-school/medical-career-fairs-and-premed-resources) (Doc, phase 1)
-- [USMLE Step 1 (Official)](https://www.usmle.org/step-exams/step-1) (Doc, phase 2)
-- [AAN Advice to Medical Students Studying Neurology](https://www.aan.com/globals/axon/assets/4673.pdf) (Article, phase 3)
+### 1. Completing Premedical Science Coursework
+
+Taking biology, chemistry, physics and math courses (or the equivalent pre-med track in your country) while gaining clinical exposure through volunteering or shadowing. Ends with a competitive academic record and the entrance exam score (e.g. the MCAT in the US) needed to apply to medical school.
+
+**Typical time:** 2–4 years · **Done when:** Transcript showing completed prerequisites plus an official entrance exam score report.
+
+**Resources:**
+
+- [AAMC Premed Resources and Medical Career Fairs](https://students-residents.aamc.org/applying-medical-school/medical-career-fairs-and-premed-resources) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/completing-premedical-science-coursework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Learning Preclinical Medical Sciences
+
+Studying anatomy, physiology, pharmacology, pathology and neuroscience in lectures, labs and exams. Ends with passing the first national licensing exam step (e.g. USMLE Step 1).
+
+**Typical time:** 1.5–2 years · **Done when:** Passing result for the first medical licensing exam step.
+
+**Resources:**
+
+- [USMLE Step 1 (Official)](https://www.usmle.org/step-exams/step-1) (Doc)
+- [Ninja Nerd (Medical Science Lectures)](https://x.com/ninjanerdsci?lang=en) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/learning-preclinical-medical-sciences?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Rotating Through Clinical Clerkships
+
+Working on hospital wards across specialties, including a neurology clerkship and sub-internship, taking histories and presenting patients. Produces strong evaluations, neurology recommendation letters and a medical degree.
+
+**Typical time:** 2 years · **Done when:** Medical degree diploma plus neurology clerkship evaluation or recommendation letter.
+
+**Resources:**
+
+- [AAN Advice to Medical Students Studying Neurology](https://www.aan.com/globals/axon/assets/4673.pdf) (Article)
+- [AAN Neurology Resources for Medical Students](https://www.aan.com/tools-and-resources/medical-students/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/rotating-through-clinical-clerkships?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Applying and Matching Residency
+
+Writing a personal statement, submitting applications to neurology training programs, and interviewing. Ends with a confirmed neurology residency position.
+
+**Typical time:** 4–6 months · **Done when:** Residency match or training post offer letter for neurology.
+
+**Resources:**
+
+- [AAMC MyERAS Program Signaling](https://students-residents.aamc.org/applying-residencies-eras/program-signaling-2025-myeras-application-season) (Doc)
+- [NRMP – National Resident Matching Program](https://www.nrmp.org/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/applying-and-matching-residency?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Managing Patients As Intern
+
+Working as a first-year physician in internal medicine, carrying a patient list, writing orders and handling overnight calls under supervision. Ends with completed intern year and the final licensing exam step passed.
+
+**Typical time:** 1 year · **Done when:** Certificate of internship completion and final licensing exam pass letter.
+
+**Resources:**
+
+- [AAN Tools and Resources for Residents and Fellows](https://www.aan.com/tools-resources/residents-fellows) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/managing-patients-as-intern?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Training in Clinical Neurology
+
+Diagnosing and treating stroke, epilepsy, MS, movement disorders and neuromuscular disease on inpatient, outpatient and consult services, while learning EEG, EMG and neuroimaging interpretation. Ends with residency completion with progressively independent decision-making.
+
+**Typical time:** 3 years · **Done when:** Neurology residency completion certificate.
+
+**Resources:**
+
+- [AAN Core Curricula for Residents and Fellows](https://www.aan.com/tools-resources/academic-core-curricula) (Course)
+- [AAN Consortium of Neurology Residents & Fellows](https://www.aan.com/tools-resources/resident-fellow-resources) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/training-in-clinical-neurology?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Passing Specialty Board Certification
+
+Studying for and sitting the neurology specialty board exam (e.g. ABPN in the US or the specialty certificate in the UK) and obtaining a full unrestricted medical license. Produces independent authority to practice as a neurologist.
+
+**Typical time:** 3–6 months · **Done when:** Board certification certificate in neurology and full medical license.
+
+**Resources:**
+
+- [Continuum: Lifelong Learning in Neurology](https://www.ovid.com/jnls/continuum) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/passing-specialty-board-certification?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 8. Practicing Independently As Attending
+
+Running your own clinic and inpatient service, seeing patients without supervision, optionally after a 1–2 year subspecialty fellowship such as stroke or epilepsy. Proves the goal through hospital credentials and an established patient panel.
+
+**Typical time:** Ongoing · **Done when:** Hospital privileges letter or employment contract as attending neurologist.
+
+**Resources:**
+
+- [Continuum Audio (AAN)](https://learning.aan.com/courses/73290) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/neurologist/practicing-independently-as-attending?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

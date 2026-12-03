@@ -16,11 +16,93 @@
 | 5 | [Logging Qualifying Investment Experience](https://roadmates.co/roadmaps/cfa-charterholder/logging-qualifying-investment-experience?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 0–3 years | A completed work-experience record in your CFA Institute account meeting the required hour threshold. |
 | 6 | [Applying for Charter Membership](https://roadmates.co/roadmaps/cfa-charterholder/applying-for-charter-membership?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 months | Your official CFA charter certificate or listing in the CFA Institute member directory. |
 
-## Free resources
+## Phase by phase
 
-- [300Hours CFA Guides](https://300hours.com/cfa/) (Article, phase 1)
-- [AnalystPrep YouTube](https://www.youtube.com/@analystprep) (Video, phase 2)
-- [CFA Program Curriculum](https://www.cfainstitute.org/programs/cfa-program/curriculum) (Doc, phase 3)
+### 1. Confirming Eligibility and Enrolling
+
+Check that you meet the entry requirements: a bachelor's degree, being within a set window of graduating, or enough combined work and university hours. Then create a CFA Institute account, pay the enrollment and Level I fees, and pick an exam window. You finish with a booked exam date and a study plan built around roughly 300 hours of prep.
+
+**Typical time:** 1–2 weeks · **Done when:** CFA Institute Level I registration confirmation email showing your exam window.
+
+**Resources:**
+
+- [300Hours CFA Guides](https://300hours.com/cfa/) (Article)
+- [CFA Program Policies](https://www.cfainstitute.org/programs/cfa-program/policies) (Doc)
+- [CFA Exam Information](https://www.cfainstitute.org/programs/cfa-program/exam) (Doc)
+- [CFA Program Enrollment Requirements](https://help.cfainstitute.org/article/Enrollment-Requirements) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/cfa-charterholder/confirming-eligibility-and-enrolling?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Grinding Level I Fundamentals
+
+Work through the full Level I curriculum: ethics, quantitative methods, economics, financial reporting, corporate finance, equity, fixed income, derivatives and alternatives. Drill question banks and take timed mock exams. You finish by sitting and passing the Level I computer-based exam.
+
+**Typical time:** 4–6 months · **Done when:** Level I exam result email from CFA Institute showing a pass.
+
+**Resources:**
+
+- [AnalystPrep YouTube](https://www.youtube.com/@analystprep) (Video)
+- [Kaplan Schweser Free CFA Study Materials](https://www.schweser.com/cfa/free-study-materials) (Course)
+- [CFA Program Level I Exam](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam) (Doc)
+- [CFA Institute Code of Ethics and Standards of Professional Conduct](https://www.cfainstitute.org/standards/professionals/code-ethics-standards) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/cfa-charterholder/grinding-level-i-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Mastering Level II Valuation
+
+Shift from breadth to applied analysis, using vignette-style item sets on asset valuation, financial statement adjustments and modeling. Practice solving case-based questions under time pressure, then sit and pass the Level II exam.
+
+**Typical time:** 5–7 months · **Done when:** Level II exam result email from CFA Institute showing a pass.
+
+**Resources:**
+
+- [Mark Meldrum](https://www.markmeldrum.com/) (Person)
+- [CFA Program Curriculum](https://www.cfainstitute.org/programs/cfa-program/curriculum) (Doc)
+- [CFA Program Level II Exam](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/cfa-charterholder/mastering-level-ii-valuation?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Writing Level III Portfolio Answers
+
+Study portfolio management, wealth planning and your chosen specialization pathway. Practice writing concise constructed-response answers to past essay questions, which is a different skill from multiple-choice drilling. You finish by sitting and passing the Level III exam.
+
+**Typical time:** 5–7 months · **Done when:** Level III exam result email from CFA Institute showing a pass.
+
+**Resources:**
+
+- [Level III Specialized Pathways](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam/specialized-pathways) (Doc)
+- [Standards of Practice Handbook, 12th Edition](https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf) (Book)
+- [Enterprising Investor Podcast](https://podcasts.apple.com/us/podcast/enterprising-investor/id268942353) (Podcast)
+- [CFA Program Level III Exam](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/cfa-charterholder/writing-level-iii-portfolio-answers?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Logging Qualifying Investment Experience
+
+Build up the required hours of relevant work in the investment decision-making process, such as analysis, portfolio management or risk. This often overlaps with the exam phases. Document your roles, duties and hours, and line up supervisors or colleagues who can serve as professional references.
+
+**Typical time:** 0–3 years · **Done when:** A completed work-experience record in your CFA Institute account meeting the required hour threshold.
+
+**Resources:**
+
+- [300Hours CFA Work Experience Requirements](https://300hours.com/cfa-work-experience-requirements/) (Article)
+- [How to Become a CFA Charterholder](https://www.cfainstitute.org/programs/cfa-program/charter) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/cfa-charterholder/logging-qualifying-investment-experience?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Applying for Charter Membership
+
+Submit the CFA Institute membership application with your work-experience details, professional references and a signed professional conduct statement. Optionally join a local CFA society. Once you are approved, you receive the charter and can use the CFA designation.
+
+**Typical time:** 1–2 months · **Done when:** Your official CFA charter certificate or listing in the CFA Institute member directory.
+
+**Resources:**
+
+- [How to Become a CFA Charterholder](https://www.cfainstitute.org/programs/cfa-program/charter) (Doc)
+- [Code of Ethics and Standards of Professional Conduct (PDF)](https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/code-of-ethics-standards-professional-conduct.pdf) (Doc)
+- [Join CFA Institute](https://www.cfainstitute.org/membership) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/cfa-charterholder/applying-for-charter-membership?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

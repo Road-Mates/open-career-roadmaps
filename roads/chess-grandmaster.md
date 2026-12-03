@@ -15,11 +15,78 @@
 | 4 | [Competing in International Opens](https://roadmates.co/roadmaps/chess-grandmaster/competing-in-international-opens?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 years | FIDE profile showing the International Master title awarded. |
 | 5 | [Chasing Grandmaster Norms](https://roadmates.co/roadmaps/chess-grandmaster/chasing-grandmaster-norms?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–5 years | FIDE profile showing the Grandmaster title officially awarded. |
 
-## Free resources
+## Phase by phase
 
-- [Lichess Beginner Curriculum (Study)](https://lichess.org/study/Ztgx3vJq/MtdR3swx) (Course, phase 1)
-- [Perpetual Chess Podcast](https://podcasts.apple.com/us/podcast/perpetual-chess-podcast/id1185023674) (Podcast, phase 2)
-- [Saint Louis Chess Club lectures (YouTube)](https://m.youtube.com/user/STLChessClub) (Video, phase 3)
+### 1. Learning Rules and Tactics
+
+Learning how the pieces move, basic checkmates, and solving thousands of simple tactical puzzles while playing casual online games. By the end, the person reliably spots forks, pins, and mating patterns and has an established online rating.
+
+**Typical time:** 6–12 months · **Done when:** Screenshot of an online rating profile showing 1500+ rapid and 1000+ solved puzzles.
+
+**Resources:**
+
+- [Lichess Beginner Curriculum (Study)](https://lichess.org/study/Ztgx3vJq/MtdR3swx) (Course)
+- [GothamChess Lessons playlist](https://www.youtube.com/playlist?list=PLGkR-nJuGgO224SwtEjTXT11Dz4jdP8CO) (Video)
+- [Lichess Mate-in-1 Puzzles](https://lichess.org/training/mateIn1) (Tool)
+- [Lichess Puzzles (mixed tactics training)](https://lichess.org/training/mix) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-grandmaster/learning-rules-and-tactics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Playing Rated Over-the-board Tournaments
+
+Shifting from online casual play to classical-time-control rated tournaments, analyzing every game afterward and building a first opening repertoire. Produces an official national or FIDE rating that climbs steadily.
+
+**Typical time:** 1–3 years · **Done when:** Link to an official FIDE or national federation rating profile showing 1800+.
+
+**Resources:**
+
+- [Perpetual Chess Podcast](https://podcasts.apple.com/us/podcast/perpetual-chess-podcast/id1185023674) (Podcast)
+- [Chess-Results tournament database](https://chess-results.com/) (Tool)
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/e012023) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-grandmaster/playing-rated-over-the-board-tournaments?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Structured Training With Coach
+
+Working with a strong coach on deep calculation, endgame theory, positional understanding, and classic annotated games, with daily study hours replacing casual play. Ends with a solid master-level rating and a sound, prepared repertoire.
+
+**Typical time:** 2–4 years · **Done when:** FIDE rating profile showing 2200+ or a FIDE Master / national master title.
+
+**Resources:**
+
+- [Saint Louis Chess Club lectures (YouTube)](https://m.youtube.com/user/STLChessClub) (Video)
+- [Stockfish chess engine](https://github.com/official-stockfish/stockfish) (Tool)
+- [Advanced lectures with GM Varuzhan Akobian](https://www.youtube.com/playlist?list=PLVWaFpMwtaGguNTCmp2fAFJxhKi0JEpp6) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-grandmaster/structured-training-with-coach?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Competing in International Opens
+
+Traveling to strong international round-robins and Swiss opens to face titled players, doing targeted engine-assisted opening preparation against specific opponents. Proves elite-level performance by earning International Master norms and the IM title.
+
+**Typical time:** 2–4 years · **Done when:** FIDE profile showing the International Master title awarded.
+
+**Resources:**
+
+- [Stockfish releases](https://github.com/official-stockfish/Stockfish/releases) (Tool)
+- [Chess-Results tournament search](https://chess-results.com/TurnierDB.aspx?lan=1) (Tool)
+- [FIDE Handbook](https://handbook.fide.com/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-grandmaster/competing-in-international-opens?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Chasing Grandmaster Norms
+
+Selecting events with enough GMs and foreign federations to qualify for GM norms, preparing deeply for each opponent, and managing tournament stamina and psychology. Ends with three GM norms and a rating of 2500+ at some point, satisfying FIDE title requirements.
+
+**Typical time:** 2–5 years · **Done when:** FIDE profile showing the Grandmaster title officially awarded.
+
+**Resources:**
+
+- [Chess-Results tournament database](https://chess-results.com/) (Tool)
+- [FIDE Title Regulations (GM norms)](https://handbook.fide.com/chapter/B012024) (Doc)
+- [Perpetual Chess Podcast](https://open.spotify.com/show/5SzyXVaBZtM8CA6dtBQj7o) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-grandmaster/chasing-grandmaster-norms?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

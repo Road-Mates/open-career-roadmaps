@@ -15,11 +15,77 @@
 | 4 | [Progressively Overloading Strength and Conditioning](https://roadmates.co/roadmaps/lean-and-fit-person/progressively-overloading-strength-and-conditioning?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 4–6 months | A logged retest showing clear gains over baseline in key lifts, push-ups, and a timed run. |
 | 5 | [Maintaining Without Strict Tracking](https://roadmates.co/roadmaps/lean-and-fit-person/maintaining-without-strict-tracking?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6+ months | Monthly photos and weigh-ins showing weight held within a ~2 kg range for six months. |
 
-## Free resources
+## Phase by phase
 
-- [CDC FastStats: Body Measurements](https://www.cdc.gov/nchs/fastats/body-measurements.htm) (Doc, phase 1)
-- [Sleep Foundation: Healthy Sleep Tips](https://www.sleepfoundation.org/sleep-hygiene/healthy-sleep-tips) (Doc, phase 2)
-- [Cronometer Food Tracking](https://cronometer.com/features/track-food.html) (Tool, phase 3)
+### 1. Measuring Your Starting Baseline
+
+Recording current body weight, waist measurement, progress photos, and a simple fitness test (push-ups, a timed walk or run, bodyweight squats), while logging everything eaten for a typical week without changing it. By the end you have an honest picture of your intake, activity, and starting point to plan from.
+
+**Typical time:** 1–2 weeks · **Done when:** A dated log with baseline measurements, front/side photos, and one week of food entries.
+
+**Resources:**
+
+- [CDC FastStats: Body Measurements](https://www.cdc.gov/nchs/fastats/body-measurements.htm) (Doc)
+- [Physical Activity Guidelines for Americans, 2nd edition](https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf) (Doc)
+- [Measuring Waist Circumference (American Heart Association)](https://professional.heart.org/en/-/media/PHD-Files/Education/CKMH-Obesity-Measuring-Waist-Circumference_030226.pdf?sc_lang=en) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/lean-and-fit-person/measuring-your-starting-baseline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Consistent Training Habits
+
+Following a beginner full-body strength program 3 times a week, walking daily toward a step target, and fixing sleep timing. The focus is showing up on schedule and learning basic movement technique, not intensity, until training feels like a routine rather than a decision.
+
+**Typical time:** 2–3 months · **Done when:** A training log showing at least 8 consecutive weeks with no more than two missed sessions.
+
+**Resources:**
+
+- [Sleep Foundation: Healthy Sleep Tips](https://www.sleepfoundation.org/sleep-hygiene/healthy-sleep-tips) (Doc)
+- [Jeff Nippard](https://jeffnippard.com/pages/about) (Person)
+- [Reddit Bodyweight Fitness Wiki and Recommended Routine](https://redditbwf.github.io/) (Community)
+- [CDC Adult Activity: An Overview](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/lean-and-fit-person/building-consistent-training-habits?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Running a Calorie Deficit
+
+Eating at a moderate calorie deficit with high protein, tracking food daily, and weighing in regularly while keeping strength training going to preserve muscle. You adjust intake based on weekly averages and produce steady fat loss of roughly 0.5–1% of body weight per week.
+
+**Typical time:** 3–6 months · **Done when:** A weight and waist chart showing a steady downward trend toward your target body-fat range.
+
+**Resources:**
+
+- [Cronometer Food Tracking](https://cronometer.com/features/track-food.html) (Tool)
+- [Precision Nutrition Calorie Control Guide](https://www.precisionnutrition.com/calorie-control-guide) (Article)
+- [Stronger By Science Podcast](https://podcasts.apple.com/us/podcast/the-stronger-by-science-podcast/id1463054544) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/lean-and-fit-person/running-a-calorie-deficit?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Progressively Overloading Strength and Conditioning
+
+Shifting from fat loss to performance by eating near maintenance, adding load or reps to key lifts each week, and adding structured cardio such as intervals or longer runs. You produce measurable strength and endurance gains and visible muscle definition at a stable weight.
+
+**Typical time:** 4–6 months · **Done when:** A logged retest showing clear gains over baseline in key lifts, push-ups, and a timed run.
+
+**Resources:**
+
+- [Physical Activity Guidelines for Americans (CDC)](https://www.cdc.gov/physical-activity/media/pdfs/Physical_Activity_Guidelines_2nd_edition.pdf) (Doc)
+- [Stronger By Science Podcast Archive](https://www.strongerbyscience.com/podcast/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/lean-and-fit-person/progressively-overloading-strength-and-conditioning?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Maintaining Without Strict Tracking
+
+Moving from daily food logging to intuitive portion habits and periodic check-ins, while keeping a sustainable training schedule through travel, holidays, and busy periods. You prove the lean, fit state holds over time without constant effort or rebound.
+
+**Typical time:** 6+ months · **Done when:** Monthly photos and weigh-ins showing weight held within a ~2 kg range for six months.
+
+**Resources:**
+
+- [Precision Nutrition Hand-Size Portion Guide](https://assets.precisionnutrition.com/2019/12/Macros-Handout-Hand-portion-guide.pdf) (Tool)
+- [Precision Nutrition Hand Portion FAQ](https://www.precisionnutrition.com/hand-portion-faq) (Article)
+- [Sleep Foundation: Sleep Hygiene](https://www.sleepfoundation.org/sleep-hygiene) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/lean-and-fit-person/maintaining-without-strict-tracking?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

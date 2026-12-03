@@ -15,11 +15,81 @@
 | 4 | [Running Loads With Trainer](https://roadmates.co/roadmaps/truck-driver/running-loads-with-trainer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 4–8 weeks | A carrier letter or record confirming completion of supervised on-the-road training. |
 | 5 | [Hauling Freight Solo Safely](https://roadmates.co/roadmaps/truck-driver/hauling-freight-solo-safely?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 12 months | A driving record or carrier safety report showing 12 months of accident-free solo driving. |
 
-## Free resources
+## Phase by phase
 
-- [FMCSA Drug & Alcohol Clearinghouse – Driver Registration](https://clearinghouse.fmcsa.dot.gov/Resource/Index/Registration-Driver-Instructions) (Tool, phase 1)
-- [FMCSA Training Provider Registry – Find a Provider](https://tpr.fmcsa.dot.gov/search) (Tool, phase 2)
-- [AAMVA Commercial Driver License Testing](https://www.aamva.org/topics/commercial-driver-license-testing) (Doc, phase 3)
+### 1. Clearing Medical and Permit Requirements
+
+The person passes a commercial driver medical exam, checks their driving record, and studies the commercial driver's manual to pass the written knowledge tests. By the end they hold a learner's permit for heavy vehicles (e.g. a CLP in the US or provisional C+E entitlement in the UK).
+
+**Typical time:** 2–4 weeks · **Done when:** A photo of the issued commercial learner's permit and valid driver medical certificate.
+
+**Resources:**
+
+- [FMCSA Drug & Alcohol Clearinghouse – Driver Registration](https://clearinghouse.fmcsa.dot.gov/Resource/Index/Registration-Driver-Instructions) (Tool)
+- [FMCSA Driver Physical Qualification (Medical Requirements)](https://www.fmcsa.dot.gov/medical/driver-medical-requirements/driver-medical-fitness-duty) (Doc)
+- [FMCSA: How Do I Get a Commercial Driver's License?](https://www.fmcsa.dot.gov/registration/commercial-drivers-license/how-do-i-get-commercial-drivers-license) (Doc)
+- [FMCSA Commercial Driver License Manual (PDF)](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/2005%20CDL%20Driver%20Manual%20-July%202014%20-%20FINAL.pdf) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/truck-driver/clearing-medical-and-permit-requirements?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Training Behind the Wheel
+
+The person attends a truck driving school or carrier-sponsored program, practicing pre-trip inspections, backing maneuvers, shifting, and road driving in a tractor-trailer. They finish ready to pass the practical skills test.
+
+**Typical time:** 3–8 weeks · **Done when:** A training completion certificate from an accredited truck driving school.
+
+**Resources:**
+
+- [FMCSA Training Provider Registry – Find a Provider](https://tpr.fmcsa.dot.gov/search) (Tool)
+- [Smart Trucking (YouTube)](https://www.youtube.com/c/Smart-Trucking) (Video)
+- [FMCSA Entry-Level Driver Training (ELDT)](https://www.fmcsa.dot.gov/registration/commercial-drivers-license/entry-level-driver-training-eldt) (Doc)
+- [TruckersReport Trucking Forum](https://www.thetruckersreport.com/truckingindustryforum/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/truck-driver/training-behind-the-wheel?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Passing the Licensing Skills Test
+
+The person takes the official practical exam covering vehicle inspection, basic control, and on-road driving, plus any required endorsement tests. They walk out with a full heavy-vehicle license (e.g. Class A CDL in the US or C+E in the UK).
+
+**Typical time:** 1–3 weeks · **Done when:** A photo of the full commercial heavy-vehicle driving license.
+
+**Resources:**
+
+- [FMCSA Commercial Driver License Manual (PDF)](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/2005%20CDL%20Driver%20Manual%20-July%202014%20-%20FINAL.pdf) (Book)
+- [AAMVA Commercial Driver License Testing](https://www.aamva.org/topics/commercial-driver-license-testing) (Doc)
+- [Texas DPS DL-60A: How to Prepare for a Commercial Skills Test](https://www.dps.texas.gov/internetforms/Forms/DL-60a.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/truck-driver/passing-the-licensing-skills-test?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Running Loads With Trainer
+
+The person gets hired by a carrier and drives real freight under a supervising trainer, learning logbook and hours-of-service rules, trip planning, fueling, and customer docks. They prove they can run routes safely without supervision.
+
+**Typical time:** 4–8 weeks · **Done when:** A carrier letter or record confirming completion of supervised on-the-road training.
+
+**Resources:**
+
+- [Smart Trucking (YouTube)](https://www.youtube.com/c/Smart-Trucking) (Video)
+- [TruckersReport Trucking Forum](https://www.thetruckersreport.com/truckingindustryforum/) (Community)
+- [FMCSA Pre-Employment Screening Program](https://www.fmcsa.dot.gov/taxonomy/term/2866) (Doc)
+- [FMCSA Summary of Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/truck-driver/running-loads-with-trainer?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Hauling Freight Solo Safely
+
+The person drives solo routes, building accident-free miles, clean inspections, and on-time delivery records while managing their own schedule and rest. After roughly a year they have the experience record that opens better-paying lanes, local jobs, or specialized freight.
+
+**Typical time:** 12 months · **Done when:** A driving record or carrier safety report showing 12 months of accident-free solo driving.
+
+**Resources:**
+
+- [CVSA Operation Safe Driver](https://cvsa.org/programs/operation-safe-driver) (Doc)
+- [FMCSA Summary of Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations) (Doc)
+- [Land Line Now Podcast (OOIDA)](https://landline.media/podcasts-categories/land-line-now-podcast/) (Podcast)
+- [TruckersReport Trucking Forum](https://www.thetruckersreport.com/truckingindustryforum/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/truck-driver/hauling-freight-solo-safely?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

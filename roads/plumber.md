@@ -15,11 +15,82 @@
 | 4 | [Passing the Licensing Exam](https://roadmates.co/roadmaps/plumber/passing-the-licensing-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A journeyman or equivalent plumbing license or qualification certificate. |
 | 5 | [Working Jobs Independently](https://roadmates.co/roadmaps/plumber/working-jobs-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2+ years | Photos of completed jobs with passed inspection reports or permit sign-offs. |
 
-## Free resources
+## Phase by phase
 
-- [Roger Wakefield Plumbing Education](https://www.youtube.com/@RogerWakefield) (Video, phase 1)
-- [UA Union Apprenticeship](https://ua.org/apprenticeship/) (Doc, phase 2)
-- [2024 Uniform Plumbing Code (IAPMO ePubs)](https://epubs.iapmo.org/2024/UPC/) (Doc, phase 3)
+### 1. Learning Trade Fundamentals
+
+Taking a pre-apprenticeship or vocational plumbing course covering pipe materials, fittings, drainage principles, basic code, math, and jobsite safety. By the end, the person can cut, join, and pressure-test basic pipe runs and holds entry safety credentials.
+
+**Typical time:** 3–12 months · **Done when:** A certificate of completion from a pre-apprenticeship or vocational plumbing course.
+
+**Resources:**
+
+- [Roger Wakefield Plumbing Education](https://www.youtube.com/@RogerWakefield) (Video)
+- [BLS Occupational Outlook: Plumbers](https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm) (Doc)
+- [NCCER Plumbing Curriculum](https://www.nccer.org/craft-catalog/plumbing/) (Course)
+- [OSHA Construction Industry Safety](https://www.osha.gov/construction) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/plumber/learning-trade-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Securing an Apprenticeship Placement
+
+Applying to union programs, contractor apprenticeships, or helper jobs, passing aptitude tests and interviews, and registering as an apprentice where required. The result is a signed apprenticeship agreement and a supervising licensed plumber.
+
+**Typical time:** 1–3 months · **Done when:** A signed apprenticeship agreement or apprentice registration card.
+
+**Resources:**
+
+- [UA Union Apprenticeship](https://ua.org/apprenticeship/) (Doc)
+- [UK Plumber Apprenticeships](https://www.apprenticeships.gov.uk/apprentices/plumber) (Doc)
+- [Apprenticeship.gov Apprenticeship Finder](https://www.apprenticeship.gov/apprenticeship-job-finder) (Tool)
+- [Roger Wakefield – The Trades Are Plan A](https://rogerwakefield.com/) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/plumber/securing-an-apprenticeship-placement?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Logging Supervised Field Hours
+
+Working full-time under a licensed plumber on rough-ins, drain lines, water heaters, fixtures, and service calls while attending required classroom instruction. The person accumulates the documented hours and coursework their jurisdiction demands for licensure.
+
+**Typical time:** 4–5 years · **Done when:** A signed logbook or employer letter verifying the required supervised hours.
+
+**Resources:**
+
+- [2024 Uniform Plumbing Code (IAPMO ePubs)](https://epubs.iapmo.org/2024/UPC/) (Doc)
+- [2024 International Plumbing Code (ICC Digital Codes)](https://codes.iccsafe.org/content/IPC2024P1/preface) (Doc)
+- [Plumbing Zone Professional Plumbers Forum](https://www.plumbingzone.com/forums/) (Community)
+- [Got2Learn](https://www.youtube.com/got2learn) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/plumber/logging-supervised-field-hours?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Passing the Licensing Exam
+
+Studying the local plumbing code and sitting the journeyman or equivalent exam, such as a US state journeyman test or UK NVQ Level 3 assessment. Passing grants the right to work unsupervised.
+
+**Typical time:** 2–4 months · **Done when:** A journeyman or equivalent plumbing license or qualification certificate.
+
+**Resources:**
+
+- [2024 International Plumbing Code (ICC Digital Codes)](https://codes.iccsafe.org/content/IPC2024P1/preface) (Doc)
+- [Massachusetts Journeyman Plumber License Application](https://www.mass.gov/how-to/apply-for-a-journeyman-plumber-license) (Doc)
+- [IAPMO Uniform Plumbing Code](https://iapmo.org/codes-standards-development/code-development/uniform-plumbing-code) (Doc)
+- [City & Guilds 6189 Plumbing and Domestic Heating](https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/6189-plumbing-and-domestic-heating) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/plumber/passing-the-licensing-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Working Jobs Independently
+
+Running installations and service calls without supervision, diagnosing problems, quoting work, and pulling permits that pass inspection. The person builds a track record of completed jobs and may add endorsements like gas or backflow certification.
+
+**Typical time:** 2+ years · **Done when:** Photos of completed jobs with passed inspection reports or permit sign-offs.
+
+**Resources:**
+
+- [Plumbing Zone Professional Plumbers Forum](https://www.plumbingzone.com/forums/) (Community)
+- [PHCC National Association](https://www.phccweb.org/) (Community)
+- [OSHA Construction Compliance Quick Start](https://www.osha.gov/complianceassistance/quickstarts/construction) (Doc)
+- [Roger Wakefield Plumbing Education](https://www.youtube.com/@RogerWakefield) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/plumber/working-jobs-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

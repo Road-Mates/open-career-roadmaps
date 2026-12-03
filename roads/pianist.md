@@ -16,11 +16,88 @@
 | 5 | [Booking Paid Performance Work](https://roadmates.co/roadmaps/pianist/booking-paid-performance-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A website with demo recordings and a list of at least ten paid engagements. |
 | 6 | [Sustaining a Performing Career](https://roadmates.co/roadmaps/pianist/sustaining-a-performing-career?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | A released recording or published season schedule of booked concerts. |
 
-## Free resources
+## Phase by phase
 
-- [Josh Wright Piano (YouTube)](https://www.youtube.com/@joshwrightpiano) (Video, phase 1)
-- [International Fryderyk Chopin Piano Competition](https://www.chopincompetition.pl/en) (Doc, phase 3)
-- [Chamber Music America](https://chambermusicamerica.org/) (Community, phase 4)
+### 1. Building Technique and Reading
+
+Practicing scales, arpeggios, sight-reading and beginner repertoire daily under a teacher's guidance. By the end, you can read notation fluently and play intermediate pieces with correct fingering and steady rhythm.
+
+**Typical time:** 2–4 years · **Done when:** A video of you performing an intermediate piece cleanly, or a graded exam certificate (e.g. ABRSM Grade 5).
+
+**Resources:**
+
+- [Josh Wright Piano (YouTube)](https://www.youtube.com/@joshwrightpiano) (Video)
+- [musictheory.net](https://www.musictheory.net/) (Tool)
+- [ABRSM Piano Practical Grades Syllabus 2025 & 2026](https://www.abrsm.org/sites/default/files/2024-06/Piano%202025%20&%202026%20Prac%20syllabus%2020240524_access.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pianist/building-technique-and-reading?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Mastering Advanced Repertoire
+
+Shifting from exercises to learning demanding standard works across periods (Bach, Beethoven, Chopin, Debussy) and refining interpretation, tone and memorization. You produce a polished program of several contrasting advanced pieces.
+
+**Typical time:** 2–4 years · **Done when:** A recorded 20–30 minute program of memorized advanced repertoire posted online.
+
+**Resources:**
+
+- [Josh Wright Piano (YouTube)](https://www.youtube.com/@joshwrightpiano) (Video)
+- [Practising the Piano (Graham Fitch)](https://practisingthepiano.com/about/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pianist/mastering-advanced-repertoire?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Auditioning and Competing Publicly
+
+Preparing audition lists and performing under pressure for conservatories, music degree programs, competitions or festivals. You prove you can deliver consistently in front of judges and audiences.
+
+**Typical time:** 6–12 months · **Done when:** An acceptance letter to a music program or a competition result certificate.
+
+**Resources:**
+
+- [International Fryderyk Chopin Piano Competition](https://www.chopincompetition.pl/en) (Doc)
+- [The Cliburn – News](https://cliburn.org/news) (Doc)
+- [The Bulletproof Musician Podcast (Noa Kageyama)](https://podcasts.apple.com/us/podcast/the-bulletproof-musician/id1402378177) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pianist/auditioning-and-competing-publicly?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Studying in Intensive Training
+
+Working in a degree or equivalent intensive mentorship: daily lessons, chamber music, accompanying, theory and regular juried recitals. You emerge with a broad repertoire and a full solo recital behind you.
+
+**Typical time:** 3–4 years · **Done when:** A recital program or recording from a full-length solo recital, or a music degree diploma.
+
+**Resources:**
+
+- [Chamber Music America](https://chambermusicamerica.org/) (Community)
+- [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pianist/studying-in-intensive-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Booking Paid Performance Work
+
+Stopping student performance and actively seeking paid gigs: accompanying singers and instrumentalists, weddings, church services, events, chamber concerts and teaching. You build a professional website, demo reel and a reliable client list.
+
+**Typical time:** 1–3 years · **Done when:** A website with demo recordings and a list of at least ten paid engagements.
+
+**Resources:**
+
+- [Music Teachers National Association](https://www.mtna.org/index.html) (Community)
+- [Chamber Music America](https://chambermusicamerica.org/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pianist/booking-paid-performance-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Sustaining a Performing Career
+
+Running recurring concert series, recordings, collaborations, and teaching studio as a stable income mix. You prove a self-sustaining career with repeat bookings and a growing audience.
+
+**Typical time:** Ongoing · **Done when:** A released recording or published season schedule of booked concerts.
+
+**Resources:**
+
+- [Chamber Music America's Podcasts](https://open.spotify.com/show/05IUVxbpj117EcQnZAJZ4Q) (Podcast)
+- [Music Teachers National Association](https://www.mtna.org/index.html) (Community)
+- [The Bulletproof Musician Podcast](https://podcasts.apple.com/us/podcast/the-bulletproof-musician/id1402378177) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pianist/sustaining-a-performing-career?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

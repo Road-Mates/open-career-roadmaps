@@ -15,11 +15,74 @@
 | 4 | [Delivering Measurable Results](https://roadmates.co/roadmaps/copywriter/delivering-measurable-results?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A published case study showing a copy project's metrics before and after. |
 | 5 | [Specializing and Raising Rates](https://roadmates.co/roadmaps/copywriter/specializing-and-raising-rates?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A signed retainer agreement or full-time copywriter job offer letter. |
 
-## Free resources
+## Phase by phase
 
-- [Swipe File – Examples From Top Copywriters](https://swipefile.com/) (Tool, phase 1)
-- [The Copywriter Club Podcast Archive](https://thecopywriterclub.com/podcast/) (Podcast, phase 2)
-- [AWAI – Copywriting Training](https://www.awai.com/copywriting/) (Course, phase 3)
+### 1. Studying and Rewriting Proven Copy
+
+Reading classic copywriting books, hand-copying winning ads and sales letters, and rewriting real landing pages, emails and ads to practice headlines, offers and calls to action. By the end, the person has a folder of rewrites showing they understand persuasion structure.
+
+**Typical time:** 1–2 months · **Done when:** A document of 20+ rewritten ads, emails or landing pages with before/after notes.
+
+**Resources:**
+
+- [The Adweek Copywriting Handbook (Joseph Sugarman)](https://www.wiley.com/en-us/shop/general-introductory-business-management/the-adweek-copywriting-handbook-the-ultimate-guide-to-writing-powerful-advertising-and-marketing-copy-from-one-of-america's-top-copywriters-p-9780470051245) (Book)
+- [Swipe File – Examples From Top Copywriters](https://swipefile.com/) (Tool)
+- [Breakthrough Advertising (Eugene Schwartz) – Google Books](https://books.google.com/books/about/Breakthrough_Advertising.html?id=OLCLzgEACAAJ) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/copywriter/studying-and-rewriting-proven-copy?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building a Spec Portfolio
+
+Stops practicing on random copy and starts producing polished samples aimed at a chosen niche: a sales page, an email sequence, ad variations and website copy for real or fictional brands. Ends with a public portfolio that shows range and a clear specialty.
+
+**Typical time:** 1–2 months · **Done when:** A live portfolio site linking 4–6 finished copy samples in one niche.
+
+**Resources:**
+
+- [The Copywriter Club Podcast Archive](https://thecopywriterclub.com/podcast/) (Podcast)
+- [Copyhackers Copywriting Courses](https://copyhackers.com/copyhackers-copywriting-courses/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/copywriter/building-a-spec-portfolio?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Landing First Paying Clients
+
+Shifts from writing samples to outreach: cold pitching businesses, applying to freelance platforms and job listings, and taking small paid projects. Produces the first real published work and client feedback.
+
+**Typical time:** 2–4 months · **Done when:** Invoices or a contract from at least three paying clients.
+
+**Resources:**
+
+- [AWAI – Copywriting Training](https://www.awai.com/copywriting/) (Course)
+- [High-Income Business Writing Podcast (Ed Gandia)](https://podcasts.apple.com/us/podcast/high-income-business-writing-podcast/id640055894) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/copywriter/landing-first-paying-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Delivering Measurable Results
+
+Stops chasing any gig and focuses on running real projects end to end, briefing, researching, writing, revising and tracking performance like open rates, conversions or click-throughs. Ends with documented results that turn into case studies and testimonials.
+
+**Typical time:** 6–12 months · **Done when:** A published case study showing a copy project's metrics before and after.
+
+**Resources:**
+
+- [Google Analytics Training Guide](https://support.google.com/analytics/answer/11828307?hl=en) (Doc)
+- [Google Analytics Academy](https://support.google.com/analytics/answer/15440208?hl=en) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/copywriter/delivering-measurable-results?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Specializing and Raising Rates
+
+Moves from generalist work to a defined specialty (e.g. email, direct response, SaaS, brand voice), packaging services, raising prices or landing a staff or senior role. Builds a steady pipeline of referrals and retainers instead of one-off jobs.
+
+**Typical time:** 6–12 months · **Done when:** A signed retainer agreement or full-time copywriter job offer letter.
+
+**Resources:**
+
+- [The Copywriter Club Podcast](https://podcasts.apple.com/us/podcast/the-copywriter-club-podcast/id1191180794) (Podcast)
+- [Joanna Wiebe – Copyhackers](https://copyhackers.com/author/admin/) (Person)
+- [Ed Gandia](https://b2blauncher.com/about-ed-gandia/) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/copywriter/specializing-and-raising-rates?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -16,11 +16,87 @@
 | 5 | [Interviewing for QA Roles](https://roadmates.co/roadmaps/qa-engineer/interviewing-for-qa-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | A signed offer letter for a QA engineer position. |
 | 6 | [Owning Quality on Production](https://roadmates.co/roadmaps/qa-engineer/owning-quality-on-production?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A test plan or automation contribution you authored for a shipped feature at work. |
 
-## Free resources
+## Phase by phase
 
-- [ISTQB Certified Tester Foundation Level (CTFL) v4.0](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/) (Doc, phase 1)
-- [Applause / uTest Testing Community](https://www.applause.com/our-community/) (Community, phase 2)
-- [Postman Learning Center](https://learning.postman.com/) (Doc, phase 3)
+### 1. Learning Manual Testing Fundamentals
+
+Studying testing concepts like test design techniques, bug lifecycle, SDLC, and agile, while practicing on real websites and apps. By the end, the person can write structured test cases and clear, reproducible bug reports.
+
+**Typical time:** 1–2 months · **Done when:** A public document with test cases and bug reports written against a real web app.
+
+**Resources:**
+
+- [ISTQB Certified Tester Foundation Level (CTFL) v4.0](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/) (Doc)
+- [ISTQB CTFL Syllabus v4.0 (PDF via BCS)](https://www.bcs.org/media/ilhdvwam/istqb-certified-tester-syllabus.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/qa-engineer/learning-manual-testing-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Testing Real Software Publicly
+
+Finding and reporting real bugs through crowdtesting platforms, open-source issue trackers, or volunteer projects. This proves the person can find meaningful defects in software they didn't build.
+
+**Typical time:** 1–2 months · **Done when:** Links to accepted bug reports on a crowdtesting platform or open-source issue tracker.
+
+**Resources:**
+
+- [Applause / uTest Testing Community](https://www.applause.com/our-community/) (Community)
+- [BBST Bug Advocacy (Association for Software Testing)](https://associationforsoftwaretesting.org/bbst-black-box-software-testing-courses/bug-advocacy/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/qa-engineer/testing-real-software-publicly?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Writing Automated Test Suites
+
+Learning a programming language and building UI and API automation with tools like Selenium, Playwright, or Postman, plus SQL for data checks. The output is a working automation framework against a demo application.
+
+**Typical time:** 2–4 months · **Done when:** A GitHub repo with a runnable UI and API test framework and a README.
+
+**Resources:**
+
+- [Postman Learning Center](https://learning.postman.com/) (Doc)
+- [Selenium Python API Documentation](https://www.selenium.dev/selenium/docs/api/py/) (Doc)
+- [Playwright Documentation](https://playwright.dev/docs/intro) (Doc)
+- [SQLBolt Interactive SQL Lessons](https://sqlbolt.com/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/qa-engineer/writing-automated-test-suites?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Integrating Tests Into CI
+
+Wiring the test suite into a CI pipeline such as GitHub Actions so tests run on every commit with reports. This shows the person understands how QA fits into modern delivery workflows.
+
+**Typical time:** 2–4 weeks · **Done when:** A GitHub Actions run link showing automated tests passing with a generated report.
+
+**Resources:**
+
+- [Allure Report](https://allurereport.org/) (Tool)
+- [Playwright: Setting up CI](https://playwright.dev/docs/ci-intro) (Doc)
+- [GitHub Actions Quickstart](https://docs.github.com/en/actions/get-started/quickstart) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/qa-engineer/integrating-tests-into-ci?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Interviewing for QA Roles
+
+Applying to QA and test automation positions, presenting portfolio projects, and practicing testing scenarios and coding questions. Ends with an accepted job offer.
+
+**Typical time:** 1–3 months · **Done when:** A signed offer letter for a QA engineer position.
+
+**Resources:**
+
+- [Tech Interview Handbook](https://www.techinterviewhandbook.org/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/qa-engineer/interviewing-for-qa-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Owning Quality on Production
+
+Testing features in a real team, writing and maintaining automation, triaging bugs, and collaborating with developers on releases. By the end, the person independently owns test strategy for a product area.
+
+**Typical time:** 6–12 months · **Done when:** A test plan or automation contribution you authored for a shipped feature at work.
+
+**Resources:**
+
+- [Playwright Continuous Integration Guide](https://playwright.dev/docs/ci) (Doc)
+- [AB Testing Podcast (Alan Page & Brent Jensen)](https://podcasts.apple.com/gb/podcast/ab-testing/id856528068) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/qa-engineer/owning-quality-on-production?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

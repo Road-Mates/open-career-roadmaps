@@ -16,11 +16,83 @@
 | 5 | [Applying and Interviewing At Studios](https://roadmates.co/roadmaps/game-developer/applying-and-interviewing-at-studios?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–6 months | A signed job offer letter or publishing/funding agreement. |
 | 6 | [Shipping Titles Professionally](https://roadmates.co/roadmaps/game-developer/shipping-titles-professionally?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | Your name in the credits of a released commercial game. |
 
-## Free resources
+## Phase by phase
 
-- [Unity Learn: Junior Programmer Pathway](https://learn.unity.com/pathway/junior-programmer) (Course, phase 1)
-- [CS50's Introduction to 2D Game Development (Harvard)](https://pll.harvard.edu/course/cs50s-introduction-2d-game-development) (Course, phase 2)
-- [Game Maker's Toolkit on itch.io (GMTK Game Jam)](https://gmtk.itch.io/) (Community, phase 3)
+### 1. Learning Engine and Programming
+
+Following tutorials and coursework in one engine (Unity, Godot, or Unreal) and its language, recreating small mechanics like movement, collisions, and UI. By the end, you can build a simple interactive scene without copying code line by line.
+
+**Typical time:** 2–4 months · **Done when:** A repo containing three or more small mechanic prototypes built from scratch.
+
+**Resources:**
+
+- [Unity Learn: Junior Programmer Pathway](https://learn.unity.com/pathway/junior-programmer) (Course)
+- [Godot Engine Documentation](https://docs.godotengine.org/en/stable/about/introduction.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/game-developer/learning-engine-and-programming?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Cloning Classic Small Games
+
+Stopping tutorials and rebuilding complete, scoped games like Pong, Breakout, or Flappy Bird end to end, including menus, scoring, and win/lose states. You prove you can finish a game, not just start one.
+
+**Typical time:** 1–2 months · **Done when:** Playable builds of two or three finished clones posted on itch.io.
+
+**Resources:**
+
+- [CS50's Introduction to 2D Game Development (Harvard)](https://pll.harvard.edu/course/cs50s-introduction-2d-game-development) (Course)
+- [Learn to make video games with the 20 Games Challenge](https://www.youtube.com/watch?v=Ix0YxEZ-c4U) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/game-developer/cloning-classic-small-games?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Shipping Original Game Jams
+
+Entering timed game jams (e.g. Ludum Dare, GMTK) to design and ship original games under deadlines, often with teammates. You learn scoping, collaboration, and getting player feedback on your own ideas.
+
+**Typical time:** 3–6 months · **Done when:** itch.io jam submission pages for at least three original games with ratings.
+
+**Resources:**
+
+- [Game Maker's Toolkit on itch.io (GMTK Game Jam)](https://gmtk.itch.io/) (Community)
+- [Ludum Dare (official X account)](https://x.com/ludumdare) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/game-developer/shipping-original-game-jams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Polishing a Portfolio Project
+
+Choosing one concept and taking it to a polished vertical slice or small commercial release, focusing on game feel, bugs, performance, and playtesting. This becomes the centerpiece showing production-quality work in your specialty (gameplay, tools, graphics, etc.).
+
+**Typical time:** 4–8 months · **Done when:** A public Steam/itch.io page or polished demo video of the finished project.
+
+**Resources:**
+
+- [GDC Vault: Thousands of GDC Sessions](https://gdconf.com/article/head-to-gdc-vault-to-watch-thousands-of-gdc-sessions/) (Article)
+- [Steamworks API Reference](https://partner.steamgames.com/doc/api) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/game-developer/polishing-a-portfolio-project?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Applying and Interviewing At Studios
+
+Building a portfolio site, tailoring applications to studios, completing programming tests and art/design tests, and networking at events or Discords. Alternatively, pitching to publishers if going indie.
+
+**Typical time:** 2–6 months · **Done when:** A signed job offer letter or publishing/funding agreement.
+
+**Resources:**
+
+- [Game Engine Architecture (Jason Gregory)](https://www.routledge.com/Game-Engine-Architecture-Volume-I-Foundations-and-Core-Engine-Systems/Gregory/p/book/9781032443089) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/game-developer/applying-and-interviewing-at-studios?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Shipping Titles Professionally
+
+Working on a production team, owning features through milestones, code review, and certification until a game ships. You prove you can deliver within a pipeline and earn a credited release.
+
+**Typical time:** 1–3 years · **Done when:** Your name in the credits of a released commercial game.
+
+**Resources:**
+
+- [Steamworks Web API Reference](https://partner.steamgames.com/doc/webapi) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/game-developer/shipping-titles-professionally?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

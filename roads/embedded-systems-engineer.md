@@ -16,11 +16,89 @@
 | 5 | [Shipping Production Firmware](https://roadmates.co/roadmaps/embedded-systems-engineer/shipping-production-firmware?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A release note or internal record crediting you as owner of a shipped firmware feature or board bring-up. |
 | 6 | [Owning System-level Design](https://roadmates.co/roadmaps/embedded-systems-engineer/owning-system-level-design?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 years | An architecture document or design review you authored for a product that reached production. |
 
-## Free resources
+## Phase by phase
 
-- [Harvard CS50: Introduction to Computer Science](https://pll.harvard.edu/course/cs50-introduction-computer-science) (Course, phase 1)
-- [Quantum Leaps YouTube channel](https://www.youtube.com/channel/UCMGXFEew8I6gzjg3tWen4Gw) (Video, phase 2)
-- [KiCad Downloads](https://downloads.kicad.org/kicad/windows/explore/stable) (Tool, phase 3)
+### 1. Learning C and Electronics
+
+Working through C programming (pointers, bit manipulation, memory layout) alongside basic circuit theory: voltage, current, resistors, transistors, and reading datasheets. By the end, the person can write non-trivial C programs and explain how a simple circuit behaves.
+
+**Typical time:** 2–3 months · **Done when:** A GitHub repo of C exercises including bitwise operations and a hand-drawn or simulated circuit analysis.
+
+**Resources:**
+
+- [Harvard CS50: Introduction to Computer Science](https://pll.harvard.edu/course/cs50-introduction-computer-science) (Course)
+- [Modern C by Jens Gustedt (free edition)](https://gustedt.gitlabpages.inria.fr/modern-c/) (Book)
+- [All About Circuits Textbook](https://www.allaboutcircuits.com/textbook/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/embedded-systems-engineer/learning-c-and-electronics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Blinking LEDs on Microcontrollers
+
+Programming a dev board (e.g. STM32, AVR, or RP2040) directly with registers and vendor HALs: GPIO, timers, interrupts, UART, I2C, and SPI to talk to real sensors. They produce small working firmware programs and learn to debug with a multimeter, logic analyzer, and debugger.
+
+**Typical time:** 2–4 months · **Done when:** A repo of bare-metal firmware examples with a video of a board reading a sensor over I2C or SPI.
+
+**Resources:**
+
+- [Quantum Leaps YouTube channel](https://www.youtube.com/channel/UCMGXFEew8I6gzjg3tWen4Gw) (Video)
+- [Valvano: Embedded Systems - Shape The World (free e-book)](https://users.ece.utexas.edu/~valvano/Volume1/E-Book/C1_EmbeddedSystemsShapeTheWorld.htm) (Course)
+- [Modern Embedded Systems Programming Video Course (Miro Samek)](https://www.state-machine.com/video-course) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/embedded-systems-engineer/blinking-leds-on-microcontrollers?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Building Complete Device Projects
+
+Designing and finishing end-to-end projects that combine firmware, an RTOS such as FreeRTOS or Zephyr, power management, and a custom PCB designed in KiCad. The output is one or two polished devices with documented architecture, schematics, and code.
+
+**Typical time:** 3–6 months · **Done when:** A portfolio page showing a custom PCB device with schematics, firmware repo, and a demo video.
+
+**Resources:**
+
+- [KiCad Downloads](https://downloads.kicad.org/kicad/windows/explore/stable) (Tool)
+- [FreeRTOS](https://www.freertos.org/) (Doc)
+- [Zephyr Project Documentation](https://docs.zephyrproject.org/latest/index.html) (Doc)
+- [Phil's Lab](https://www.youtube.com/@PhilsLab) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/embedded-systems-engineer/building-complete-device-projects?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing First Embedded Role
+
+Preparing for and running a job search: studying common interview topics (volatile, interrupts, memory-mapped I/O, concurrency, communication protocols), tailoring a resume around projects, and applying to firmware, IoT, automotive, or hardware companies. Ends with a signed offer for an embedded or firmware position.
+
+**Typical time:** 1–4 months · **Done when:** A signed offer letter for an embedded, firmware, or hardware-software engineering role.
+
+**Resources:**
+
+- [Embedded.fm Podcast](https://embedded.fm/) (Podcast)
+- [Modern Embedded Systems Programming Video Course (Miro Samek)](https://www.state-machine.com/video-course) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/embedded-systems-engineer/landing-first-embedded-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Shipping Production Firmware
+
+Writing, testing, and debugging firmware that goes into real products under constraints like code review, coding standards (e.g. MISRA C), unit and hardware-in-the-loop testing, and bring-up of new boards. By the end, they own a firmware module or feature that has shipped to customers.
+
+**Typical time:** 1–2 years · **Done when:** A release note or internal record crediting you as owner of a shipped firmware feature or board bring-up.
+
+**Resources:**
+
+- [Mastering the FreeRTOS Real Time Kernel (FreeRTOS Book)](https://www.freertos.org/Documentation/02-Kernel/07-Books-and-manual/01-RTOS_book) (Book)
+- [Embedded.fm Podcast](https://embedded.fm/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/embedded-systems-engineer/shipping-production-firmware?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Owning System-level Design
+
+Making architecture decisions across hardware and software: selecting MCUs and components, defining driver and RTOS structure, handling OTA updates, security, and safety or certification requirements. They lead technical direction for a product and mentor other engineers.
+
+**Typical time:** 2–4 years · **Done when:** An architecture document or design review you authored for a product that reached production.
+
+**Resources:**
+
+- [Embedded.fm Podcast](https://embedded.fm/) (Podcast)
+- [Zephyr Project Documentation](https://docs.zephyrproject.org/latest/index.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/embedded-systems-engineer/owning-system-level-design?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

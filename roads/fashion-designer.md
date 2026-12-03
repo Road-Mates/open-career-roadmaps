@@ -16,11 +16,88 @@
 | 5 | [Executing Designs in Industry](https://roadmates.co/roadmaps/fashion-designer/executing-designs-in-industry?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A production tech pack you authored for a style that was manufactured and sold. |
 | 6 | [Leading Lines or Launching Label](https://roadmates.co/roadmaps/fashion-designer/leading-lines-or-launching-label?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 years | Link to a released collection credited to you with sales or retail placement. |
 
-## Free resources
+## Phase by phase
 
-- [Inkscape, a free vector tool for flat technical drawings](https://github.com/inkscape/inkscape) (Tool, phase 1)
-- [Seamly2D, open-source pattern-making software](https://sourceforge.net/projects/seamly2d/) (Tool, phase 2)
-- [MoMA courses on Coursera, including Fashion as Design](https://www.coursera.org/courses?query=moma) (Course, phase 3)
+### 1. Learning Sketching and Sewing
+
+Practicing fashion illustration, flat technical drawings, and basic garment construction on a sewing machine. By the end, the person can sketch a garment and sew simple pieces like skirts and tops from commercial patterns.
+
+**Typical time:** 3–6 months · **Done when:** Photos of three finished garments sewn from patterns alongside their sketches.
+
+**Resources:**
+
+- [Inkscape, a free vector tool for flat technical drawings](https://github.com/inkscape/inkscape) (Tool)
+- [Mood Fabrics (YouTube channel)](https://www.youtube.com/channel/UC2_svjwB5AOzgDlz-bhFsxA) (Video)
+- [Fashion Drawing: Illustration Techniques for Fashion Designers by Michele Wesen Bryant](https://books.google.com/books/about/Fashion_Drawing.html?id=cl0fkgAACAAJ) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/fashion-designer/learning-sketching-and-sewing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Drafting Patterns and Draping
+
+Shifting from commercial patterns to drafting original patterns and draping on a dress form, learning fit, grading, and fabric behavior. Produces original garments that fit a real body, often through a fashion program or structured course.
+
+**Typical time:** 6–12 months · **Done when:** Photos of an original garment on a model with its self-drafted pattern pieces.
+
+**Resources:**
+
+- [Seamly2D, open-source pattern-making software](https://sourceforge.net/projects/seamly2d/) (Tool)
+- [Mood Fabrics, for learning fabric behavior](https://www.youtube.com/channel/UC2_svjwB5AOzgDlz-bhFsxA) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/fashion-designer/drafting-patterns-and-draping?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Designing a Cohesive Collection
+
+Researching a concept, building mood boards, and designing and producing a small themed collection of 5–8 looks. Proves the ability to develop a design point of view, not just individual pieces.
+
+**Typical time:** 4–6 months · **Done when:** Lookbook photos of a finished 5–8 look collection with mood board and sketches.
+
+**Resources:**
+
+- [MoMA courses on Coursera, including Fashion as Design](https://www.coursera.org/courses?query=moma) (Course)
+- [The Business of Fashion Podcast](https://podcasts.apple.com/us/podcast/the-business-of-fashion-podcast/id1225204588) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/fashion-designer/designing-a-cohesive-collection?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building Portfolio and Applying
+
+Photographing work professionally, assembling a print and digital portfolio with process pages, tech packs, and CAD work, and applying to internships and assistant design roles. Ends with an industry position secured.
+
+**Typical time:** 2–4 months · **Done when:** Link to an online portfolio plus a signed internship or job offer.
+
+**Resources:**
+
+- [Inkscape, for CAD flats in your portfolio](https://github.com/inkscape/inkscape) (Tool)
+- [CFDA (Council of Fashion Designers of America)](https://cfda.com/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/fashion-designer/building-portfolio-and-applying?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Executing Designs in Industry
+
+Working on a design team: creating tech packs, sourcing fabrics, attending fittings, and communicating with factories under deadlines and cost constraints. Proves the ability to take designs from sketch to production-ready samples.
+
+**Typical time:** 1–3 years · **Done when:** A production tech pack you authored for a style that was manufactured and sold.
+
+**Resources:**
+
+- [The Business of Fashion Podcast](https://podcasts.apple.com/us/podcast/the-business-of-fashion-podcast/id1225204588) (Podcast)
+- [Seamly2D, for production patterns and grading](https://sourceforge.net/projects/seamly2d/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/fashion-designer/executing-designs-in-industry?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Leading Lines or Launching Label
+
+Owning design direction for a full product line at a company, or launching an independent label with sourcing, production runs, and sales channels. Proves the ability to deliver a commercially successful seasonal collection.
+
+**Typical time:** 2–4 years · **Done when:** Link to a released collection credited to you with sales or retail placement.
+
+**Resources:**
+
+- [The Fashion Designer Survival Guide by Mary Gehlhar](https://books.google.com/books/about/The_Fashion_Designer_Survival_Guide.html?id=5HANEAAAQBAJ) (Book)
+- [The Business of Fashion Podcast](https://podcasts.apple.com/us/podcast/the-business-of-fashion-podcast/id1225204588) (Podcast)
+- [CFDA, with programs and resources for designer-led brands](https://cfda.com/) (Doc)
+- [CFDA on X](https://x.com/CFDA) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/fashion-designer/leading-lines-or-launching-label?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

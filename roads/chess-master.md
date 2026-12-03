@@ -15,11 +15,80 @@
 | 4 | [Competing in Strong Tournaments](https://roadmates.co/roadmaps/chess-master/competing-in-strong-tournaments?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | Federation profile showing a performance or rating at or near 2200. |
 | 5 | [Earning the Master Title](https://roadmates.co/roadmaps/chess-master/earning-the-master-title?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–12 months | Federation title certificate or rating profile listing the master title. |
 
-## Free resources
+## Phase by phase
 
-- [Lichess Puzzle Trainer](https://lichess.org/training) (Tool, phase 1)
-- [Perpetual Chess Podcast](https://podcasts.apple.com/us/podcast/perpetual-chess-podcast/id1185023674) (Podcast, phase 2)
-- [Dvoretsky's Endgame Manual: interview with Karsten Müller](https://en.chessbase.com/post/dvoretsky-s-endgame-manual-an-interview-with-karsten-mueller) (Article, phase 3)
+### 1. Learning Rules and Tactics
+
+Learning how the pieces move, basic checkmates, and solving hundreds of simple tactical puzzles (forks, pins, skewers) while playing casual online games. By the end, you no longer hang pieces routinely and can convert a winning material advantage.
+
+**Typical time:** 3–6 months · **Done when:** Screenshot of an online rapid rating around 1200 or a puzzle rating above 1500.
+
+**Resources:**
+
+- [Bobby Fischer Teaches Chess](https://www.penguinrandomhouse.com/books/49784/bobby-fischer-teaches-chess-by-bobby-fischer/) (Book)
+- [Lichess Puzzle Trainer](https://lichess.org/training) (Tool)
+- [How to start learning chess (Lichess blog)](https://lichess.org/blog/V6tUiSgAAIUHHmVL/how-to-start-learning-chess) (Article)
+- [Lichess Practice (checkmates, tactics drills)](https://lichess.org/practice) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-master/learning-rules-and-tactics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Playing and Analyzing Games
+
+Playing longer time-control games online and over the board, then analyzing every loss to find recurring mistakes. You build a basic opening repertoire for White and Black and establish a first official rating.
+
+**Typical time:** 6–12 months · **Done when:** Link to an official federation rating profile (e.g. US Chess or FIDE) showing a first established rating.
+
+**Resources:**
+
+- [Logical Chess: Move by Move (Irving Chernev)](https://www.rizzoliusa.com/book/9781837330560/) (Book)
+- [Perpetual Chess Podcast](https://podcasts.apple.com/us/podcast/perpetual-chess-podcast/id1185023674) (Podcast)
+- [Hanging Pawns (YouTube)](https://www.youtube.com/channel/UCkJdvwRC-oGPhRHW_XPNokg) (Video)
+- [Lichess Opening Explorer guide](https://lichess.org/@/lichess/blog/opening-explorer/Vs0xMTAA) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-master/playing-and-analyzing-games?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Structured Study With Coach
+
+Following a deliberate training plan, often with a coach: deep calculation exercises, classic endgame technique, annotated master games, and a repertoire refined to fit your style. You produce a personal opening file and annotated game database while climbing toward expert strength.
+
+**Typical time:** 1–3 years · **Done when:** Rating history showing a rise to around 1800–2000 in classical play.
+
+**Resources:**
+
+- [Dvoretsky's Endgame Manual: interview with Karsten Müller](https://en.chessbase.com/post/dvoretsky-s-endgame-manual-an-interview-with-karsten-mueller) (Article)
+- [Stockfish (free engine for analysis)](https://github.com/official-stockfish/stockfish) (Tool)
+- [Lichess Studies: building an opening repertoire](https://lichess.org/forum/general-chess-discussion/manual-how-to-make-your-own-opening-repertoire-with-the-lichess-study-feature) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-master/structured-study-with-coach?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Competing in Strong Tournaments
+
+Shifting focus to a heavy schedule of rated classical tournaments against stronger opposition, with targeted preparation against specific opponents and post-event review. You prove you can perform at master level consistently over many games.
+
+**Typical time:** 1–3 years · **Done when:** Federation profile showing a performance or rating at or near 2200.
+
+**Resources:**
+
+- [FIDE Rating Regulations](https://handbook.fide.com/chapter/B022024) (Doc)
+- [US Chess Tournament Life Announcements](https://www.uschess.org/archive/tla/) (Doc)
+- [ChessBase Mega Database (opponent preparation)](https://help.chessbase.com/CBase/15/Eng/mega_database_1.htm) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-master/competing-in-strong-tournaments?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Earning the Master Title
+
+Pushing the rating over the title threshold and sustaining it, e.g. reaching 2200 for a national master title or the requirements for FIDE titles like Candidate Master or FIDE Master. You complete any federation application needed to have the title formally awarded.
+
+**Typical time:** 3–12 months · **Done when:** Federation title certificate or rating profile listing the master title.
+
+**Resources:**
+
+- [US Chess FAQ (ratings and titles)](https://www.uschess.org/index.php/Learn-About-Chess/FAQ-Starting-Out.html) (Doc)
+- [FIDE Handbook](https://handbook.fide.com/) (Doc)
+- [FIDE International Title Regulations](https://handbook.fide.com/chapter/B012024) (Doc)
+- [FIDE Qualification Commission Regulations](https://qc.fide.com/regulations/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chess-master/earning-the-master-title?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

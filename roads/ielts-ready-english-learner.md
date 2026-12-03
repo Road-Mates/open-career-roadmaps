@@ -15,11 +15,81 @@
 | 4 | [Sitting Full Timed Mocks](https://roadmates.co/roadmaps/ielts-ready-english-learner/sitting-full-timed-mocks?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 weeks | Scores from three consecutive full mocks at or above target band. |
 | 5 | [Taking the Official Exam](https://roadmates.co/roadmaps/ielts-ready-english-learner/taking-the-official-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 weeks | Official IELTS Test Report Form showing the target overall band. |
 
-## Free resources
+## Phase by phase
 
-- [IELTS Familiarisation Test](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/ielts-familiarisation-test) (Tool, phase 1)
-- [British Council LearnEnglish](https://learnenglish.britishcouncil.org/) (Course, phase 2)
-- [IELTS Ready (British Council)](https://takeielts.britishcouncil.org/prepare/ielts-ready) (Course, phase 3)
+### 1. Diagnosing Current Band Level
+
+Take a full timed IELTS practice test (Academic or General Training, matching your purpose) and get the writing and speaking scored by a teacher or reliable rubric. Identify your target band and the gap per skill.
+
+**Typical time:** 1 week · **Done when:** A scored diagnostic test sheet showing band per skill and target band.
+
+**Resources:**
+
+- [IELTS Familiarisation Test](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/ielts-familiarisation-test) (Tool)
+- [IELTS Trial Test (ielts.org)](https://ielts.org/take-a-test/preparation-resources/ielts-trial-test) (Doc)
+- [Free IELTS Practice and Mock Tests (British Council)](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests) (Doc)
+- [IELTS Assessment Criteria & Band Descriptors](https://takeielts.britishcouncil.org/results/how-is-ielts-assessed) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ielts-ready-english-learner/diagnosing-current-band-level?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Rebuilding Core Language Foundations
+
+Daily work on grammar accuracy, academic vocabulary, and pronunciation through structured study, spaced-repetition flashcards, and extensive reading and listening. Ends with fewer recurring errors and a solid word bank.
+
+**Typical time:** 1–3 months · **Done when:** A flashcard deck export or error log showing 1,000+ reviewed words and corrected grammar patterns.
+
+**Resources:**
+
+- [British Council LearnEnglish](https://learnenglish.britishcouncil.org/) (Course)
+- [English Grammar in Use (Raymond Murphy)](https://www.cambridge.org/us/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-grammar-use-4th-edition) (Book)
+- [Anki Spaced-Repetition Flashcards](https://apps.ankiweb.net/) (Tool)
+- [BBC 6 Minute English](https://podcasts.apple.com/us/podcast/6-minute-english/id262026947) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ielts-ready-english-learner/rebuilding-core-language-foundations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Drilling Task-specific Strategies
+
+Shift from general English to IELTS question types: practicing each reading and listening question format, writing Task 1 and Task 2 essays to templates, and recording Speaking Parts 1–3 answers. Get feedback on writing and speaking against band descriptors.
+
+**Typical time:** 1–2 months · **Done when:** A folder of 15+ feedback-marked essays and recorded speaking answers.
+
+**Resources:**
+
+- [IELTS Ready (British Council)](https://takeielts.britishcouncil.org/prepare/ielts-ready) (Course)
+- [Understanding IELTS (British Council on FutureLearn)](https://www.futurelearn.com/courses/understanding-IELTS) (Course)
+- [IELTS Liz](https://ieltsliz.com/) (Person)
+- [IELTS Liz YouTube Channel](https://www.youtube.com/ieltsliz) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ielts-ready-english-learner/drilling-task-specific-strategies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Sitting Full Timed Mocks
+
+Complete full-length mock exams under real timing conditions weekly, reviewing every mistake and patching weak sections. Prove you consistently score at or above your target band.
+
+**Typical time:** 3–6 weeks · **Done when:** Scores from three consecutive full mocks at or above target band.
+
+**Resources:**
+
+- [Cambridge IELTS 18 Authentic Practice Tests](https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-18) (Book)
+- [Free IELTS General Training Practice & Mock Tests](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training) (Doc)
+- [Road to IELTS](https://www.roadtoielts.com/) (Course)
+- [Free IELTS Academic Practice & Mock Tests](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ielts-ready-english-learner/sitting-full-timed-mocks?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Taking the Official Exam
+
+Book the test with an official provider, prepare logistics and ID, and sit the exam. Receive your official Test Report Form.
+
+**Typical time:** 2–4 weeks · **Done when:** Official IELTS Test Report Form showing the target overall band.
+
+**Resources:**
+
+- [Book Your IELTS Test with IDP](https://www.idp.com/ielts/book-a-test/) (Doc)
+- [Booking Your IELTS Test (ielts.org)](https://ielts.org/take-a-test/booking-your-test) (Doc)
+- [IELTS Results Overview (British Council)](https://takeielts.britishcouncil.org/results) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ielts-ready-english-learner/taking-the-official-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

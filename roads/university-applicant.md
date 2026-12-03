@@ -16,11 +16,87 @@
 | 5 | [Interviewing and Securing Funding](https://roadmates.co/roadmaps/university-applicant/interviewing-and-securing-funding?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | Submitted financial aid or scholarship application confirmations. |
 | 6 | [Comparing Offers and Committing](https://roadmates.co/roadmaps/university-applicant/comparing-offers-and-committing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 months | Signed acceptance or enrollment confirmation from your chosen university. |
 
-## Free resources
+## Phase by phase
 
-- [USA.gov: Estimate College Cost](https://www.usa.gov/estimate-college-cost) (Doc, phase 1)
-- [IELTS Official Preparation Resources](https://ielts.org/take-a-test/preparation-resources) (Doc, phase 2)
-- [College Essay Guy](https://www.collegeessayguy.com/) (Course, phase 3)
+### 1. Researching Programs and Requirements
+
+Comparing universities, courses, entry requirements, costs and deadlines across the systems you're targeting (e.g. UCAS in the UK, Common App in the US). You finish with a balanced shortlist of reach, match and safety options and a deadline calendar.
+
+**Typical time:** 1–2 months · **Done when:** A spreadsheet listing shortlisted programs with requirements, costs and deadlines.
+
+**Resources:**
+
+- [USA.gov: Estimate College Cost](https://www.usa.gov/estimate-college-cost) (Doc)
+- [BigFuture College Search (College Board)](https://bigfuture.collegeboard.org/college-search) (Tool)
+- [UCAS Course Search](https://www.ucas.com/explore/search/courses) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/university-applicant/researching-programs-and-requirements?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Preparing for Admissions Tests
+
+Studying for and sitting any required entrance or standardized exams (e.g. SAT/ACT, IELTS/TOEFL, subject admissions tests) while keeping grades up. You end with official scores that meet your target programs' thresholds.
+
+**Typical time:** 2–4 months · **Done when:** An official score report meeting your shortlisted programs' minimums.
+
+**Resources:**
+
+- [IELTS Official Preparation Resources](https://ielts.org/take-a-test/preparation-resources) (Doc)
+- [Official Digital SAT Prep on Khan Academy](https://en.khanacademy.org/digital-sat/start) (Course)
+- [ETS TOEFL iBT Test Preparation](https://www.ets.org/toefl/test-takers/ibt/prepare.html) (Doc)
+- [ACT Official Test Prep](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/university-applicant/preparing-for-admissions-tests?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Drafting Essays and Statements
+
+Brainstorming, writing and revising personal statements and supplemental essays tailored to each program, getting feedback from teachers or mentors. You produce final, polished essays ready to submit.
+
+**Typical time:** 1–2 months · **Done when:** Final versions of your personal statement and all supplemental essays in one folder.
+
+**Resources:**
+
+- [College Essay Guy](https://www.collegeessayguy.com/) (Course)
+- [Common App Essay Prompts 2026–2027](https://www.commonapp.org/blog/announcing-2026-2027-common-app-essay-prompts/) (Doc)
+- [The College Essay Guy Podcast](https://podcasts.apple.com/us/podcast/the-college-essay-guy-podcast-a-practical-guide/id1219663574) (Podcast)
+- [Purdue OWL: Personal Statement Examples](https://owl.purdue.edu/owl/job_search_writing/preparing_an_application/writing_the_personal_statement/examples.html) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/university-applicant/drafting-essays-and-statements?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Assembling and Submitting Applications
+
+Requesting recommendation letters and transcripts, filling in application forms, uploading documents and paying fees before each deadline. You end with every application fully submitted and confirmed.
+
+**Typical time:** 3–6 weeks · **Done when:** Submission confirmation emails or portal screenshots for every application.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/university-applicant/assembling-and-submitting-applications?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Interviewing and Securing Funding
+
+Preparing for and attending admissions interviews, and applying for scholarships and financial aid in parallel. You finish with interviews completed and aid forms filed.
+
+**Typical time:** 1–3 months · **Done when:** Submitted financial aid or scholarship application confirmations.
+
+**Resources:**
+
+- [BigFuture Scholarship Search](https://bigfuture.collegeboard.org/scholarship-search) (Tool)
+- [UCAS: Student Finance in England](https://www.ucas.com/money-and-student-life/money/student-finance/student-finance-in-england) (Doc)
+- [University of Oxford: Undergraduate Interviews](https://www.ox.ac.uk/admissions/undergraduate/applying/guide-for-applicants/interviews) (Doc)
+- [Federal Student Aid: Filling Out the FAFSA](https://studentaid.gov/articles/fafsa-student-steps/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/university-applicant/interviewing-and-securing-funding?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Comparing Offers and Committing
+
+Reviewing admission decisions and aid packages, visiting or attending offer-holder events, appealing aid if needed, then accepting one place and paying the deposit. You end enrolled, with any visa or housing steps started.
+
+**Typical time:** 1–2 months · **Done when:** Signed acceptance or enrollment confirmation from your chosen university.
+
+**Resources:**
+
+- [UCAS: Replying to Your Offers](https://www.ucas.com/applying/after-you-apply/types-of-offers/replying-to-your-offers) (Doc)
+- [College Board: Net Price Calculator](https://highered.collegeboard.org/financial-aid/management/net-price-calculator) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/university-applicant/comparing-offers-and-committing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

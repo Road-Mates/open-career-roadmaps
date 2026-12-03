@@ -16,11 +16,88 @@
 | 5 | [Landing Paid Speaking Engagements](https://roadmates.co/roadmaps/public-speaker/landing-paid-speaking-engagements?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A signed contract or invoice for a paid speaking engagement. |
 | 6 | [Scaling Fees and Offerings](https://roadmates.co/roadmaps/public-speaker/scaling-fees-and-offerings?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A booking calendar or income statement showing recurring paid engagements at your target fee. |
 
-## Free resources
+## Phase by phase
 
-- [OBS Studio (free recording software)](https://github.com/obsproject/obs-studio) (Tool, phase 1)
-- [Think Fast, Talk Smart podcast (Stanford GSB)](https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast) (Podcast, phase 2)
-- [Meetup](https://www.meetup.com/) (Community, phase 3)
+### 1. Practicing in Low-stakes Rooms
+
+Joining a speaking club (e.g. Toastmasters) or open mic and delivering short prepared and impromptu talks weekly while recording yourself. By the end you can deliver a 5–7 minute talk without notes and have feedback on your pacing, filler words and presence.
+
+**Typical time:** 2–4 months · **Done when:** A video of yourself delivering a full 5–7 minute talk to a live audience.
+
+**Resources:**
+
+- [OBS Studio (free recording software)](https://github.com/obsproject/obs-studio) (Tool)
+- [Toastmasters International](https://www.toastmasters.org/) (Community)
+- [Welcome to Pathways 101 (Toastmasters)](https://www.toastmasters.org/magazine/magazine-issues/2019/aug/welcome-to-pathways-101) (Doc)
+- [Vinh Giang YouTube channel](https://www.youtube.com/channel/UC9K9Wnz6t4cLnCdTzAVrXqQ) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/public-speaker/practicing-in-low-stakes-rooms?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Developing a Signature Talk
+
+Stopping generic practice speeches and choosing a specific topic and audience you can speak on credibly. You research, outline, write and rehearse one 20–45 minute talk with a clear message, stories and slides, testing it on friends and small groups.
+
+**Typical time:** 1–2 months · **Done when:** A finished talk script or slide deck plus a full-length rehearsal recording.
+
+**Resources:**
+
+- [Think Fast, Talk Smart podcast (Stanford GSB)](https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast) (Podcast)
+- [Resonate by Nancy Duarte (free ebook)](https://www.duarte.com/resources/guides-tools/resonate-ebook/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/public-speaker/developing-a-signature-talk?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Booking Free Local Gigs
+
+Pitching your talk to meetups, libraries, schools, associations and conferences' open calls, then delivering it repeatedly to real audiences. Each delivery refines the content, and you collect testimonials and quality video footage.
+
+**Typical time:** 4–8 months · **Done when:** A list of 10+ delivered talks with event names, dates and at least three testimonials.
+
+**Resources:**
+
+- [Meetup](https://www.meetup.com/) (Community)
+- [Sessionize (conference calls for papers)](https://sessionize.com/) (Tool)
+- [Sessionize – Submit your session to an event](https://sessionize.com/playbook/submit-your-session-for-an-event) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/public-speaker/booking-free-local-gigs?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building a Speaker Platform
+
+Stopping ad-hoc outreach and creating marketing assets: a speaker website, a 2–3 minute sizzle reel, a one-sheet with talk descriptions and bio, and content (posts, articles, podcast guest spots) that shows your expertise. You produce a professional package event organizers can book from.
+
+**Typical time:** 1–2 months · **Done when:** A live speaker website link with a sizzle reel and downloadable one-sheet.
+
+**Resources:**
+
+- [Duarte: free multimedia Resonate](https://www.duarte.com/blog/free-multimedia-version-of-resonate/) (Article)
+- [The Speaker Lab Podcast](https://thespeakerlab.libsyn.com/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/public-speaker/building-a-speaker-platform?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Landing Paid Speaking Engagements
+
+Systematically pitching corporate events, conferences and associations, negotiating fees and contracts, and delivering paid keynotes or workshops. You prove there is repeat demand at a set fee and use referrals from each event to book the next.
+
+**Typical time:** 6–12 months · **Done when:** A signed contract or invoice for a paid speaking engagement.
+
+**Resources:**
+
+- [National Speakers Association](https://nsaspeaker.org/) (Community)
+- [The Speaker Lab Podcast](https://thespeakerlab.libsyn.com/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/public-speaker/landing-paid-speaking-engagements?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Scaling Fees and Offerings
+
+Shifting from taking any booking to raising rates, targeting larger stages, and adding revenue streams like workshops, trainings, books or bureau representation. By the end speaking is a sustainable income with a consistent booking calendar.
+
+**Typical time:** 1–2 years · **Done when:** A booking calendar or income statement showing recurring paid engagements at your target fee.
+
+**Resources:**
+
+- [The Speaker Lab Podcast](https://thespeakerlab.libsyn.com/) (Podcast)
+- [National Speakers Association](https://nsaspeaker.org/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/public-speaker/scaling-fees-and-offerings?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

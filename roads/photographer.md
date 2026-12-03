@@ -15,11 +15,77 @@
 | 4 | [Landing First Paying Clients](https://roadmates.co/roadmaps/photographer/landing-first-paying-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | Invoices or testimonials from five paying clients. |
 | 5 | [Systematizing Bookings and Referrals](https://roadmates.co/roadmaps/photographer/systematizing-bookings-and-referrals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A booking calendar or income record showing consistent monthly paid work. |
 
-## Free resources
+## Phase by phase
 
-- [Cambridge in Colour – Digital Photography Tutorials](https://www.cambridgeincolour.com/tutorials.htm) (Course, phase 1)
-- [Cambridge in Colour – Color Management & Printing](https://www.cambridgeincolour.com/color-management-printing.htm) (Course, phase 2)
-- [Cambridge in Colour – Learning Community](https://www.cambridgeincolour.com/) (Community, phase 3)
+### 1. Learning Camera and Light
+
+Shooting daily in manual mode to master exposure, focus, composition and reading natural light. By the end, you can reliably produce sharp, well-exposed images in varied conditions without relying on auto settings.
+
+**Typical time:** 2–3 months · **Done when:** A set of 30 technically sound manual-mode photos across different lighting conditions.
+
+**Resources:**
+
+- [Cambridge in Colour – Digital Photography Tutorials](https://www.cambridgeincolour.com/tutorials.htm) (Course)
+- [Understanding Exposure (Bryan Peterson)](https://www.penguinrandomhouse.com/books/248820/understanding-exposure-fourth-edition-by-bryan-peterson/) (Book)
+- [Photography Life – Learn Photography](https://photographylife.com/learn-photography) (Article)
+- [Photography Life – Photography Basics: Complete Beginner's Guide](https://photographylife.com/photography-basics) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/photographer/learning-camera-and-light?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Exploring Genres Through Projects
+
+Running short themed projects across portraits, events, products, landscapes or street to find which work you enjoy and do well. You also learn editing workflows in tools like Lightroom and produce finished series rather than single shots.
+
+**Typical time:** 3–4 months · **Done when:** Three completed photo series of 10+ edited images each in different genres.
+
+**Resources:**
+
+- [Cambridge in Colour – Color Management & Printing](https://www.cambridgeincolour.com/color-management-printing.htm) (Course)
+- [darktable – Open-Source RAW Workflow and Editor](https://github.com/darktable-raw-processor/) (Tool)
+- [Sean Tucker – Tutorials](https://www.seantucker.photography/tutorials) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/photographer/exploring-genres-through-projects?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Building a Niche Portfolio
+
+Committing to one niche and doing free or low-cost test shoots with real people, models or businesses to create work that looks like what paying clients want. You end with a tight, curated portfolio website.
+
+**Typical time:** 2–4 months · **Done when:** A live portfolio website with 20–30 curated images in one niche.
+
+**Resources:**
+
+- [Cambridge in Colour – Learning Community](https://www.cambridgeincolour.com/) (Community)
+- [Sean Tucker – About](https://www.seantucker.photography/about) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/photographer/building-a-niche-portfolio?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing First Paying Clients
+
+Setting prices, writing contracts, reaching out to your network and local businesses, and delivering paid shoots end to end. You prove people will pay for your work and refine your booking-to-delivery process.
+
+**Typical time:** 3–6 months · **Done when:** Invoices or testimonials from five paying clients.
+
+**Resources:**
+
+- [ASMP Academy business resources (PetaPixel)](https://petapixel.com/2021/11/15/asmp-academy-is-a-new-hub-of-business-resources-for-photographers/) (Article)
+- [US Copyright Office Circular 42: Registering Photographs](https://www.copyright.gov/circs/circ42.pdf) (Doc)
+- [Professional Photographers of America (PPA)](https://www.ppa.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/photographer/landing-first-paying-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Systematizing Bookings and Referrals
+
+Building repeatable client acquisition through referrals, SEO, social media, partnerships and second-shooting, while tightening workflows, raising rates and registering the business properly. You produce a steady pipeline that sustains photography as a primary income.
+
+**Typical time:** 6–12 months · **Done when:** A booking calendar or income record showing consistent monthly paid work.
+
+**Resources:**
+
+- [US Copyright Office – Group Registration of Photographs](https://www.copyright.gov/rulemaking/group-photographs/) (Doc)
+- [Group Registration for Published Photographs (eCO help)](https://www.copyright.gov/eco/help/group/grpph.html) (Doc)
+- [PPA on X](https://x.com/OurPPA) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/photographer/systematizing-bookings-and-referrals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

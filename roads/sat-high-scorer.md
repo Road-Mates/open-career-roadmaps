@@ -15,11 +15,81 @@
 | 4 | [Simulating Full Test Days](https://roadmates.co/roadmaps/sat-high-scorer/simulating-full-test-days?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–4 weeks | Three consecutive official practice test score reports at or above the target score. |
 | 5 | [Sitting the Official Exam](https://roadmates.co/roadmaps/sat-high-scorer/sitting-the-official-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 weeks | Official College Board score report showing the target score. |
 
-## Free resources
+## Phase by phase
 
-- [Full-Length SAT Suite Practice Tests](https://satsuite.collegeboard.org/practice/practice-tests) (Doc, phase 1)
-- [Khan Academy Get Ready for SAT Prep: Math](https://www.khanacademy.org/test-prep/get-ready-for-sat-prep-math/x9eb58585c728c6ea:about-the-sat-suite-of-assessments-and-how-to-use-this-course/x9eb58585c728c6ea:about-the-sat-suite-of-assessments/a/about-the-digital-sat-math-test) (Course, phase 2)
-- [SAT Suite Practice and Preparation](https://satsuite.collegeboard.org/practice) (Doc, phase 3)
+### 1. Taking a Diagnostic Test
+
+Sit a full-length official practice SAT (e.g., Bluebook digital test) under timed conditions, then categorize every missed question by skill and error type. The output is a baseline score and a target gap broken down by section and topic.
+
+**Typical time:** 1 week · **Done when:** Screenshot of the official practice test score report with a written error breakdown.
+
+**Resources:**
+
+- [Full-Length SAT Suite Practice Tests](https://satsuite.collegeboard.org/practice/practice-tests) (Doc)
+- [Skills Insight for the SAT Suite (PDF)](https://satsuite.collegeboard.org/media/pdf/skills-insight-digital-sat-suite.pdf) (Doc)
+- [Taking SAT Practice Tests with Bluebook (Khan Academy)](https://www.khanacademy.org/taking-sat-practice-tests-with-bluebook) (Article)
+- [Bluebook Practice (College Board)](https://bluebook.collegeboard.org/students/practice) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sat-high-scorer/taking-a-diagnostic-test?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Rebuilding Weak Content Areas
+
+Work topic by topic through the gaps the diagnostic exposed: algebra, advanced math, geometry/trig, grammar rules, and reading question types, using targeted drills and official question banks. By the end, accuracy on untimed topic sets is consistently high in every weak area.
+
+**Typical time:** 4–8 weeks · **Done when:** Question bank log showing 85%+ accuracy on drill sets for each previously weak topic.
+
+**Resources:**
+
+- [Erica Meltzer's SAT books (The Critical Reader)](https://thecriticalreader.com/category/books/) (Book)
+- [Khan Academy Get Ready for SAT Prep: Math](https://www.khanacademy.org/test-prep/get-ready-for-sat-prep-math/x9eb58585c728c6ea:about-the-sat-suite-of-assessments-and-how-to-use-this-course/x9eb58585c728c6ea:about-the-sat-suite-of-assessments/a/about-the-digital-sat-math-test) (Course)
+- [Scalar Learning (SAT math videos)](https://www.scalarlearning.com/youtube) (Video)
+- [SAT Suite Question Bank](https://satsuiteeducatorquestionbank.collegeboard.org/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sat-high-scorer/rebuilding-weak-content-areas?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Drilling Timed Section Practice
+
+Shift from untimed topic work to timed modules, practicing pacing, skipping strategy, Desmos shortcuts, and elimination on hard questions. Maintain an error log and re-attempt every miss until the reasoning is clean.
+
+**Typical time:** 3–5 weeks · **Done when:** Error log showing timed module scores trending up across at least 15 practice modules.
+
+**Resources:**
+
+- [SAT Suite Practice and Preparation](https://satsuite.collegeboard.org/practice) (Doc)
+- [SAT Suite Question Bank](https://satsuiteeducatorquestionbank.collegeboard.org/) (Tool)
+- [SAT Suite Calculator Policy](https://satsuite.collegeboard.org/in-school-assessments/calculator-policy) (Doc)
+- [Desmos Graphing Calculator: Getting Started](https://help.desmos.com/hc/en-us/articles/4406040715149-Getting-Started-Desmos-Graphing-Calculator) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sat-high-scorer/drilling-timed-section-practice?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Simulating Full Test Days
+
+Take full-length official practice tests weekly in realistic conditions (same start time, breaks, device), then spend the following days reviewing every error and patching residual weaknesses. The phase ends when scores land consistently at or above target.
+
+**Typical time:** 3–4 weeks · **Done when:** Three consecutive official practice test score reports at or above the target score.
+
+**Resources:**
+
+- [My SAT (score reports)](https://mysat.collegeboard.org/) (Tool)
+- [Bluebook Practice (College Board)](https://bluebook.collegeboard.org/students/practice) (Tool)
+- [Full-Length SAT Suite Practice Tests](https://satsuite.collegeboard.org/practice/practice-tests) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sat-high-scorer/simulating-full-test-days?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Sitting the Official Exam
+
+Register for a test date, taper practice in the final week, and take the real SAT. If the score falls short, analyze the score report's skill breakdown and run a focused cycle before a retake.
+
+**Typical time:** 1–2 weeks · **Done when:** Official College Board score report showing the target score.
+
+**Resources:**
+
+- [Sending Your SAT Scores (BigFuture)](https://bigfuture.collegeboard.org/plan-for-college/stand-out-in-high-school/what-you-need-know-about-sending-your-sat-scores) (Doc)
+- [What to Expect on Test Day](https://satsuite.collegeboard.org/sat/what-to-bring-do/what-to-expect) (Doc)
+- [SAT Registration (College Board)](https://satsuite.collegeboard.org/sat/registration) (Doc)
+- [What to Bring on SAT Test Day](https://satsuite.collegeboard.org/sat/what-to-bring-do/what-to-bring) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sat-high-scorer/sitting-the-official-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -15,11 +15,72 @@
 | 4 | [Leading Shifts and Costing](https://roadmates.co/roadmaps/chef/leading-shifts-and-costing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A costed recipe sheet or inventory/order log you managed, with a sous chef title reference. |
 | 5 | [Designing and Owning Menus](https://roadmates.co/roadmaps/chef/designing-and-owning-menus?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2+ years | A published restaurant menu crediting you as head or executive chef. |
 
-## Free resources
+## Phase by phase
 
-- [Jacques Pépin Technique Videos](https://www.youtube.com/playlist?list=PL1LaW-AR98H8-Hf3ft0g3sUuV5FCjvDsr) (Video, phase 1)
-- [ServSafe Food Handler](https://www.servsafe.com/ServSafe-Food-Handler) (Doc, phase 2)
-- [Jacques Pépin Official (YouTube)](https://www.youtube.com/channel/UCf2b3rTkkWo_OZSH5NJqgUg) (Video, phase 3)
+### 1. Cooking Fundamentals At Home
+
+Practicing knife cuts, mother sauces, stocks, and basic techniques daily from a structured curriculum or culinary course. By the end, the person can reliably execute a set of classic dishes and has earned a basic food safety certification.
+
+**Typical time:** 2–4 months · **Done when:** A food handler or food safety certificate (e.g. ServSafe in the US) plus photos of 10 executed classic dishes.
+
+**Resources:**
+
+- [Salt, Fat, Acid, Heat – Samin Nosrat](https://canongate.co.uk/books/2153-salt-fat-acid-heat-mastering-the-elements-of-good-cooking/) (Book)
+- [Jacques Pépin Technique Videos](https://www.youtube.com/playlist?list=PL1LaW-AR98H8-Hf3ft0g3sUuV5FCjvDsr) (Video)
+- [J. Kenji López-Alt (YouTube)](https://www.youtube.com/@JKenjiLopezAlt) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chef/cooking-fundamentals-at-home?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Working Prep and Dish
+
+Getting hired in a professional kitchen as a dishwasher or prep cook, doing high-volume mise en place, learning kitchen hierarchy, speed, and cleanliness standards. Proves the person can survive full service shifts and handle repetitive prep at professional pace.
+
+**Typical time:** 3–6 months · **Done when:** A pay stub or employer reference confirming paid kitchen work.
+
+**Resources:**
+
+- [ServSafe Food Handler](https://www.servsafe.com/ServSafe-Food-Handler) (Doc)
+- [FDA Food Code](https://www.fda.gov/food/retail-food-protection/fda-food-code) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chef/working-prep-and-dish?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Running a Line Station
+
+Owning a station such as garde manger, sauté, or grill during live service, rotating through stations to build range. Produces consistent plates under ticket pressure and the ability to set up, run, and break down a station independently.
+
+**Typical time:** 1–3 years · **Done when:** A reference from a sous or head chef confirming you ran a station solo.
+
+**Resources:**
+
+- [Jacques Pépin Official (YouTube)](https://www.youtube.com/channel/UCf2b3rTkkWo_OZSH5NJqgUg) (Video)
+- [The Professional Chef, 10th Edition (CIA)](https://www.wiley.com/en-us/The+Professional+Chef,+10th+Edition-p-9781119498803) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chef/running-a-line-station?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Leading Shifts and Costing
+
+Stepping into sous chef duties: running the pass, training cooks, writing prep lists, ordering, managing inventory, and calculating food cost. Proves the person can keep a kitchen on standard and on budget without the head chef present.
+
+**Typical time:** 1–3 years · **Done when:** A costed recipe sheet or inventory/order log you managed, with a sous chef title reference.
+
+**Resources:**
+
+- [Restaurant Unstoppable Podcast](https://podcasts.apple.com/us/podcast/restaurant-unstoppable-with-eric-cacciatore/id834368356) (Podcast)
+- [ServSafe Manager](https://www.servsafe.com/ServSafe-Manager) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chef/leading-shifts-and-costing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Designing and Owning Menus
+
+Creating original dishes, developing full seasonal menus, setting margins, and taking final responsibility for a kitchen as head or executive chef. Produces a live menu under the person's name that sells profitably and is consistently executed by their team.
+
+**Typical time:** 2+ years · **Done when:** A published restaurant menu crediting you as head or executive chef.
+
+**Resources:**
+
+- [ACF Certified Executive Chef](https://www.acfchefs.org/ACF/Certify/Levels/CEC/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/chef/designing-and-owning-menus?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

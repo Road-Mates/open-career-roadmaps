@@ -16,11 +16,79 @@
 | 5 | [Applying and Interviewing for Roles](https://roadmates.co/roadmaps/data-scientist/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A signed offer letter for a data science or analytics position. |
 | 6 | [Delivering Business Impact on the Job](https://roadmates.co/roadmaps/data-scientist/delivering-business-impact-on-the-job?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 12–18 months | An internal project writeup or review showing a metric or decision your work changed. |
 
-## Free resources
+## Phase by phase
 
-- [pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html) (Doc, phase 1)
-- [tidytuesdayR – weekly real-world datasets](https://dslc-io.github.io/tidytuesdayR/) (Tool, phase 2)
-- [Data Skeptic Podcast](https://podcasts.apple.com/us/podcast/data-skeptic/id890348705) (Podcast, phase 3)
+### 1. Learning Python and Statistics
+
+Working through structured courses and exercises in Python, pandas, SQL, probability, and inferential statistics. By the end, the person can load, clean, query, and summarize a dataset and explain hypothesis tests and distributions.
+
+**Typical time:** 3–4 months · **Done when:** A GitHub repo of completed exercise notebooks covering pandas, SQL, and statistical tests.
+
+**Resources:**
+
+- [pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html) (Doc)
+- [Khan Academy Probability and Statistics (YouTube)](https://www.youtube.com/channel/UCRXuOXLW3LcQLWvxbZiIZ0w) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-scientist/learning-python-and-statistics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building End-to-end Analysis Projects
+
+Stops following tutorials and starts picking messy real-world datasets, framing questions, cleaning data, visualizing, and writing up findings. Produces several self-directed analyses that tell a clear story from raw data to conclusion.
+
+**Typical time:** 2–3 months · **Done when:** A portfolio link with 2–3 written analyses on real public datasets.
+
+**Resources:**
+
+- [tidytuesdayR – weekly real-world datasets](https://dslc-io.github.io/tidytuesdayR/) (Tool)
+- [Storytelling with Data (Cole Nussbaumer Knaflic, Wiley)](https://www.wiley.com/en-us/Storytelling+with+Data:+A+Data+Visualization+Guide+for+Business+Professionals-p-9781119002253) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-scientist/building-end-to-end-analysis-projects?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Training and Evaluating Models
+
+Shifts from descriptive analysis to predictive work: feature engineering, regression, tree-based models, cross-validation, and metric selection, often via Kaggle or a self-built problem. Ends with at least one project showing a model compared against baselines with honest evaluation.
+
+**Typical time:** 2–3 months · **Done when:** A repo or Kaggle notebook showing a validated model beating a baseline with documented metrics.
+
+**Resources:**
+
+- [Data Skeptic Podcast](https://podcasts.apple.com/us/podcast/data-skeptic/id890348705) (Podcast)
+- [scikit-learn Getting Started](https://scikit-learn.org/stable/getting_started.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-scientist/training-and-evaluating-models?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Shipping a Deployed Data Product
+
+Moves from notebooks to production-style work: packaging a model or analysis into an API, dashboard, or app with reproducible pipelines and version control. Proves the person can deliver something others can actually use.
+
+**Typical time:** 1–2 months · **Done when:** A live URL to a deployed model API, dashboard, or app backed by a public repo.
+
+**Resources:**
+
+- [Streamlit](https://streamlit.io/) (Tool)
+- [FastAPI Documentation](https://fastapi.tiangolo.com/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-scientist/shipping-a-deployed-data-product?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Applying and Interviewing for Roles
+
+Stops building new projects and focuses on tailoring the resume and portfolio, networking, practicing SQL and stats interview questions, case studies, and take-home assignments. Ends with a signed offer for a data scientist or closely related analytics role.
+
+**Typical time:** 2–4 months · **Done when:** A signed offer letter for a data science or analytics position.
+
+**Resources:**
+
+- [DataLemur SQL Interview Questions](https://datalemur.com/blog/data-analyst-sql-interview-questions) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-scientist/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Delivering Business Impact on the Job
+
+Works on real company problems: scoping ambiguous questions with stakeholders, running analyses and experiments, and shipping models into decision-making. By the end, the person owns projects that measurably changed a business metric or decision.
+
+**Typical time:** 12–18 months · **Done when:** An internal project writeup or review showing a metric or decision your work changed.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-scientist/delivering-business-impact-on-the-job?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

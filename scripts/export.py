@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from roadlib import (  # noqa: E402
-    CATEGORIES, FREE_TYPES, RESOURCES_SHOWN_PER_PHASE, SITE, category_order, display_name, slugify, summary,
+    CATEGORIES, SITE, category_order, display_name, slugify, summary,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -155,28 +155,28 @@ def validate(data):
         raise ExportError(f"duplicate road slugs: {dupes}")
 
 
-def pick_resources(phases, resources_by_phase):
-    """Up to 3 free resources: the first eligible one of each phase, in phase order, then a second round, deduped."""
-    shown = [resources_by_phase.get(p["id"], [])[:RESOURCES_SHOWN_PER_PHASE] for p in phases]
-    eligible = [
-        [r for r in rs if (r.get("resource_type") in FREE_TYPES) and safe_href(r.get("url") or "") and r.get("title")]
-        for rs in shown
-    ]
-    picked, seen = [], set()
-    depth = max((len(e) for e in eligible), default=0)
-    for round_ in range(depth):
-        for position, rs in enumerate(eligible, 1):
-            if len(picked) == 3:
-                return picked
-            if round_ < len(rs):
-                r = rs[round_]
-                href = safe_href(r["url"])
-                key = href.rstrip("/").lower()
-                if key in seen:
-                    continue
-                seen.add(key)
-                picked.append({"title": r["title"].strip(), "url": href, "type": r.get("resource_type"), "phase": position})
-    return picked
+def bottleneck_lines(value):
+    """A phase's stored sticking points as plain lines (Road Mates road-data.ts bottleneckLines): strings, or objects
+    with a text/what field."""
+    if not isinstance(value, list):
+        return []
+    out = []
+    for item in value:
+        if isinstance(item, str) and item.strip():
+            out.append(item.strip())
+        elif isinstance(item, dict):
+            text = item.get("text") if item.get("text") is not None else item.get("what")
+            if isinstance(text, str) and text.strip():
+                out.append(text.strip())
+    return out
+
+
+def resource_entry(r):
+    """One official resource exactly as stored (title, link, type, note). A link that isn't http(s) is kept as null,
+    as roadmates.co refuses to put it in an href."""
+    note = (r.get("note") or "").strip()
+    return {"title": r["title"].strip(), "url": safe_href(r.get("url") or ""), "type": r.get("resource_type"),
+            "note": note or None}
 
 
 def build(reader):
@@ -188,15 +188,17 @@ def build(reader):
     templates = reader.get("goal_templates", {"select": "id,canonical_name,slug,category", "order": "id"})
     phases = reader.get(
         "template_phases",
-        {"select": "id,template_id,name,typical_duration,proof_needed,order_index", "order": "template_id,order_index,id"},
+        {"select": "id,template_id,name,description,typical_duration,proof_needed,common_bottlenecks,order_index",
+         "order": "template_id,order_index,id"},
     )
     resources = reader.get(
         "phase_resources",
         {
-            "select": "id,template_phase_id,title,url,resource_type,created_at",
+            # Every official resource, all of them (hand-picked by Road Mates). Community submissions are the
+            # Resources feature's, which is switched off in production: never read.
+            "select": "id,goal_template_id,template_phase_id,title,url,resource_type,note,created_at",
             "source": "eq.official",
-            "template_phase_id": "not.is.null",
-            "order": "template_phase_id,created_at,id",
+            "order": "goal_template_id,template_phase_id,created_at,id",
         },
     )
     # A guide is linked only when roadmates.co would show it: the site hides one whose stored body doesn't parse.
@@ -204,13 +206,18 @@ def build(reader):
     guides = {r["template_id"] for r in reader.get("road_articles", {"select": "template_id,body", "order": "template_id"})
               if guide_is_valid(r.get("body"))}
 
-    phases_by_road, resources_by_phase = {}, {}
+    phases_by_road, resources_by_phase, resources_by_road = {}, {}, {}
     for p in phases:
         phases_by_road.setdefault(p["template_id"], []).append(p)
     for r in resources:
-        resources_by_phase.setdefault(r["template_phase_id"], []).append(r)
-    for rs in resources_by_phase.values():  # the road page's order (oldest first); sorted here too, not only by the DB
-        rs.sort(key=lambda r: (r.get("created_at") or "", r["id"]))
+        if not (r.get("title") or "").strip():
+            continue
+        if r.get("template_phase_id"):
+            resources_by_phase.setdefault(r["template_phase_id"], []).append(r)
+        else:  # a resource for the road as a whole, not one phase
+            resources_by_road.setdefault(r["goal_template_id"], []).append(r)
+    for rs in list(resources_by_phase.values()) + list(resources_by_road.values()):
+        rs.sort(key=lambda r: (r.get("created_at") or "", r["id"]))  # the road page's order (oldest first)
 
     known = {c["slug"] for c in CATEGORIES}
     roads = []
@@ -236,13 +243,16 @@ def build(reader):
                 {
                     "position": i,
                     "name": display_name(p["name"]),
+                    "description": (p.get("description") or "").strip() or None,
                     "duration": (p.get("typical_duration") or "").strip() or None,
                     "done_when": (p.get("proof_needed") or "").strip() or None,
+                    "sticking_points": bottleneck_lines(p.get("common_bottlenecks")),
+                    "resources": [resource_entry(r) for r in resources_by_phase.get(p["id"], [])],
                     "url": phase_url(url, p["name"], i),
                 }
                 for i, p in enumerate(road_phases, 1)
             ],
-            "resources": pick_resources(road_phases, resources_by_phase),
+            "road_resources": [resource_entry(r) for r in resources_by_road.get(t["id"], [])],
         })
 
     if not roads:
@@ -274,7 +284,7 @@ def main(argv=None):
     except ExportError as e:
         print(f"export failed: {e}", file=sys.stderr)
         return 1
-    n_res = sum(len(r["resources"]) for r in data["roads"])
+    n_res = sum(len(p["resources"]) for r in data["roads"] for p in r["phases"]) + sum(len(r["road_resources"]) for r in data["roads"])
     print(f"{len(data['roads'])} roads in {len(data['categories'])} categories, "
           f"{sum(len(r['phases']) for r in data['roads'])} phases, {n_res} resources, "
           f"{sum(1 for r in data['roads'] if r['guide_url'])} with a guide")

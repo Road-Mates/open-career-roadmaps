@@ -29,7 +29,7 @@ missing.
 
 - **Phase by phase.** Each career in 4 to 9 phases, in order, with a typical duration for each.
 - **Done when.** Every phase names the proof that shows it's done.
-- **Free resources.** Up to three hand-picked free resources per road. No affiliate links, ever.
+- **Resources for every phase.** Hand-picked by Road Mates: docs, courses, books, tools, podcasts. No affiliate links, ever.
 - **Open.** All of it is [CC BY 4.0](LICENSE). Use it in your course, your blog, your app, or your own planning.
 
 ## The roadmaps
@@ -333,8 +333,8 @@ embed section has the code. The scripts and site code are under the [MIT License
 ## How the data gets here
 
 The roads live in the Road Mates database. A one-way export copies the public fields of every public road into
-this repo: the title, category, phases (name, typical duration, the proof that shows it's done) and up to three free
-resources. The full "how to become" guides stay on roadmates.co, linked from each road.
+this repo: the title, category, and every phase with what you do in it, its typical duration, the proof that shows
+it's done, and all of its resources. The full "how to become" guides stay on roadmates.co, linked from each road.
 
 ```bash
 pip install -r requirements-dev.txt     # jsonschema, for the checks

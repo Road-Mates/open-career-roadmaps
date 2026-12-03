@@ -15,11 +15,74 @@
 | 4 | [Executing a Marathon Training Block](https://roadmates.co/roadmaps/marathon-runner/executing-a-marathon-training-block?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 4 months | Training log showing at least two completed long runs of 30 km or more within the block. |
 | 5 | [Racing the Full Marathon](https://roadmates.co/roadmaps/marathon-runner/racing-the-full-marathon?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1 month | Official marathon finisher result link or finisher certificate with chip time. |
 
-## Free resources
+## Phase by phase
 
-- [NHS Couch to 5K Running Plan](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/) (Doc, phase 1)
-- [Marathon Training Academy Podcast](https://podcasts.apple.com/us/podcast/marathon-training-academy/id359208879) (Podcast, phase 2)
-- [Marathon Training Academy Podcast (Spotify)](https://open.spotify.com/show/2i7ukn5TDtIKSMauxJ5QzI) (Podcast, phase 3)
+### 1. Building a Running Habit
+
+Running or run-walking three to four times a week at an easy, conversational pace, gradually extending continuous running time. By the end, the person can run 30 minutes nonstop without injury.
+
+**Typical time:** 2–3 months · **Done when:** A training app log showing four consecutive weeks of 3+ runs, including a 30-minute continuous run.
+
+**Resources:**
+
+- [NHS Couch to 5K Running Plan](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/) (Doc)
+- [NHS Couch to 5K Podcast](https://podcasts.apple.com/pk/podcast/nhs-couch-to-5k/id394384987) (Podcast)
+- [NHS Couch to 5K – Get Running](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/marathon-runner/building-a-running-habit?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Racing Shorter Distances First
+
+Increasing weekly mileage to 20–30 km and following a structured plan toward a 10K or half marathon, adding one longer run each week. The person proves they can handle race-day logistics and sustained effort over distance.
+
+**Typical time:** 3–4 months · **Done when:** Official race result link for a completed half marathon or 10K.
+
+**Resources:**
+
+- [Marathon Training Academy Podcast](https://podcasts.apple.com/us/podcast/marathon-training-academy/id359208879) (Podcast)
+- [Hal Higdon Training Programs (10K & Half Marathon)](https://www.halhigdon.com/training/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/marathon-runner/racing-shorter-distances-first?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Growing Base Mileage Durably
+
+Running consistently at higher volume, mostly easy, with strength work and mobility added to stay injury-free. The person produces a stable base of 40+ km weeks with long runs of 16–20 km.
+
+**Typical time:** 2–3 months · **Done when:** Training log showing eight weeks averaging 40+ km with a long run of 18 km or more.
+
+**Resources:**
+
+- [Marathon Training Academy Podcast (Spotify)](https://open.spotify.com/show/2i7ukn5TDtIKSMauxJ5QzI) (Podcast)
+- [Hal Higdon Intermediate Base Training](https://www.halhigdon.com/training-programs/base-training/intermediate-base-training/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/marathon-runner/growing-base-mileage-durably?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Executing a Marathon Training Block
+
+Following a 16–18 week marathon-specific plan with long runs up to 30–35 km, marathon-pace work, practiced fueling, and a taper. The person proves they can sustain goal pace and fuel through long efforts.
+
+**Typical time:** 4 months · **Done when:** Training log showing at least two completed long runs of 30 km or more within the block.
+
+**Resources:**
+
+- [Marathon Training Academy Podcast](https://podcasts.apple.com/us/podcast/marathon-training-academy/id359208879) (Podcast)
+- [Hal Higdon Novice 1 Marathon Plan](https://www.halhigdon.com/training-programs/marathon-training/novice-1-marathon/) (Course)
+- [Hal Higdon Intermediate 1 Marathon Plan](https://www.halhigdon.com/training-programs/marathon-training/intermediate-1-marathon/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/marathon-runner/executing-a-marathon-training-block?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Racing the Full Marathon
+
+Running the 42.2 km race on a chosen pacing and fueling strategy, then recovering deliberately with reduced training. The person proves they can complete the full distance.
+
+**Typical time:** 1 month · **Done when:** Official marathon finisher result link or finisher certificate with chip time.
+
+**Resources:**
+
+- [Marathon Training Academy Podcast Episodes](https://www.marathontrainingacademy.com/category/podcasts) (Podcast)
+- [Hal Higdon Marathon Training Programs](https://www.halhigdon.com/training/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/marathon-runner/racing-the-full-marathon?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

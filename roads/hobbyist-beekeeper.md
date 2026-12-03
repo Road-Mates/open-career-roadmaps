@@ -15,9 +15,47 @@
 | 4 | [Managing Pests and Overwintering](https://roadmates.co/roadmaps/hobbyist-beekeeper/managing-pests-and-overwintering?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 4–6 months | A photo of a live colony flying from the hive in early spring after winter. |
 | 5 | [Harvesting and Expanding Colonies](https://roadmates.co/roadmaps/hobbyist-beekeeper/harvesting-and-expanding-colonies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1 season | A photo of labeled jars of honey from your own hives alongside your multiple colonies. |
 
-## Free resources
+## Phase by phase
 
-_None picked yet. The [full roadmap](https://roadmates.co/roadmaps/hobbyist-beekeeper?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) lists what each phase needs._
+### 1. Learning Bee Biology Basics
+
+Taking a local beginner beekeeping course, reading a standard beekeeping manual, and shadowing an experienced keeper at a club apiary. By the end, the person has handled frames in a live hive and has a written plan for hive type, site, and local regulations such as registration requirements.
+
+**Typical time:** 2–4 months · **Done when:** A completion certificate from a beginner beekeeping course or local association class.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hobbyist-beekeeper/learning-bee-biology-basics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Setting Up First Apiary
+
+Choosing and preparing a hive site, buying or building hive equipment and protective gear, and sourcing bees as a package, nucleus colony, or swarm. Ends with bees installed in at least one hive and registered with the relevant authority if required.
+
+**Typical time:** 1–2 months · **Done when:** A photo of an installed, occupied hive at the chosen site.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hobbyist-beekeeper/setting-up-first-apiary?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Inspecting Through First Season
+
+Doing regular hive inspections to check for the queen, brood pattern, stores, and swarm signs, and keeping written inspection records. Ends with a colony that built up through spring and summer without being lost to swarming or neglect.
+
+**Typical time:** 4–6 months · **Done when:** A season's worth of dated hive inspection notes or app records.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hobbyist-beekeeper/inspecting-through-first-season?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Managing Pests and Overwintering
+
+Monitoring and treating for varroa mites and other pests and diseases, feeding as needed, and preparing hives for cold or dearth periods. The person proves competence by bringing a colony through its first winter alive.
+
+**Typical time:** 4–6 months · **Done when:** A photo of a live colony flying from the hive in early spring after winter.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hobbyist-beekeeper/managing-pests-and-overwintering?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Harvesting and Expanding Colonies
+
+Harvesting and extracting honey from established hives, and making splits or catching swarms to grow to multiple colonies. Ends with several self-sustaining hives and a first jarred honey harvest.
+
+**Typical time:** 1 season · **Done when:** A photo of labeled jars of honey from your own hives alongside your multiple colonies.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hobbyist-beekeeper/harvesting-and-expanding-colonies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -15,11 +15,78 @@
 | 4 | [Passing the Licensing Exam](https://roadmates.co/roadmaps/registered-nurse/passing-the-licensing-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | A screenshot of the active RN license from the nursing regulator's public registry. |
 | 5 | [Working Through New-grad Orientation](https://roadmates.co/roadmaps/registered-nurse/working-through-new-grad-orientation?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | A completed preceptorship or orientation sign-off form from the employer. |
 
-## Free resources
+## Phase by phase
 
-- [ATI TEAS Version 7 Exam (official)](https://www.atitesting.com/teas/register/ati-teas-version-7-exam) (Doc, phase 1)
-- [RegisteredNurseRN (Sarah, RN) lectures and videos](https://www.registerednursern.com/) (Video, phase 2)
-- [NCLEX-RN Test Plan (NCSBN)](https://www.ncsbn.org/public-files/2023_RN_Test%20Plan_English_FINAL.pdf) (Doc, phase 4)
+### 1. Completing Nursing Prerequisite Courses
+
+Taking the science and general education courses nursing programs require, such as anatomy, physiology, microbiology and chemistry, while studying for any entrance exam (e.g. the TEAS in the US). By the end, the person has competitive grades and a submitted application to an accredited nursing program.
+
+**Typical time:** 6–12 months · **Done when:** An acceptance letter from an accredited nursing program.
+
+**Resources:**
+
+- [OpenStax Microbiology (Pressbooks edition)](https://mhcc.pressbooks.pub/microbiology/) (Book)
+- [ATI TEAS Version 7 Exam (official)](https://www.atitesting.com/teas/register/ati-teas-version-7-exam) (Doc)
+- [OpenStax Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e) (Book)
+- [Crash Course Anatomy & Physiology playlist](https://www.youtube.com/playlist?list=PL8dPuuaLjXtOAKed_MxxWBNaPno5h3Zs8) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/registered-nurse/completing-nursing-prerequisite-courses?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Studying Nursing Theory and Skills
+
+Attending lectures and skills labs on pharmacology, pathophysiology, health assessment and nursing fundamentals, and practicing procedures on manikins and in simulation. This produces passing grades and lab competency check-offs that clear the person for patient care.
+
+**Typical time:** 1–2 years · **Done when:** A transcript showing passed core nursing courses and skills-lab competency sign-offs.
+
+**Resources:**
+
+- [RegisteredNurseRN (Sarah, RN) lectures and videos](https://www.registerednursern.com/) (Video)
+- [Open RN Nursing Pharmacology 2e](https://wtcs.pressbooks.pub/pharmacology2e/) (Book)
+- [OpenStax Pharmacology for Nurses](https://openstax.org/details/books/pharmacology) (Book)
+- [Open RN Nursing Fundamentals 2e](https://wtcs.pressbooks.pub/nursingfundamentals/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/registered-nurse/studying-nursing-theory-and-skills?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Rotating Through Clinical Placements
+
+Delivering supervised patient care across specialties such as medical-surgical, pediatrics, maternity and mental health, then completing a final practicum or preceptorship. The person proves they can handle a realistic patient load safely and graduates with a nursing degree or diploma.
+
+**Typical time:** 1–2 years · **Done when:** A nursing degree or diploma, or a final transcript showing completed clinical hours.
+
+**Resources:**
+
+- [Open RN Nursing Skills 2e](https://wtcs.pressbooks.pub/nursingskills/) (Book)
+- [Open RN Nursing Health Promotion](https://wtcs.pressbooks.pub/healthpromo/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/registered-nurse/rotating-through-clinical-placements?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Passing the Licensing Exam
+
+Drilling practice questions and reviewing content full-time for the national nursing licensure exam, such as the NCLEX-RN in the US, while completing registration paperwork and background checks with the regulator. The phase ends with an active registered nurse license.
+
+**Typical time:** 1–3 months · **Done when:** A screenshot of the active RN license from the nursing regulator's public registry.
+
+**Resources:**
+
+- [NCLEX-RN Test Plan (NCSBN)](https://www.ncsbn.org/public-files/2023_RN_Test%20Plan_English_FINAL.pdf) (Doc)
+- [National Council of State Boards of Nursing](https://www.ncsbn.org/) (Doc)
+- [NCLEX: Register for the exam (NCSBN)](https://www.nclex.com/register.page) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/registered-nurse/passing-the-licensing-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Working Through New-grad Orientation
+
+Applying to RN jobs or residency programs, then working shifts alongside a preceptor until taking a full independent patient assignment. By the end, the person is signed off to practice independently on their unit.
+
+**Typical time:** 3–6 months · **Done when:** A completed preceptorship or orientation sign-off form from the employer.
+
+**Resources:**
+
+- [Vizient/AACN Nurse Residency Program](https://www.aacnnursing.org/our-initiatives/education-practice/nurse-residency-program) (Doc)
+- [American Nurses Association](https://www.nursingworld.org/ana/about-ana/) (Doc)
+- [NCSBN Nurse Licensure Compact webinar for new grads](https://ncsbn.org/public-files/webinars/NLC-Webinar-NewGrads-Oct2022.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/registered-nurse/working-through-new-grad-orientation?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

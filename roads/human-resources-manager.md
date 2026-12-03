@@ -15,11 +15,80 @@
 | 4 | [Designing HR Programs and Policies](https://roadmates.co/roadmaps/human-resources-manager/designing-hr-programs-and-policies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A launched policy or program document plus a professional certification such as SHRM-CP or CIPD Level 5. |
 | 5 | [Leading the HR Function](https://roadmates.co/roadmaps/human-resources-manager/leading-the-hr-function?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | An offer letter or org chart showing the HR manager title with direct reports or full function ownership. |
 
-## Free resources
+## Phase by phase
 
-- [CIPD Profession Map](https://www.cipd.org/en/the-people-profession/the-profession-map/) (Doc, phase 1)
-- [DOL Handy Reference Guide to the FLSA](https://www.dol.gov/agencies/whd/compliance-assistance/handy-reference-guide-flsa) (Doc, phase 2)
-- [Acas Code of Practice on Disciplinary and Grievance Procedures](https://www.acas.org.uk/acas-code-of-practice-on-disciplinary-and-grievance-procedures/html) (Doc, phase 3)
+### 1. Learning HR Fundamentals
+
+Studying employment law basics, recruitment, compensation, and employee relations through a degree, diploma, or entry-level certification course. By the end, the person can explain core HR processes and has a credential to show employers.
+
+**Typical time:** 3–12 months · **Done when:** A certificate or transcript from an HR course or entry-level credential (e.g. aPHR or CIPD Level 3).
+
+**Resources:**
+
+- [CIPD Profession Map](https://www.cipd.org/en/the-people-profession/the-profession-map/) (Doc)
+- [HRCI Certifications (aPHR, PHR, SPHR) Overview](https://www.hrci.org/certifications/individual-certifications) (Doc)
+- [EEOC Small Business Resource Center](https://www.eeoc.gov/employers/small-business) (Doc)
+- [U.S. DOL Employment Law Guide](https://webapps.dol.gov/elaws/elg/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/human-resources-manager/learning-hr-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Handling HR Administration Tasks
+
+Working as an HR assistant or coordinator: processing onboarding paperwork, maintaining HRIS records, scheduling interviews, and answering routine employee questions. They produce accurate records and prove reliability with confidential data.
+
+**Typical time:** 1–2 years · **Done when:** An offer letter or employment record showing an HR assistant or coordinator role.
+
+**Resources:**
+
+- [DOL Handy Reference Guide to the FLSA](https://www.dol.gov/agencies/whd/compliance-assistance/handy-reference-guide-flsa) (Doc)
+- [USCIS I-9 Central (Form I-9)](https://www.uscis.gov/i-9) (Doc)
+- [OrangeHRM Open Source HRIS](https://sourceforge.net/projects/orangehrm/) (Tool)
+- [SHRM HR & Workplace Topics & Tools](https://www.shrm.org/topics-tools) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/human-resources-manager/handling-hr-administration-tasks?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Owning Recruitment and Employee Cases
+
+Taking full ownership of hiring pipelines, investigating employee relations issues, advising line managers on policy, and running performance and disciplinary processes as a generalist. They prove they can resolve cases independently and fill roles end to end.
+
+**Typical time:** 2–3 years · **Done when:** A performance review or reference documenting roles filled and employee cases resolved independently.
+
+**Resources:**
+
+- [Acas Code of Practice on Disciplinary and Grievance Procedures](https://www.acas.org.uk/acas-code-of-practice-on-disciplinary-and-grievance-procedures/html) (Doc)
+- [DOL Employment Law Guide: Family and Medical Leave](https://webapps.dol.gov/elaws/elg/fmla.htm) (Doc)
+- [EEOC Employer Legal Requirements](https://www.eeoc.gov/employers/small-business/legal-requirements) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/human-resources-manager/owning-recruitment-and-employee-cases?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Designing HR Programs and Policies
+
+Leading projects such as a new performance review cycle, compensation benchmarking, handbook rewrite, or engagement survey, and earning a mid-level credential (e.g. SHRM-CP or CIPD Level 5). They produce a launched program with measurable results like reduced turnover or faster hiring.
+
+**Typical time:** 1–2 years · **Done when:** A launched policy or program document plus a professional certification such as SHRM-CP or CIPD Level 5.
+
+**Resources:**
+
+- [BLS Occupational Employment and Wage Statistics](https://www.bls.gov/oes/oes_emp.htm) (Tool)
+- [SHRM Express Requests (policy and template resources)](https://www.shrm.org/topics-tools/tools/express-requests) (Doc)
+- [SHRM-CP Certification](https://www.shrm.org/credentials/certification/shrm-cp) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/human-resources-manager/designing-hr-programs-and-policies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Leading the HR Function
+
+Managing an HR team or the entire people function: setting HR strategy with leadership, owning the budget, overseeing compliance, and coaching HR staff. They prove they can align people practices with business goals and lead others.
+
+**Typical time:** Ongoing · **Done when:** An offer letter or org chart showing the HR manager title with direct reports or full function ownership.
+
+**Resources:**
+
+- [SHRM Certification (SHRM-SCP)](https://www.shrm.org/credentials/certification) (Doc)
+- [HRCI SPHR Certification](https://www.hrci.org/certifications/individual-certifications/sphr) (Doc)
+- [HR from the Outside In (Dave Ulrich et al.)](https://www.rbl.net/insights/books/hr-from-the-outside-in-six-competencies-for-the-future-of-human-resources) (Book)
+- [The Josh Bersin Company Podcast](https://podcasts.apple.com/us/podcast/the-josh-bersin-company/id1513832916) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/human-resources-manager/leading-the-hr-function?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

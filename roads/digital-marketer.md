@@ -15,11 +15,79 @@
 | 4 | [Landing a Marketing Role](https://roadmates.co/roadmaps/digital-marketer/landing-a-marketing-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | A signed offer letter or retainer contract for a marketing role. |
 | 5 | [Owning Channel Growth Targets](https://roadmates.co/roadmaps/digital-marketer/owning-channel-growth-targets?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A performance report showing targets met over multiple quarters. |
 
-## Free resources
+## Phase by phase
 
-- [HubSpot Academy: Digital Marketing Strategy Learning Path](https://academy.hubspot.com/learning-paths/digital-marketing-strategy) (Course, phase 1)
-- [Marketing School Podcast (Neil Patel & Eric Siu)](https://podcasts.apple.com/mv/podcast/marketing-school-digital-marketing-and-online/id1138869817) (Podcast, phase 2)
-- [How to Market Your Freelance Business on Upwork](https://www.upwork.com/resources/how-to-market-your-freelance-business) (Article, phase 3)
+### 1. Learning Core Channel Fundamentals
+
+Working through free courses and certifications on SEO, paid ads, email, social, and analytics while setting up tracking tools. By the end, the person understands how each channel drives traffic and conversions and can read a basic analytics dashboard.
+
+**Typical time:** 1–2 months · **Done when:** A completed Google Analytics or Google Ads certification.
+
+**Resources:**
+
+- [HubSpot Academy: Digital Marketing Strategy Learning Path](https://academy.hubspot.com/learning-paths/digital-marketing-strategy) (Course)
+- [Ahrefs YouTube Channel](https://www.youtube.com/c/AhrefsCom) (Video)
+- [Google Ads Certifications (Google Ads Help)](https://support.google.com/google-ads/answer/9702955?hl=en) (Doc)
+- [GA4 Account Training Guide and Support](https://support.google.com/analytics/answer/11828307) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-marketer/learning-core-channel-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Running Self-funded Test Campaigns
+
+Launching a personal site, blog, or small product and spending a small budget on real ads, content, and email to see what happens. Produces actual data: traffic, click-through rates, cost per lead, and lessons from failed experiments.
+
+**Typical time:** 2–3 months · **Done when:** A screenshot of a live campaign dashboard showing spend, clicks, and conversions.
+
+**Resources:**
+
+- [Marketing School Podcast (Neil Patel & Eric Siu)](https://podcasts.apple.com/mv/podcast/marketing-school-digital-marketing-and-online/id1138869817) (Podcast)
+- [Google Tag Manager Guide](https://support.google.com/tagmanager/answer/12811173?hl=en) (Doc)
+- [This Is Marketing by Seth Godin](https://www.penguinrandomhouse.com/books/600458/this-is-marketing-by-seth-godin/) (Book)
+- [Google Analytics Help Center](https://support.google.com/analytics/?hl=en) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-marketer/running-self-funded-test-campaigns?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Delivering Results for Clients
+
+Taking on freelance, volunteer, or nonprofit projects to run campaigns for someone else's goals and budget. The person produces before-and-after metrics and documents what they did in written case studies.
+
+**Typical time:** 3–6 months · **Done when:** A published case study with measurable results for a real client.
+
+**Resources:**
+
+- [How to Market Your Freelance Business on Upwork](https://www.upwork.com/resources/how-to-market-your-freelance-business) (Article)
+- [Hacking Growth by Sean Ellis & Morgan Brown](https://www.penguin.co.uk/books/434651/hacking-growth-by-morgan-brown-and-sean-ellis/9780753545379) (Book)
+- [HubSpot Academy Marketing Courses](https://www.hubspot.com/resources/courses/marketing) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-marketer/delivering-results-for-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing a Marketing Role
+
+Packaging the case studies into a portfolio, tailoring applications, and doing interviews that include practical tasks like campaign plans or ad audits. Ends with a paid position or a steady retainer client.
+
+**Typical time:** 1–3 months · **Done when:** A signed offer letter or retainer contract for a marketing role.
+
+**Resources:**
+
+- [Marketing School Podcast Episodes](https://marketingschool.io/all-episodes/) (Podcast)
+- [Skillshop Professional Google Ads/GA Certifications](https://support.google.com/skillshop/answer/14746215?hl=en-GB) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-marketer/landing-a-marketing-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Owning Channel Growth Targets
+
+Managing budgets and channels against revenue or lead targets, running A/B tests, and reporting results to stakeholders. The person proves they can repeatedly hit growth goals and choose a specialization or full-funnel strategy.
+
+**Typical time:** 1–2 years · **Done when:** A performance report showing targets met over multiple quarters.
+
+**Resources:**
+
+- [CXL: The Complete A/B Testing Guide](https://cxl.com/blog/ab-testing-guide/) (Article)
+- [Trustworthy Online Controlled Experiments (Kohavi, Tang, Xu)](https://assets.cambridge.org/97811087/24265/frontmatter/9781108724265_frontmatter.pdf) (Book)
+- [Hacking Growth by Sean Ellis & Morgan Brown](https://www.penguin.co.uk/books/434651/hacking-growth-by-morgan-brown-and-sean-ellis/9780753545379) (Book)
+- [CXL: A/B Testing Statistics Guide](https://cxl.com/blog/ab-testing-statistics/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-marketer/owning-channel-growth-targets?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

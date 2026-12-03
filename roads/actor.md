@@ -16,11 +16,93 @@
 | 5 | [Securing Agent Representation](https://roadmates.co/roadmaps/actor/securing-agent-representation?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | A signed agency or management representation agreement. |
 | 6 | [Booking Union-level Roles](https://roadmates.co/roadmaps/actor/booking-union-level-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A union membership card or an IMDb page showing professional credits. |
 
-## Free resources
+## Phase by phase
 
-- [Backstage Magazine – acting advice](https://www.backstage.com/magazine/) (Article, phase 1)
-- [American Association of Community Theatre (AACT)](https://aact.org/) (Community, phase 2)
-- [Breakdown Services / Actors Access](https://breakdownservices.com/index.cfm/main/about) (Tool, phase 3)
+### 1. Training in Acting Fundamentals
+
+Taking regular acting classes or a drama program, working on scene study, voice, movement, and script analysis. By the end, you can break down a scene and perform it truthfully in front of others.
+
+**Typical time:** 6–12 months · **Done when:** A class completion certificate or a video of a performed scene from your training.
+
+**Resources:**
+
+- [Backstage Magazine – acting advice](https://www.backstage.com/magazine/) (Article)
+- [Audition by Michael Shurtleff (Apple Books)](https://books.apple.com/us/book/audition/id1487444687) (Book)
+- [SAG-AFTRA Foundation YouTube (actor craft conversations)](https://www.youtube.com/@SAGAFTRAFoundation) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actor/training-in-acting-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Performing in Community Productions
+
+Auditioning for and performing in community theater, student films, and showcases to gain stage and set experience. You build a list of credits and learn how productions actually run.
+
+**Typical time:** 6–12 months · **Done when:** A program, poster, or film link listing you in at least three cast credits.
+
+**Resources:**
+
+- [American Association of Community Theatre (AACT)](https://aact.org/) (Community)
+- [Backstage – Casting calls & auditions](https://www.backstage.com/) (Tool)
+- [Backstage: Acting Résumé With No Experience](https://www.backstage.com/magazine/article/put-together-acting-resume-without-lot-acting-experience-3540/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actor/performing-in-community-productions?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Building Professional Marketing Materials
+
+Shooting professional headshots, writing an acting resume, and cutting a demo reel from your best footage or self-produced scenes. You also set up profiles on casting platforms such as Backstage or Spotlight.
+
+**Typical time:** 1–2 months · **Done when:** A link to your online casting profile with headshot, resume, and demo reel.
+
+**Resources:**
+
+- [Breakdown Services / Actors Access](https://breakdownservices.com/index.cfm/main/about) (Tool)
+- [Backstage: Acting Headshots – Costs, Tips, What to Wear](https://www.backstage.com/magazine/article/headshots-everything-need-know-5052/) (Article)
+- [Casting Networks – Talent profiles](https://www.castingnetworks.com/talent/) (Tool)
+- [Backstage: Acting Résumé Template](https://www.backstage.com/magazine/article/acting-resume-template-78754/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actor/building-professional-marketing-materials?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Self-submitting to Paid Auditions
+
+Daily scanning of casting notices, recording self-tapes, and attending auditions for paid indie films, commercials, and theater. You track submissions and callbacks to refine your casting type and booking rate.
+
+**Typical time:** 6–18 months · **Done when:** A contract or pay stub from your first paid acting job.
+
+**Resources:**
+
+- [Casting Networks – Casting Calls Directory](https://www.castingnetworks.com/auditions-casting-calls-acting-jobs-directory/) (Tool)
+- [Backstage – Jobs Directory](https://www.backstage.com/jobs-directory/) (Tool)
+- [Actors Access FAQ (Breakdown Services)](https://breakdownservices.com/index.cfm/main/faq) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actor/self-submitting-to-paid-auditions?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Securing Agent Representation
+
+Researching agents and managers, sending targeted queries with your reel and credits, and attending agent showcases or meetings. You end this phase with a signed representation agreement that opens access to higher-tier auditions.
+
+**Typical time:** 3–6 months · **Done when:** A signed agency or management representation agreement.
+
+**Resources:**
+
+- [Backstage Resources directory](https://www.backstage.com/resources/) (Doc)
+- [Self-Management for Actors – Bonnie Gillespie](https://bonniegillespie.com/self-management-for-actors-your-true-north/) (Book)
+- [Association of Talent Agents (Backstage resource)](https://www.backstage.com/resources/detail/professional-organization/association-of-talent-agents-ata-64534/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actor/securing-agent-representation?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Booking Union-level Roles
+
+Auditioning through your agent for professional film, TV, theater, and commercial work while continuing to train and network. You accumulate qualifying credits to join a performers' union (e.g. SAG-AFTRA in the US or Equity in the UK) and earn recurring acting income.
+
+**Typical time:** 1–3 years · **Done when:** A union membership card or an IMDb page showing professional credits.
+
+**Resources:**
+
+- [Join Actors' Equity Association](https://actorsequity.org/join) (Doc)
+- [SAG-AFTRA Foundation Conversations](https://sagaftra.foundation/conversations/) (Video)
+- [SAG-AFTRA Foundation Professional Training & Resources](https://www.sagaftra.org/professional-training-resources-sag-aftra-foundation) (Course)
+- [SAG-AFTRA Membership & Benefits](https://www.sagaftra.org/membership-benefits) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actor/booking-union-level-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

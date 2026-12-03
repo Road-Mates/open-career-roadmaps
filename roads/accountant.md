@@ -15,11 +15,74 @@
 | 4 | [Logging Supervised Professional Experience](https://roadmates.co/roadmaps/accountant/logging-supervised-professional-experience?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | Supervisor-signed experience log or competency record accepted by the licensing body. |
 | 5 | [Obtaining Licence and Specializing](https://roadmates.co/roadmaps/accountant/obtaining-licence-and-specializing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–6 months | Licence or membership certificate from the professional accountancy body. |
 
-## Free resources
+## Phase by phase
 
-- [MIT OCW: Financial and Managerial Accounting](https://ocw.mit.edu/courses/15-514-financial-and-managerial-accounting-summer-2003/) (Course, phase 1)
-- [Journal of Accountancy Podcast](https://podcasts.apple.com/us/podcast/journal-of-accountancy-podcast/id506064905) (Podcast, phase 2)
-- [NASBA Uniform CPA Exam Overview](https://nasba.org/wp-content/uploads/2021/01/Exam-Brochure.pdf) (Doc, phase 3)
+### 1. Learning Accounting Fundamentals
+
+Studying double-entry bookkeeping, financial statements, cost accounting, tax basics and business law, typically through an accounting degree or equivalent coursework. By the end, the person can prepare a basic set of financial statements and has met the education requirements to sit professional exams.
+
+**Typical time:** 1–4 years · **Done when:** A degree transcript or course certificate showing completed core accounting credits.
+
+**Resources:**
+
+- [MIT OCW: Financial and Managerial Accounting](https://ocw.mit.edu/courses/15-514-financial-and-managerial-accounting-summer-2003/) (Course)
+- [AccountingCoach Free Bookkeeping Training](https://www.accountingcoach.com/bookkeeping-training) (Course)
+- [Farhat Accounting Lectures (YouTube)](https://www.youtube.com/channel/UCOYjmNfEFcUPDgihxwSSReA) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/accountant/learning-accounting-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Doing Hands-on Bookkeeping Work
+
+Working in an internship, junior bookkeeping or accounts assistant role, reconciling accounts, processing payables and receivables, and assisting with month-end close. This produces real exposure to ledgers, accounting software and deadlines.
+
+**Typical time:** 3–12 months · **Done when:** An internship completion letter or employer reference describing reconciliation and close duties.
+
+**Resources:**
+
+- [Journal of Accountancy Podcast](https://podcasts.apple.com/us/podcast/journal-of-accountancy-podcast/id506064905) (Podcast)
+- [QuickBooks ProAdvisor Certification (Intuit)](https://quickbooks.intuit.com/global/accountants-software/events/certification/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/accountant/doing-hands-on-bookkeeping-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Passing Professional Qualification Exams
+
+Studying for and sitting the professional accountancy exams (e.g., the US CPA exam or the UK ACCA/ACA papers) while working. The person drills exam content in audit, tax, financial reporting and regulation until every section is passed.
+
+**Typical time:** 12–36 months · **Done when:** Official exam results letter showing all required sections passed.
+
+**Resources:**
+
+- [NASBA Uniform CPA Exam Overview](https://nasba.org/wp-content/uploads/2021/01/Exam-Brochure.pdf) (Doc)
+- [ACCA Qualifications at a Glance](https://www.accaglobal.com/gb/en/qualifications/glance.html) (Doc)
+- [Prometric CPA Exam Scheduling](https://www.prometric.com/exams/cpa/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/accountant/passing-professional-qualification-exams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Logging Supervised Professional Experience
+
+Performing audits, tax returns, or financial reporting under a qualified accountant and documenting the hours and competencies required by the licensing body. The person produces signed-off workpapers and an approved experience record.
+
+**Typical time:** 1–3 years · **Done when:** Supervisor-signed experience log or competency record accepted by the licensing body.
+
+**Resources:**
+
+- [ICAEW ACA Practical Work Experience](https://www.icaew.com/learning-and-development/aca/employers/support-hub/aca-training-process/practical-work-experience) (Doc)
+- [ICAEW ACA Student Training Guide](https://www.icaew.com/-/media/corporate/files/for-current-aca-students/training-agreement/aca-student-training-guide.ashx) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/accountant/logging-supervised-professional-experience?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Obtaining Licence and Specializing
+
+Applying for the professional licence or charter, completing any ethics requirement, and then taking ownership of client engagements or reporting areas in a chosen specialism such as audit, tax or management accounting. The person now signs off work independently and maintains continuing professional education.
+
+**Typical time:** 2–6 months · **Done when:** Licence or membership certificate from the professional accountancy body.
+
+**Resources:**
+
+- [IFRS Foundation](https://www.ifrs.org/) (Doc)
+- [Illinois CPA Society: CPA Ethics Exam](https://www.icpas.org/future-cpa/cpa-candidates/cpa-exam-resources/ethics-exam) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/accountant/obtaining-licence-and-specializing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -19,11 +19,129 @@
 | 8 | [Subspecializing in Fellowship Training](https://roadmates.co/roadmaps/radiologist/subspecializing-in-fellowship-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | Fellowship completion certificate and final board certification. |
 | 9 | [Independently Signing Diagnostic Reports](https://roadmates.co/roadmaps/radiologist/independently-signing-diagnostic-reports?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | ongoing | Employment contract or hospital credentialing letter as attending radiologist. |
 
-## Free resources
+## Phase by phase
 
-- [Student Doctor Network Forums](https://forums.studentdoctor.net/forums/) (Community, phase 1)
-- [How to Apply with the AMCAS Program](https://students-residents.aamc.org/how-apply-medical-school-amcas/how-apply-medical-school-amcas-program) (Doc, phase 2)
-- [Kenhub Anatomy](https://www.kenhub.com/) (Course, phase 3)
+### 1. Completing Premedical Science Coursework
+
+Taking biology, chemistry, physics and math courses (or a medicine-entry secondary curriculum in countries with direct-entry medical school) while gaining clinical exposure through volunteering or shadowing. Ends with a competitive academic record and entrance exam score.
+
+**Typical time:** 2–4 years · **Done when:** Transcript plus medical school entrance exam score report (e.g. MCAT or UCAT).
+
+**Resources:**
+
+- [Student Doctor Network Forums](https://forums.studentdoctor.net/forums/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/completing-premedical-science-coursework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Applying to Medical School
+
+Writing personal statements, gathering references, and interviewing at medical schools. Ends with an accepted offer of admission.
+
+**Typical time:** 6–12 months · **Done when:** Medical school acceptance letter.
+
+**Resources:**
+
+- [How to Apply with the AMCAS Program](https://students-residents.aamc.org/how-apply-medical-school-amcas/how-apply-medical-school-amcas-program) (Doc)
+- [AAMC: Apply to Medical School](https://students-residents.aamc.org/apply-medical-school) (Doc)
+- [Student Doctor Network Forums](https://forums.studentdoctor.net/forums/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/applying-to-medical-school?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Studying Preclinical Medical Sciences
+
+Learning anatomy, physiology, pathology and pharmacology in lectures, labs and dissection, building the anatomical foundation radiology depends on. Ends with passing the first national licensing exam stage (e.g. USMLE Step 1).
+
+**Typical time:** 1.5–2 years · **Done when:** Passing score report for the first licensing exam stage.
+
+**Resources:**
+
+- [Learning Radiology: Recognizing the Basics (Herring)](https://www.us.elsevierhealth.com/learning-radiology-9780323878173.html) (Book)
+- [Kenhub Anatomy](https://www.kenhub.com/) (Course)
+- [USMLE (official)](https://www.usmle.org/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/studying-preclinical-medical-sciences?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Rotating Through Clinical Clerkships
+
+Working on hospital wards across specialties, taking histories, presenting patients, and completing radiology electives and research to signal specialty interest. Ends with a medical degree and strong radiology recommendation letters.
+
+**Typical time:** 2 years · **Done when:** Medical degree diploma (MD, MBBS or equivalent).
+
+**Resources:**
+
+- [Horos DICOM Viewer](https://horosproject.org/download-horos/) (Tool)
+- [Learning Radiology: Recognizing the Basics (Herring)](https://www.us.elsevierhealth.com/learning-radiology-9780323878173.html) (Book)
+- [USMLE (official)](https://www.usmle.org/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/rotating-through-clinical-clerkships?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Matching Into Radiology Residency
+
+Applying to diagnostic radiology training programs, interviewing, and ranking choices through the national selection system (e.g. NRMP Match in the US, specialty recruitment in the UK). Ends with a confirmed training post.
+
+**Typical time:** 6–12 months · **Done when:** Residency match or training post offer letter.
+
+**Resources:**
+
+- [Apply to Residencies with ERAS](https://students-residents.aamc.org/applying-residencies-eras/apply-residencies-eras-system) (Doc)
+- [NRMP Residency Applicants](https://www.nrmp.org/residency-applicants/) (Doc)
+- [Student Doctor Network Forums](https://forums.studentdoctor.net/forums/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/matching-into-radiology-residency?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Completing Foundation Clinical Internship
+
+Working as a junior doctor in general medicine or surgery, managing patients and taking call. Ends with full or provisional medical registration allowing specialty training to proceed.
+
+**Typical time:** 1–2 years · **Done when:** Internship completion certificate and medical license or registration.
+
+**Resources:**
+
+- [USMLE (official)](https://www.usmle.org/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/completing-foundation-clinical-internship?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Reading Studies Under Supervision
+
+Interpreting X-rays, CT, MRI, ultrasound and nuclear medicine studies, dictating preliminary reports checked by attendings, taking overnight call, and performing basic procedures. Ends with passing the radiology specialty board exams (e.g. ABR Core or FRCR).
+
+**Typical time:** 4–5 years · **Done when:** Specialty radiology board exam pass certificate.
+
+**Resources:**
+
+- [Radiology Cafe: DICOM/PACS Viewers](https://www.radiologycafe.com/radiology-trainees/dicom-viewers/) (Article)
+- [3D Slicer](https://www.slicer.org/) (Tool)
+- [ABR: New Diagnostic Radiology Oral Exam](https://www.theabr.org/news/new-diagnostic-radiology-oral-exam/) (Doc)
+- [Radiology Podcast (RSNA)](https://podcasts.apple.com/us/podcast/radiology-podcast-rsna/id318156476) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/reading-studies-under-supervision?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 8. Subspecializing in Fellowship Training
+
+Focusing on one area such as neuroradiology, interventional, body or musculoskeletal imaging, reading complex cases with increasing independence. Ends with fellowship completion and final board certification.
+
+**Typical time:** 1–2 years · **Done when:** Fellowship completion certificate and final board certification.
+
+**Resources:**
+
+- [ABR: New Diagnostic Radiology Oral Exam](https://www.theabr.org/news/new-diagnostic-radiology-oral-exam/) (Doc)
+- [3D Slicer](https://www.slicer.org/) (Tool)
+- [Radiology Podcast (RSNA)](https://podcasts.apple.com/us/podcast/radiology-podcast-rsna/id318156476) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/subspecializing-in-fellowship-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 9. Independently Signing Diagnostic Reports
+
+Working as an attending or consultant radiologist in a hospital, practice or teleradiology group, issuing final reports, consulting with clinicians, and maintaining certification through continuing education.
+
+**Typical time:** ongoing · **Done when:** Employment contract or hospital credentialing letter as attending radiologist.
+
+**Resources:**
+
+- [ACR Practice Parameters and Technical Standards](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Practice-Parameters-and-Technical-Standards) (Doc)
+- [Radiology Podcast (RSNA)](https://podcasts.apple.com/us/podcast/radiology-podcast-rsna/id318156476) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/radiologist/independently-signing-diagnostic-reports?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

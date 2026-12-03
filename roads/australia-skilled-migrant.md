@@ -16,11 +16,90 @@
 | 5 | [Lodging Visa and Checks](https://roadmates.co/roadmaps/australia-skilled-migrant/lodging-visa-and-checks?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–12 months | The official visa grant notice from the Department of Home Affairs. |
 | 6 | [Activating Visa and Relocating](https://roadmates.co/roadmaps/australia-skilled-migrant/activating-visa-and-relocating?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | A Medicare card or signed Australian lease plus your entry-stamped arrival record. |
 
-## Free resources
+## Phase by phase
 
-- [ANZSCO Search – Points Test Calculator](https://www.anzscosearch.com/points-test/) (Tool, phase 1)
-- [Engineers Australia – Migration Skills Assessment](https://www.engineersaustralia.org.au/migrants/migration-skills-assessment) (Doc, phase 2)
-- [PTE Academic Official Preparation](https://www.pearsonpte.com/pte-academic/preparation/) (Course, phase 3)
+### 1. Mapping Occupation and Points
+
+You match your work history and qualifications to an ANZSCO occupation on the relevant skilled occupation list and identify the correct assessing authority. You run the points test and decide which visa pathway (189, 190 or 491) is realistic, producing a clear points target.
+
+**Typical time:** 2–4 weeks · **Done when:** A completed points calculation naming your ANZSCO code, assessing authority and target visa subclass.
+
+**Resources:**
+
+- [ANZSCO Search – Points Test Calculator](https://www.anzscosearch.com/points-test/) (Tool)
+- [VETASSESS – Skills Assessment Service](https://www.vetassess.com.au/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/australia-skilled-migrant/mapping-occupation-and-points?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Securing Positive Skills Assessment
+
+You gather certified degrees, transcripts, detailed employer reference letters and payslips, then submit them to your assessing authority (e.g. ACS, Engineers Australia, VETASSESS). You respond to any requests until you receive a positive outcome that confirms your occupation and countable experience.
+
+**Typical time:** 2–4 months · **Done when:** A positive skills assessment outcome letter from the relevant assessing authority.
+
+**Resources:**
+
+- [Engineers Australia – Migration Skills Assessment](https://www.engineersaustralia.org.au/migrants/migration-skills-assessment) (Doc)
+- [VETASSESS – Skills Assessment for Professional Occupations](https://www.vetassess.com.au/skills-assessment-for-migration/skills-assessment-for-professional-occupations) (Doc)
+- [ACS Migration Skills Assessment – Information for Applicants](https://www.acs.org.au/msa/information-for-applicants.html) (Doc)
+- [ACS InfoHub – Application Process](https://www.acs.org.au/msa/infohub/application-process.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/australia-skilled-migrant/securing-positive-skills-assessment?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Maximising English Test Score
+
+You prepare for and sit an accepted English test such as PTE Academic or IELTS, retaking as needed to reach Proficient or Superior English. Each extra band adds points, so you keep testing until the score lifts you above recent invitation cut-offs.
+
+**Typical time:** 1–3 months · **Done when:** An official PTE or IELTS score report meeting Proficient or Superior English levels.
+
+**Resources:**
+
+- [PTE Academic Official Preparation](https://www.pearsonpte.com/pte-academic/preparation/) (Course)
+- [IELTS Australia (Official)](https://ielts.com.au/australia) (Doc)
+- [Official Guide to PTE Academic](https://www.pearsonpte.com/pte-academic/preparation/official-guide/) (Book)
+- [E2Language YouTube Channel](https://www.youtube.com/c/E2Language) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/australia-skilled-migrant/maximising-english-test-score?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Lodging EOI and Nominations
+
+You submit an Expression of Interest in SkillSelect with accurate points and apply for state or territory nomination where eligible. You monitor invitation rounds, update your EOI as points change, and pursue extra points like NAATI or Professional Year if stuck.
+
+**Typical time:** 3–12 months · **Done when:** A SkillSelect invitation to apply letter for your chosen visa subclass.
+
+**Resources:**
+
+- [SkillSelect – Live in Melbourne (Victorian Government)](https://liveinmelbourne.vic.gov.au/migrate/migration-process/skillselect) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/australia-skilled-migrant/lodging-eoi-and-nominations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Lodging Visa and Checks
+
+Within the 60-day window you lodge the visa application in ImmiAccount, uploading identity, employment, and relationship documents for all applicants. You complete health examinations, police certificates from each country lived in, and biometrics, then answer any case officer requests until the grant.
+
+**Typical time:** 3–12 months · **Done when:** The official visa grant notice from the Department of Home Affairs.
+
+**Resources:**
+
+- [When to Have Health Examinations – Home Affairs](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/when-to-have-health-examinations) (Doc)
+- [Bupa Medical Visa Services – Health Examinations](https://www.bupa.com.au/bupamvs) (Tool)
+- [How to Get a Police Certificate – Home Affairs](https://immi.homeaffairs.gov.au/help-support/glossary/how-to-get-police-certificate) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/australia-skilled-migrant/lodging-visa-and-checks?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Activating Visa and Relocating
+
+You make your initial entry before the deadline on your grant, then set up a Tax File Number, Medicare, bank account and housing. You job-hunt or start work in your nominated field, meeting any state nomination residence obligations.
+
+**Typical time:** 1–3 months · **Done when:** A Medicare card or signed Australian lease plus your entry-stamped arrival record.
+
+**Resources:**
+
+- [SEEK – Australia's Jobs Board](https://au.seek.com/) (Tool)
+- [Settle in Australia: Health and Wellbeing (Medicare) – Home Affairs](https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing) (Doc)
+- [Home Affairs – Settlement Services](https://www.homeaffairs.gov.au/about-us/our-portfolios/settlement-services) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/australia-skilled-migrant/activating-visa-and-relocating?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

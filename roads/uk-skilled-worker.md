@@ -15,11 +15,71 @@
 | 4 | [Relocating and Starting Work](https://roadmates.co/roadmaps/uk-skilled-worker/relocating-and-starting-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 months | Your first UK payslip from the sponsoring employer. |
 | 5 | [Maintaining Status Toward Settlement](https://roadmates.co/roadmaps/uk-skilled-worker/maintaining-status-toward-settlement?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 5+ years | Your Indefinite Leave to Remain grant letter or eVisa status showing settlement. |
 
-## Free resources
+## Phase by phase
 
-- [Scotland's Migration Service: Skilled Worker visa](https://migrationservice.scotland.org/sponsoring-international-workers/skilled-worker-visa) (Doc, phase 1)
-- [NHS Employers: Skilled Worker route](https://www.nhsemployers.org/articles/skilled-worker-route) (Doc, phase 2)
-- [University of Cambridge: Skilled Worker English language requirement](https://www.hr.admin.cam.ac.uk/hr-services/visas-immigration/working-uk/tier-2skilled-worker-visa/english-language-requirement) (Doc, phase 3)
+### 1. Mapping Eligible Sponsored Occupations
+
+You match your experience to eligible UK occupation codes, check the current salary thresholds and going rates, and filter the Home Office register of licensed sponsors for employers in your field. You finish with a UK-format CV and a target list of real sponsoring employers whose roles you qualify for.
+
+**Typical time:** 2–4 weeks · **Done when:** A spreadsheet of 30+ licensed sponsors with matching occupation codes and salary levels.
+
+**Resources:**
+
+- [Scotland's Migration Service: Skilled Worker visa](https://migrationservice.scotland.org/sponsoring-international-workers/skilled-worker-visa) (Doc)
+- [UKCISA: Skilled Worker route](https://www.ukcisa.org.uk/student-advice/working/skilled-worker-route/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/uk-skilled-worker/mapping-eligible-sponsored-occupations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Applying to Licensed Sponsors
+
+You send tailored applications, network with recruiters who place international hires, and work through interview rounds, raising sponsorship early in each process. This phase ends when an employer commits in writing to hire and sponsor you.
+
+**Typical time:** 2–6 months · **Done when:** A signed job offer letter stating the employer will sponsor your Skilled Worker visa.
+
+**Resources:**
+
+- [NHS Employers: Skilled Worker route](https://www.nhsemployers.org/articles/skilled-worker-route) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/uk-skilled-worker/applying-to-licensed-sponsors?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Assembling and Submitting Visa Application
+
+While your employer assigns your Certificate of Sponsorship, you pass an approved English test at the required level, get a TB test if your country requires one, and gather passport, funds and qualification evidence. You then submit the online application, pay the fee and Immigration Health Surcharge, and complete identity verification.
+
+**Typical time:** 1–3 months · **Done when:** The UKVI decision email granting your Skilled Worker visa.
+
+**Resources:**
+
+- [University of Cambridge: Skilled Worker English language requirement](https://www.hr.admin.cam.ac.uk/hr-services/visas-immigration/working-uk/tier-2skilled-worker-visa/english-language-requirement) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/uk-skilled-worker/assembling-and-submitting-visa-application?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Relocating and Starting Work
+
+You move to the UK, link your eVisa to your UKVI account, get your National Insurance number, open a bank account, find housing and pass your employer's right-to-work check. You end this phase working in your sponsored role and being paid through UK payroll.
+
+**Typical time:** 1–2 months · **Done when:** Your first UK payslip from the sponsoring employer.
+
+**Resources:**
+
+- [UKCISA: eVisas](https://www.ukcisa.org.uk/student-advice/visas-and-immigration/evisas/) (Doc)
+- [Citizens Advice: Getting an eVisa](https://www.citizensadvice.org.uk/immigration/online-immigration-status/getting-an-online-immigration-status-evisa/) (Doc)
+- [Scotland's Migration Service: Employers' right to work checks](https://migrationservice.scotland.org/employing-international-workers/employers-right-to-work-checks) (Doc)
+- [Citizens Advice: Proving your right to work](https://www.citizensadvice.org.uk/work/right-to-work-in-the-uk/check-how-to-prove-your-right-to-work-in-the-uk/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/uk-skilled-worker/relocating-and-starting-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Maintaining Status Toward Settlement
+
+You keep working in a qualifying sponsored role at or above the required salary, report changes through your employer, stay within absence limits, and extend or switch sponsors correctly if needed. Once you meet the qualifying residence period and pass the Life in the UK test, you apply for Indefinite Leave to Remain.
+
+**Typical time:** 5+ years · **Done when:** Your Indefinite Leave to Remain grant letter or eVisa status showing settlement.
+
+**Resources:**
+
+- [Citizens Advice: Applying for British citizenship](https://www.citizensadvice.org.uk/immigration/getting-british-citizenship/applying-for-british-citizenship/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/uk-skilled-worker/maintaining-status-toward-settlement?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

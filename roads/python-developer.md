@@ -15,11 +15,79 @@
 | 4 | [Writing Production-quality Code](https://roadmates.co/roadmaps/python-developer/writing-production-quality-code?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 months | Links to two merged pull requests in open-source or collaborative repos. |
 | 5 | [Interviewing and Landing Offers](https://roadmates.co/roadmaps/python-developer/interviewing-and-landing-offers?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | A signed job offer or first paid freelance contract for Python work. |
 
-## Free resources
+## Phase by phase
 
-- [The Python Tutorial (official)](https://docs.python.org/3/tutorial/index.html) (Doc, phase 1)
-- [Python's Requests Library Guide (Real Python)](https://realpython.com/python-requests/) (Article, phase 2)
-- [Get Started With FastAPI (Real Python)](https://realpython.com/get-started-with-fastapi/) (Article, phase 3)
+### 1. Drilling Core Python Syntax
+
+Working through a structured course or book daily, writing small scripts covering data types, control flow, functions, classes, and the standard library. By the end, the person can solve beginner exercises without looking up basic syntax.
+
+**Typical time:** 1–2 months · **Done when:** A GitHub repo with 30+ solved exercises or a completed course certificate.
+
+**Resources:**
+
+- [The Python Tutorial (official)](https://docs.python.org/3/tutorial/index.html) (Doc)
+- [Python 3 Documentation](https://docs.python.org/3/) (Doc)
+- [Automate the Boring Stuff with Python (free online book)](https://automatetheboringstuff.com/) (Book)
+- [The Real Python Podcast](https://realpython.com/podcasts/rpp/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/python-developer/drilling-core-python-syntax?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Small Standalone Tools
+
+Stopping tutorials and writing original scripts that solve real problems: file automation, web scraping, CLI tools, API consumers. Learns Git, virtual environments, pip, and debugging along the way.
+
+**Typical time:** 1–2 months · **Done when:** Three original tools on GitHub, each with a README explaining usage.
+
+**Resources:**
+
+- [Python's Requests Library Guide (Real Python)](https://realpython.com/python-requests/) (Article)
+- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) (Book)
+- [Python Virtual Environments: A Primer (Real Python)](https://realpython.com/python-virtual-environments-a-primer/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/python-developer/building-small-standalone-tools?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Shipping a Full Application
+
+Picking a specialization track (web with Django/FastAPI, data, or automation) and building one substantial project end to end with a database, tests, and deployment. Produces a live, working application someone else can use.
+
+**Typical time:** 2–3 months · **Done when:** A deployed app URL plus its GitHub repo with tests and CI passing.
+
+**Resources:**
+
+- [Get Started With FastAPI (Real Python)](https://realpython.com/get-started-with-fastapi/) (Article)
+- [pytest: Get Started](https://docs.pytest.org/en/7.1.x/getting-started.html) (Doc)
+- [Talk Python To Me](https://open.spotify.com/show/6Ol9sx1lONDxBSffLW9qcZ) (Podcast)
+- [Django Tutorials (Django project wiki)](https://code.djangoproject.com/wiki/Tutorials) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/python-developer/shipping-a-full-application?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Writing Production-quality Code
+
+Refactoring and contributing to others' code: adding type hints, writing pytest suites, following PEP 8 and code review feedback, and submitting pull requests to open-source projects. Proves the ability to work inside an existing codebase with collaborators.
+
+**Typical time:** 1–2 months · **Done when:** Links to two merged pull requests in open-source or collaborative repos.
+
+**Resources:**
+
+- [Fluent Python, 2nd Edition](https://www.oreilly.com/library/view/fluent-python-2nd/9781492056348/) (Book)
+- [mypy documentation](https://mypy.readthedocs.io/) (Tool)
+- [Python Bytes Podcast](https://www.youtube.com/c/PythonBytesPodcast) (Podcast)
+- [pytest documentation](https://pytest.org/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/python-developer/writing-production-quality-code?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Interviewing and Landing Offers
+
+Practicing coding problems and technical explanations, polishing a portfolio and resume, and applying steadily to Python roles or freelance gigs. Ends with a paid position or contract writing Python.
+
+**Typical time:** 1–3 months · **Done when:** A signed job offer or first paid freelance contract for Python work.
+
+**Resources:**
+
+- [Tech Interview Handbook](https://www.techinterviewhandbook.org/) (Course)
+- [Talk Python To Me](https://open.spotify.com/show/6Ol9sx1lONDxBSffLW9qcZ) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/python-developer/interviewing-and-landing-offers?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

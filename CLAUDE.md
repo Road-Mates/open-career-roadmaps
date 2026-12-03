@@ -6,7 +6,8 @@
 ## What this is
 
 Open Career Roadmaps: a public-content repo of phase-by-phase career roadmaps (title, category, one-line
-summary, phases with typical duration and the "done when" proof, up to 3 free resources) exported one way from
+summary, phases with what you do, typical duration, the "done when" proof, sticking points and every official
+resource) exported one way from
 the Road Mates production database, plus a static GitHub Pages site in `docs/`. It exists to earn stars,
 citations and followed backlinks for roadmates.co while the app repo stays private. Content is CC BY 4.0
 (`LICENSE`), code is MIT (`LICENSE-CODE`). Stack: Markdown, JSON (+ JSON Schema), plain HTML/CSS, Python 3
@@ -16,12 +17,14 @@ Hard rules:
 - The export is READ-ONLY against production and reads credentials from the environment at run time only.
   Never commit a secret (verify.sh's `no secrets` step enforces it).
 - Only roads public on roadmates.co, and nothing from a feature that is switched off in production `feature_flags`.
-- Never copy the full "how to become" guide text: link to it. Our repo must not outrank our own site.
+- Publish the road data we have, untrimmed (Homayoun, 2026-12-03), but never the full "how to become" guide text:
+  link to it.
 - Never propose sitemap, indexing, IndexNow or internal-linking work for roadmates.co (Homayoun's order, 2026-12-02).
 - `docs/` is the public GitHub Pages site. The kit's project notes (`docs/PRD.md`, `ARCHITECTURE.md`, `DECISIONS.md`,
   `audits/`) also live there but are excluded from the site by `docs/_config.yml`. The repo itself will be public:
   never write anything private in any file.
-- The repo stays PRIVATE until Homayoun approves the transfer to the `road-mates` org and going public.
+- The repo is `Road-Mates/open-career-roadmaps`, public, with Pages from `main:/docs`. Hands-on evidence is never
+  committed (`work/*/evidence/` is gitignored); it lives in `~/Projects/open-career-roadmaps-evidence/`.
 
 ## Commands
 

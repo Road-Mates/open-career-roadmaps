@@ -14,11 +14,62 @@
 | 3 | [Completing Onboarding and Training](https://roadmates.co/roadmaps/customer-service-representative/completing-onboarding-and-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–6 weeks | Training completion certificate or manager sign-off to handle live customers. |
 | 4 | [Handling Live Customer Contacts](https://roadmates.co/roadmaps/customer-service-representative/handling-live-customer-contacts?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | A performance review or scorecard showing targets met for three consecutive months. |
 
-## Free resources
+## Phase by phase
 
-- [HubSpot Academy: AI-Driven Customer Service](https://academy.hubspot.com/courses/ai-driven-customer-service) (Course, phase 1)
-- [Indeed: 25 Customer Service Interview Questions](https://hk.indeed.com/career-advice/interviewing/customer-service-interview-questions) (Article, phase 2)
-- [Freshdesk free help desk](https://www.freshworks.com/freshdesk/pricing/free-helpdesk-software/) (Tool, phase 3)
+### 1. Building Core Service Skills
+
+Practicing typing speed, written communication, and phone etiquette while studying common service frameworks like de-escalation and active listening. By the end, the person has measurable baseline skills and can handle mock customer scenarios confidently.
+
+**Typical time:** 2–4 weeks · **Done when:** A typing test certificate showing 40+ WPM with high accuracy.
+
+**Resources:**
+
+- [HubSpot Academy: AI-Driven Customer Service](https://academy.hubspot.com/courses/ai-driven-customer-service) (Course)
+- [Monkeytype typing practice](https://monkeytype.com/) (Tool)
+- [Zendesk: Customer service training guide](https://www.zendesk.com/blog/customer-service/support/what-is-customer-service/customer-service-training/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/customer-service-representative/building-core-service-skills?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Applying and Interviewing for Roles
+
+Writing a resume that highlights transferable people-facing experience, applying to call centers, retail support, and remote chat roles, and rehearsing behavioral and role-play interviews. The phase ends with a signed job offer.
+
+**Typical time:** 3–6 weeks · **Done when:** A signed offer letter for a customer service position.
+
+**Resources:**
+
+- [Indeed: 25 Customer Service Interview Questions](https://hk.indeed.com/career-advice/interviewing/customer-service-interview-questions) (Article)
+- [Indeed: Customer Service Interview Questions and Sample Answers](https://uk.indeed.com/career-advice/interviewing/interview-questions-for-customer-service-advisor) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/customer-service-representative/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Completing Onboarding and Training
+
+Learning the company's products, ticketing or CRM system, scripts, and escalation policies through training modules and shadowing experienced reps. The person finishes by passing the internal assessments required to take live contacts.
+
+**Typical time:** 2–6 weeks · **Done when:** Training completion certificate or manager sign-off to handle live customers.
+
+**Resources:**
+
+- [Freshdesk free help desk](https://www.freshworks.com/freshdesk/pricing/free-helpdesk-software/) (Tool)
+- [Alison: Practical Zendesk for Customer Service](https://alison.com/course/practical-zendesk-for-customer-service) (Course)
+- [Zendesk Academy](https://academy.zendesk.com/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/customer-service-representative/completing-onboarding-and-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Handling Live Customer Contacts
+
+Taking real calls, chats, or emails independently while hitting metrics like handle time, first-contact resolution, and satisfaction scores. The person proves they can resolve issues consistently and handle difficult customers without escalation.
+
+**Typical time:** 3–6 months · **Done when:** A performance review or scorecard showing targets met for three consecutive months.
+
+**Resources:**
+
+- [Experience This! podcast](https://podcasts.apple.com/us/podcast/experience-this/id1290280716) (Podcast)
+- [Shep Hyken](https://x.com/hyken) (Person)
+- [The Effortless Experience (Dixon, Toman, DeLisi)](https://www.penguin.co.uk/books/213516/the-effortless-experience-by-delisi-matthew-dixon-nicholas-toman-and-rick/9780241003305) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/customer-service-representative/handling-live-customer-contacts?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -15,11 +15,66 @@
 | 4 | [Systematizing a Clip Pipeline](https://roadmates.co/roadmaps/short-form-video-clipper/systematizing-a-clip-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–3 months | A documented workflow or template pack plus a month of on-time deliveries to 3+ clients. |
 | 5 | [Scaling With Retainers and Editors](https://roadmates.co/roadmaps/short-form-video-clipper/scaling-with-retainers-and-editors?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Signed retainer agreements showing recurring monthly revenue from multiple creators. |
 
-## Free resources
+## Phase by phase
 
-- [CapCut Help Center (FAQs and video tutorials)](https://www.capcut.com/help) (Doc, phase 1)
-- [TikTok Creator Academy](https://www.tiktok.com/creator-academy) (Course, phase 2)
-- [OpusClip AI clipping tool for livestreamers](https://www.opus.pro/business/live-streaming) (Tool, phase 4)
+### 1. Learning Editing Tool Basics
+
+Daily practice in an editor like CapCut or Premiere: cutting, reframing to 9:16, adding animated captions, zooms and sound. By the end, the person can turn a raw long-form segment into a polished vertical clip in under 30 minutes.
+
+**Typical time:** 2–4 weeks · **Done when:** A folder of 10 practice clips cut from public long-form videos, each under 60 seconds.
+
+**Resources:**
+
+- [CapCut Help Center (FAQs and video tutorials)](https://www.capcut.com/help) (Doc)
+- [Adobe Education Exchange: Introduction to Premiere Pro 101](https://edex.adobe.com/teaching-resources/introduction-to-premiere-pro-101) (Course)
+- [Adobe Education Exchange: Learn Premiere Pro From Scratch (107 free video tutorials)](https://edex.adobe.com/teaching-resources/learn-premiere-pro-from-scratch-with-107-free-video-tutorials) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/short-form-video-clipper/learning-editing-tool-basics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Posting Clips on Test Channels
+
+Running their own TikTok/Shorts/Reels channels that clip podcasts or streamers, posting several clips daily and studying retention graphs to learn which hooks and moments perform. They produce a track record of view data showing they can spot viral moments.
+
+**Typical time:** 1–3 months · **Done when:** Analytics screenshot showing a clip channel with multiple videos above 100k views.
+
+**Resources:**
+
+- [TikTok Creator Academy](https://www.tiktok.com/creator-academy) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/short-form-video-clipper/posting-clips-on-test-channels?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Landing First Paying Clients
+
+Stops posting purely for themselves and starts pitching creators, joining clipping marketplaces, or doing paid-per-view clipping campaigns, using their channel stats as a portfolio. Ends with recurring paid work from at least one creator or agency.
+
+**Typical time:** 1–2 months · **Done when:** An invoice or payment record from a creator or clipping platform for delivered clips.
+
+**Resources:**
+
+- [Upwork video editing freelance jobs](https://www.upwork.com/freelance-jobs/video-editing/)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/short-form-video-clipper/landing-first-paying-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Systematizing a Clip Pipeline
+
+Shifts from ad-hoc editing to a repeatable workflow: caption templates, AI moment-detection tools, batch editing, and clear delivery/revision processes to handle multiple clients' volume reliably. Produces consistent weekly output at a higher rate.
+
+**Typical time:** 2–3 months · **Done when:** A documented workflow or template pack plus a month of on-time deliveries to 3+ clients.
+
+**Resources:**
+
+- [OpusClip AI clipping tool for livestreamers](https://www.opus.pro/business/live-streaming) (Tool)
+- [Descript text-based AI video editor](https://www.descript.com/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/short-form-video-clipper/systematizing-a-clip-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Scaling With Retainers and Editors
+
+Converts clients to monthly retainers or performance-based deals and hires or trains other editors to handle volume while focusing on strategy and client acquisition. Proves a sustainable clipping business with predictable income.
+
+**Typical time:** 6–12 months · **Done when:** Signed retainer agreements showing recurring monthly revenue from multiple creators.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/short-form-video-clipper/scaling-with-retainers-and-editors?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

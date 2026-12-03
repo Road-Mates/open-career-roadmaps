@@ -15,11 +15,80 @@
 | 4 | [Passing Certification and Licensure](https://roadmates.co/roadmaps/medical-laboratory-scientist/passing-certification-and-licensure?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 months | Certification exam pass record or registration/license number from the credentialing body. |
 | 5 | [Releasing Patient Results Independently](https://roadmates.co/roadmaps/medical-laboratory-scientist/releasing-patient-results-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Completed employer competency assessment signed off for independent result release. |
 
-## Free resources
+## Phase by phase
 
-- [NAACLS Program Search](https://naacls.org/naacls-program-search/) (Doc, phase 1)
-- [MedLabMaven YouTube](https://www.youtube.com/user/medlabmaven) (Video, phase 2)
-- [Westgard QC Basic Lessons: Multirule Interpretation](https://www.westgard.com/lessons/basic-qc-practices/lesson18.html) (Article, phase 3)
+### 1. Completing Science Prerequisite Coursework
+
+Taking foundational college courses in general and organic chemistry, biology, microbiology, math and statistics while building lab technique in course labs. By the end, the person has the transcript needed to enter an accredited medical laboratory science program.
+
+**Typical time:** 1–2 years · **Done when:** Transcript showing completed chemistry, biology and microbiology prerequisites with qualifying grades.
+
+**Resources:**
+
+- [NAACLS Program Search](https://naacls.org/naacls-program-search/) (Doc)
+- [Khan Academy](https://www.khanacademy.org/) (Course)
+- [Khan Academy Organic Chemistry Essentials](https://www.khanacademy.org/science/organic-chemistry-essentials/x1918b84b5bb1f2e6:welcome-to-organic-chemistry) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-laboratory-scientist/completing-science-prerequisite-coursework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Studying Core Laboratory Disciplines
+
+Enrolled in an accredited MLS program (e.g. NAACLS-accredited in the US), studying clinical chemistry, hematology, immunohematology, microbiology, immunology and urinalysis in didactic courses and student labs. They produce passing coursework and student-lab competency checkoffs across all major disciplines.
+
+**Typical time:** 1–2 years · **Done when:** Program transcript showing passed didactic courses in all core laboratory disciplines.
+
+**Resources:**
+
+- [MedLabMaven YouTube](https://www.youtube.com/user/medlabmaven) (Video)
+- [CDC Lab Training: Microbiology Series](https://www.cdc.gov/lab-training/php/courses/microbiology-series.html) (Course)
+- [Rodak's Hematology (Elsevier)](https://shop.elsevier.com/books/rodaks-hematology/keohane/978-0-323-53045-3) (Book)
+- [Lab Tests Online / Testing.com](https://www.testing.com/tests/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-laboratory-scientist/studying-core-laboratory-disciplines?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Rotating Through Clinical Labs
+
+Working supervised bench rotations in a hospital or reference lab, running real patient specimens, performing QC, operating analyzers and following SOPs in each department. They finish with signed competency evaluations from every rotation and program completion.
+
+**Typical time:** 4–12 months · **Done when:** Signed clinical rotation competency evaluations and certificate of program completion.
+
+**Resources:**
+
+- [Westgard QC Basic Lessons: Multirule Interpretation](https://www.westgard.com/lessons/basic-qc-practices/lesson18.html) (Article)
+- [CLSI (Clinical & Laboratory Standards Institute)](https://clsi.org/) (Doc)
+- [CDC Intro to CLIA Course](https://archive.cdc.gov/www_cdc_gov/lab-training/php/courses/introduction-clinical-laboratory-improvement-amendments-of-1988-clia.html) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-laboratory-scientist/rotating-through-clinical-labs?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Passing Certification and Licensure
+
+Reviewing all disciplines with practice exams and sitting the national certification exam (e.g. ASCP MLS in the US or HCPC registration in the UK), plus any state or regional license required. They end with credentials that legally allow independent testing on patient samples.
+
+**Typical time:** 1–3 months · **Done when:** Certification exam pass record or registration/license number from the credentialing body.
+
+**Resources:**
+
+- [LabCE Exam Prep](https://www.labce.com/) (Course)
+- [ASCP BOC Medical Laboratory Scientist Credential](https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLS) (Doc)
+- [Medical Laboratory Science Review (Harr, F.A. Davis)](https://www.fadavis.com/product/medical-laboratory-science-clinical-review-5-harr) (Book)
+- [IBMS Registration (UK HCPC route)](https://www.ibms.org/qualifications/registration.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-laboratory-scientist/passing-certification-and-licensure?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Releasing Patient Results Independently
+
+Working as a staff scientist on the bench, running and verifying patient tests, troubleshooting instruments, handling critical values and documenting QC without supervision. They prove themselves by passing post-hire competency assessments and maintaining continuing education.
+
+**Typical time:** 6–12 months · **Done when:** Completed employer competency assessment signed off for independent result release.
+
+**Resources:**
+
+- [CDC CLIA](https://www.cdc.gov/clia/index.html) (Doc)
+- [Westgard QC](https://www.westgard.com/) (Doc)
+- [AABB Standards for Blood Collection and Transfusion](https://www.aabb.org/standards-accreditation/standards/fundamental-standards-for-blood-collection-and-transfusion) (Doc)
+- [CAP Laboratory Accreditation](https://info.cap.org/accreditation/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-laboratory-scientist/releasing-patient-results-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 
