@@ -385,8 +385,7 @@ def docs_pages(data):
         embed + '\n<script src="assets/embed.js" defer></script>', canonical_path="embed.html",
     )
 
-    embeds = {r["slug"]: {"iframe": embed_iframe(r), "card": embed_card(r), "attribution": attribution_html(r),
-                          "preview": r["embed_url"]} for r in roads}
+    embeds = {r["slug"]: {"iframe": embed_iframe(r), "card": embed_card(r), "attribution": attribution_html(r)} for r in roads}
     pages_out["assets/embeds.json"] = json.dumps(embeds, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
     return pages_out
 

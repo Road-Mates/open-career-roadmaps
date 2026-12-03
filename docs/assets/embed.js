@@ -6,6 +6,8 @@
   if (!select) return;
   var ids = ["snip-iframe", "snip-card", "snip-attr"];
   var embeds = null;
+  var failed = false;
+  var FAILED = "Couldn't load the embed code. Reload the page, or copy it from the road's page on GitHub.";
 
   function setBoxes(texts, enabled) {
     ids.forEach(function (id, i) {
@@ -14,14 +16,20 @@
       if (btn) btn.disabled = !enabled;
     });
   }
+  function showPreview(slug) {
+    // The preview follows the pick even before (or without) embeds.json: its address comes from the slug alone.
+    var src = "https://roadmates.co/roadmaps/" + slug + "/embed";
+    if (preview && slug && preview.getAttribute("src") !== src) preview.setAttribute("src", src);
+  }
   function show(slug) {
+    showPreview(slug);
     var e = embeds && embeds[slug];
     if (!e) {
-      setBoxes(["Loading the embed code…", "Loading…", "Loading…"], false);
+      if (failed) setBoxes([FAILED, FAILED, FAILED], false);
+      else setBoxes(["Loading the embed code…", "Loading…", "Loading…"], false);
       return;
     }
     setBoxes([e.iframe, e.card, e.attribution], true);
-    if (preview && preview.getAttribute("src") !== e.preview) preview.setAttribute("src", e.preview);
   }
   function hashSlug() {
     var slug = decodeURIComponent(location.hash.slice(1)).trim().toLowerCase().replace(/[^a-z0-9-]/g, "");
@@ -49,7 +57,7 @@
       fromHash();
     })
     .catch(function () {
-      var msg = "Couldn't load the embed code. Reload the page, or copy it from the road's page on GitHub.";
-      setBoxes([msg, msg, msg], false);
+      failed = true;
+      show(select.value);
     });
 })();
