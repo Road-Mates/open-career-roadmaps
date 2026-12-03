@@ -18,11 +18,107 @@
 | 7 | [Passing Licensure Examinations](https://roadmates.co/roadmaps/dentist/passing-licensure-examinations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | A state or national dental license certificate with license number. |
 | 8 | [Building Speed in Practice](https://roadmates.co/roadmaps/dentist/building-speed-in-practice?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | An employment contract or residency completion certificate as a practicing dentist. |
 
-## Free resources
+## Phase by phase
 
-- [ADEA GoDental: Academic Preparations](https://www.adea.org/GoDental/health-professions-advisors/supporting-students/academic-preparations) (Doc, phase 1)
-- [ADA Give Kids A Smile](https://www.ada.org/topic/give-kids-a-smile) (Doc, phase 2)
-- [ADA Dental Admission Test (DAT) 2026 Candidate Guide](https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/2026_dat_candidate_guide.pdf) (Doc, phase 3)
+### 1. Completing Prerequisite Science Coursework
+
+Taking undergraduate biology, chemistry, organic chemistry, physics and biochemistry while keeping a strong GPA. By the end, the person has a transcript that meets dental school prerequisites.
+
+**Typical time:** 2–4 years · **Done when:** An official transcript showing completed prerequisite science courses with grades.
+
+**Resources:**
+
+- [ADEA GoDental: Academic Preparations](https://www.adea.org/GoDental/health-professions-advisors/supporting-students/academic-preparations) (Doc)
+- [ADEA GoDental: Dental School Prerequisites](https://www.adea.org/godental/Apply/tips-for-preparing-to-enter-dental-school/preparing-for-dental-school/prerequisites) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/completing-prerequisite-science-coursework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Shadowing Dentists and Volunteering
+
+Logging hours observing general dentists and specialists, and doing community health volunteering, to confirm fit and build application material. Produces documented clinical exposure and relationships for recommendation letters.
+
+**Typical time:** 6–12 months · **Done when:** A signed log of 100+ dental shadowing hours with supervising dentists' contacts.
+
+**Resources:**
+
+- [ADA Give Kids A Smile](https://www.ada.org/topic/give-kids-a-smile) (Doc)
+- [Volunteer and Get Involved with the ADA](https://www.ada.org/about/volunteer-and-get-involved-with-the-ada) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/shadowing-dentists-and-volunteering?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Preparing for Admission Exam
+
+Studying daily for the dental admission test required in the person's country (e.g. the US DAT) through practice tests and content review. Ends with a competitive score report.
+
+**Typical time:** 3–4 months · **Done when:** An official admission test score report.
+
+**Resources:**
+
+- [ADA Dental Admission Test (DAT) 2026 Candidate Guide](https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/2026_dat_candidate_guide.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/preparing-for-admission-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Applying and Interviewing for Dental School
+
+Writing a personal statement, gathering recommendations, submitting applications and attending interviews. Ends with an acceptance to an accredited dental program.
+
+**Typical time:** 6–12 months · **Done when:** An acceptance letter from an accredited dental school.
+
+**Resources:**
+
+- [ADEA AADSAS Application](https://www.adea.org/godental/Apply/apply-to-adea-aadsas) (Doc)
+- [ADEA AADSAS Applicant Help Center](https://help.liaisonedu.com/ADEA_AADSAS_Applicant_Help_Center) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/applying-and-interviewing-for-dental-school?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Mastering Preclinical Biomedical Sciences
+
+Studying anatomy, histology, pathology and pharmacology while practicing preparations, fillings and crowns on mannequins and typodonts in simulation labs. Ends with passing preclinical competencies and the first part of any required board exam.
+
+**Typical time:** 2 years · **Done when:** A record of passed preclinical lab competencies and first board exam results.
+
+**Resources:**
+
+- [Sturdevant's Art and Science of Operative Dentistry](https://shop.elsevier.com/books/sturdevants-art-and-science-of-operative-dentistry/ritter/978-0-323-47833-5) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/mastering-preclinical-biomedical-sciences?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Treating Patients in School Clinic
+
+Diagnosing and treating real patients under faculty supervision, completing required procedures across restorative, periodontal, endodontic, prosthodontic and surgical care. Produces a log of completed clinical requirements and the dental degree.
+
+**Typical time:** 2 years · **Done when:** A dental degree diploma (e.g. DDS/DMD or BDS).
+
+**Resources:**
+
+- [The Dental Hacks Podcast](https://podcasts.apple.com/us/podcast/the-dental-hacks-podcast/id891079773) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/treating-patients-in-school-clinic?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Passing Licensure Examinations
+
+Preparing for and sitting the national written and clinical licensing exams required where the person will practice (e.g. INBDE and a regional clinical exam in the US). Ends with a full license to practice dentistry.
+
+**Typical time:** 3–6 months · **Done when:** A state or national dental license certificate with license number.
+
+**Resources:**
+
+- [JCNDE: Prepare for the INBDE](https://jcnde.ada.org/inbde/inbde-prepare) (Doc)
+- [ADEX / CDCA-WREB-CITA Clinical Licensure Exam](https://adextesting.org/cdca-wreb-cita-adex-finalize-merger/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/passing-licensure-examinations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 8. Building Speed in Practice
+
+Working as an associate or in a residency or foundation year, treating a full daily schedule and building speed, case acceptance and confidence with complex cases. Proves the person can independently run a productive patient list.
+
+**Typical time:** 1–2 years · **Done when:** An employment contract or residency completion certificate as a practicing dentist.
+
+**Resources:**
+
+- [Dentistry Uncensored with Howard Farran](https://podcasts.apple.com/us/podcast/dentistry-uncensored-with-howard-farran/id916907356) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/dentist/building-speed-in-practice?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

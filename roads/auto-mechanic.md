@@ -16,11 +16,94 @@
 | 5 | [Earning Professional Certification Exams](https://roadmates.co/roadmaps/auto-mechanic/earning-professional-certification-exams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–18 months | Certification card or transcript listing passed technician exams. |
 | 6 | [Specializing in Complex Diagnostics](https://roadmates.co/roadmaps/auto-mechanic/specializing-in-complex-diagnostics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | Master technician or specialty (e.g., EV/hybrid) certification document. |
 
-## Free resources
+## Phase by phase
 
-- [NHTSA Recall Lookup](https://www.nhtsa.gov/recalls) (Tool, phase 1)
-- [Weber State University Automotive (WeberAuto) YouTube](https://m.youtube.com/c/WeberAuto/videos) (Video, phase 2)
-- [NHTSA Search Safety Issues](https://www.nhtsa.gov/search-safety-issues) (Tool, phase 3)
+### 1. Wrenching on Your Own Car
+
+Doing basic maintenance at home on your own or family cars: oil changes, brakes, filters, fluids, and bulbs, using service manuals and videos. You build a basic tool kit and prove you can complete jobs safely and correctly without supervision.
+
+**Typical time:** 1–3 months · **Done when:** Photo log of five completed maintenance jobs, with parts receipts and before/after shots.
+
+**Resources:**
+
+- [NHTSA Recall Lookup](https://www.nhtsa.gov/recalls) (Tool)
+- [ChrisFix (X profile)](https://x.com/chrisfixed) (Person)
+- [EricTheCarGuy YouTube](https://www.youtube.com/@ericthecarguy/videos) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/auto-mechanic/wrenching-on-your-own-car?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Completing Formal Automotive Training
+
+Enrolling in a vocational or community college automotive program, or a manufacturer-sponsored one, and spending most of your time in lab bays. You learn engine systems, electrical diagnosis, brakes, suspension, and HVAC on training vehicles. You finish with a certificate and entry-level credentials, such as a refrigerant handling certification like EPA 609 in the US.
+
+**Typical time:** 6–24 months · **Done when:** Program completion certificate or transcript showing passed core automotive courses.
+
+**Resources:**
+
+- [Weber State University Automotive (WeberAuto) YouTube](https://m.youtube.com/c/WeberAuto/videos) (Video)
+- [ASE Education Foundation Program Accreditation](https://aseeducationfoundation.org/program-accreditation) (Doc)
+- [ASE Education Foundation – Students](https://www.aseeducationfoundation.org/students/) (Doc)
+- [Automotive Technology: Principles, Diagnosis, and Service (Halderman)](https://books.google.com/books/about/Automotive_Technology.html?id=5Z3luQEACAAJ) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/auto-mechanic/completing-formal-automotive-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Doing Lube and Tire Work
+
+Getting hired at a dealership or independent shop doing oil changes, tire rotations, inspections, and basic repairs under a senior tech. You learn shop workflow, flat-rate time, and how to write accurate repair orders, and you prove you are reliable and fast.
+
+**Typical time:** 6–12 months · **Done when:** Employment offer letter or pay stub from an automotive repair shop.
+
+**Resources:**
+
+- [NHTSA Search Safety Issues](https://www.nhtsa.gov/search-safety-issues) (Tool)
+- [About iATN](https://www.iatn.net/about) (Community)
+- [EricTheCarGuy YouTube](https://www.youtube.com/user/EricTheCarGuy) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/auto-mechanic/doing-lube-and-tire-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Diagnosing and Repairing Independently
+
+Taking your own repair orders for brakes, suspension, cooling, and engine-performance faults. You use scan tools, wiring diagrams, and pinpoint tests to find root causes. Comebacks are rare and you hit flat-rate targets.
+
+**Typical time:** 1–2 years · **Done when:** Shop productivity report showing your flagged hours and a low comeback rate.
+
+**Resources:**
+
+- [iATN – International Automotive Technicians Network](https://www.iatn.net/about) (Community)
+- [Pine Hollow Auto Diagnostics YouTube](https://www.youtube.com/@PineHollowAutoDiagnostics) (Video)
+- [South Main Auto YouTube](https://www.youtube.com/@SouthMainAuto/videos) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/auto-mechanic/diagnosing-and-repairing-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Earning Professional Certification Exams
+
+Studying for and passing standardized technician certification exams, such as ASE tests in the US or IMI accreditation in the UK, across core repair areas while you keep working. This documents competence that employers and customers recognize.
+
+**Typical time:** 6–18 months · **Done when:** Certification card or transcript listing passed technician exams.
+
+**Resources:**
+
+- [Official ASE Automobile Study Guide (PDF)](https://ase.com/wp-content/uploads/ASE_Automobile_Study_Guide.pdf) (Doc)
+- [Official ASE Practice Test Program](https://ase.com/official-ase-practice-test-program/) (Tool)
+- [ASE Automobile Tests A1–A9](https://ase.com/tests/a1-a9/) (Doc)
+- [ASE Certification Test Series](https://www.ase.com/ase-certification-tests) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/auto-mechanic/earning-professional-certification-exams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Specializing in Complex Diagnostics
+
+Taking on drivability, network communication, hybrid/EV, or manufacturer-specific diagnostic work that other techs pass along. You complete advanced or OEM training and become the go-to technician for hard problems, with master-level or specialty credentials as the result.
+
+**Typical time:** 1–3 years · **Done when:** Master technician or specialty (e.g., EV/hybrid) certification document.
+
+**Resources:**
+
+- [iATN (X profile)](https://x.com/iATN) (Community)
+- [Automotive Diagnostic Podcast](https://podcasts.apple.com/zm/podcast/automotive-diagnostic-podcast/id1495478113) (Podcast)
+- [WeberAuto YouTube (hybrid/EV & diagnostics)](https://m.youtube.com/c/WeberAuto/videos) (Video)
+- [Pine Hollow Auto Diagnostics YouTube](https://www.youtube.com/@PineHollowAutoDiagnostics) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/auto-mechanic/specializing-in-complex-diagnostics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -16,11 +16,84 @@
 | 5 | [Booking First Paying Clients](https://roadmates.co/roadmaps/makeup-artist/booking-first-paying-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | Invoices or client reviews from your first 10 paid bookings. |
 | 6 | [Growing Repeatable Booking Pipeline](https://roadmates.co/roadmaps/makeup-artist/growing-repeatable-booking-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–18 months | Booking calendar or income records showing consistent monthly paid work for six months. |
 
-## Free resources
+## Phase by phase
 
-- [Wayne Goss (YouTube)](https://www.youtube.com/@WayneGoss) (Video, phase 1)
-- [FDA: Microbiological Safety and Cosmetics](https://www.fda.gov/cosmetics/potential-contaminants-cosmetics/microbiological-safety-and-cosmetics) (Doc, phase 2)
-- [Make-up Designory (MUD)](https://mud.edu/) (Course, phase 3)
+### 1. Practicing Techniques on Yourself
+
+Learning skin prep, color theory, base matching, brows, eyes and lips through tutorials or a short course, practicing daily on your own face. By the end you can execute a clean natural look and a full glam look consistently.
+
+**Typical time:** 2–3 months · **Done when:** Dated before/after photos of five distinct looks done on yourself.
+
+**Resources:**
+
+- [Wayne Goss (YouTube)](https://www.youtube.com/@WayneGoss) (Video)
+- [Lisa Eldridge (YouTube)](https://www.youtube.com/@LisaEldridge) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/makeup-artist/practicing-techniques-on-yourself?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Working on Varied Faces
+
+Stop practicing on yourself and start doing makeup on friends and volunteers of different skin tones, ages and face shapes, building a professional, sanitary kit along the way. You learn shade matching, adapting to different skin types, and working on someone else under time pressure.
+
+**Typical time:** 2–4 months · **Done when:** Photos of 20+ looks on at least 10 different people across a range of skin tones.
+
+**Resources:**
+
+- [FDA: Microbiological Safety and Cosmetics](https://www.fda.gov/cosmetics/potential-contaminants-cosmetics/microbiological-safety-and-cosmetics) (Doc)
+- [FDA: Eye Cosmetic Safety](https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/makeup-artist/working-on-varied-faces?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Getting Formally Trained or Certified
+
+Enrolling in a makeup school, academy or accredited course covering bridal, editorial, special effects or film techniques, plus hygiene and any local licensing requirements (some places, such as certain US states, require a cosmetology or esthetics license). You produce graded work and meet the legal requirements to charge clients.
+
+**Typical time:** 3–9 months · **Done when:** Certificate of completion or a local license where required.
+
+**Resources:**
+
+- [Make-up Designory (MUD)](https://mud.edu/) (Course)
+- [Professional Beauty Association](https://www.probeauty.org/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/makeup-artist/getting-formally-trained-or-certified?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building a Professional Portfolio
+
+Collaborating on test shoots (time-for-prints) with photographers, models and stylists to create polished, well-lit images of your work. You curate a portfolio site and social media presence focused on the niche you want to work in, such as bridal, editorial or film.
+
+**Typical time:** 3–6 months · **Done when:** Link to a portfolio website with 15+ professionally photographed looks.
+
+**Resources:**
+
+- [Lisa Eldridge (official site)](https://www.lisaeldridge.com/pages/my-world) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/makeup-artist/building-a-professional-portfolio?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Booking First Paying Clients
+
+Pitching to brides, local photographers, salons and event organizers, assisting established artists, and setting rates, contracts and deposit policies. You complete your first paid jobs and gather testimonials.
+
+**Typical time:** 3–6 months · **Done when:** Invoices or client reviews from your first 10 paid bookings.
+
+**Resources:**
+
+- [Professional Beauty Association](https://www.probeauty.org/) (Community)
+- [Wayne Goss (official site)](https://waynegoss.co.uk/) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/makeup-artist/booking-first-paying-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Growing Repeatable Booking Pipeline
+
+Shifting from chasing individual gigs to systematizing referrals, repeat clients, agency representation or recurring set and production work. You refine your niche and pricing until bookings arrive steadily enough to sustain a full-time income.
+
+**Typical time:** 6–18 months · **Done when:** Booking calendar or income records showing consistent monthly paid work for six months.
+
+**Resources:**
+
+- [How to Join Local 706](https://local706.org/how-to-join-local-706/) (Doc)
+- [IATSE Local 706 Make-Up Artists & Hair Stylists Guild](https://local706.org/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/makeup-artist/growing-repeatable-booking-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

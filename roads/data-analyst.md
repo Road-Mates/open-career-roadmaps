@@ -15,11 +15,77 @@
 | 4 | [Applying and Interviewing for Roles](https://roadmates.co/roadmaps/data-analyst/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–4 months | A signed offer letter for a data analyst role. |
 | 5 | [Delivering Analyses for Stakeholders](https://roadmates.co/roadmaps/data-analyst/delivering-analyses-for-stakeholders?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A production dashboard or analysis you own that stakeholders use for a decision. |
 
-## Free resources
+## Phase by phase
 
-- [Mode SQL Tutorial – Window Functions](https://mode.com/sql-tutorial/sql-window-functions/index.html) (Course, phase 1)
-- [Khan Academy Probability and Statistics (YouTube)](https://www.youtube.com/channel/UCRXuOXLW3LcQLWvxbZiIZ0w) (Video, phase 2)
-- [Tableau Public](https://public.tableau.com/app/about) (Tool, phase 3)
+### 1. Drilling SQL and Spreadsheets
+
+Working daily through SQL exercises (joins, aggregations, window functions) and spreadsheet skills like pivot tables and lookups on sample datasets. By the end, the person can pull and summarize data from a relational database without looking up syntax.
+
+**Typical time:** 1–2 months · **Done when:** A GitHub repo or profile showing 50+ solved SQL problems (e.g. LeetCode, StrataScratch).
+
+**Resources:**
+
+- [Mode SQL Tutorial – Window Functions](https://mode.com/sql-tutorial/sql-window-functions/index.html) (Course)
+- [Alex The Analyst (YouTube)](https://www.youtube.com/@AlexTheAnalyst) (Video)
+- [Microsoft Support – Create a PivotTable in Excel](https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data) (Doc)
+- [SQLBolt – Interactive SQL Lessons](https://sqlbolt.com/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-analyst/drilling-sql-and-spreadsheets?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Learning Python and Statistics
+
+Shifting from querying to manipulating data in Python with pandas, while learning descriptive statistics, distributions, and hypothesis testing. The person produces notebooks that clean messy data and answer simple statistical questions.
+
+**Typical time:** 1–2 months · **Done when:** A public notebook cleaning a messy dataset and running a statistical test.
+
+**Resources:**
+
+- [Python for Data Analysis, 3E (Wes McKinney, free online)](https://wesmckinney.com/book/) (Book)
+- [OpenIntro Statistics (free open textbook)](https://open.umn.edu/opentextbooks/textbooks/60) (Book)
+- [Khan Academy Probability and Statistics (YouTube)](https://www.youtube.com/channel/UCRXuOXLW3LcQLWvxbZiIZ0w) (Video)
+- [pandas Documentation – Getting Started](https://pandas.pydata.org/docs/getting_started/index.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-analyst/learning-python-and-statistics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Building End-to-end Portfolio Projects
+
+Picking real public datasets, framing business questions, analyzing them, and building dashboards in Tableau or Power BI with written recommendations. The output is 2–3 polished projects that show the full workflow from question to insight.
+
+**Typical time:** 2–3 months · **Done when:** A portfolio link with 2–3 projects, each including a live dashboard and write-up.
+
+**Resources:**
+
+- [Storytelling with Data – Cole Nussbaumer Knaflic](https://www.wiley.com/en-us/Storytelling+with+Data:+A+Data+Visualization+Guide+for+Business+Professionals-p-9781119002253) (Book)
+- [Tableau Public](https://public.tableau.com/app/about) (Tool)
+- [Power BI Desktop (free download)](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-analyst/building-end-to-end-portfolio-projects?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Applying and Interviewing for Roles
+
+Tailoring a resume around the portfolio, networking with analysts, sending applications, and practicing SQL screens, take-home assignments, and case interviews. This ends with a signed offer for an analyst or analyst-adjacent position.
+
+**Typical time:** 1–4 months · **Done when:** A signed offer letter for a data analyst role.
+
+**Resources:**
+
+- [DataLemur – SQL Interview Questions for Data Analysts](https://datalemur.com/blog/data-analyst-sql-interview-questions) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-analyst/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Delivering Analyses for Stakeholders
+
+Working inside a company's real data stack, learning the business domain, answering stakeholder requests, and owning recurring reports and dashboards. The person proves they can turn ambiguous business questions into analyses that drive decisions.
+
+**Typical time:** 6–12 months · **Done when:** A production dashboard or analysis you own that stakeholders use for a decision.
+
+**Resources:**
+
+- [Locally Optimistic Community](https://locallyoptimistic.com/community/) (Community)
+- [Super Data Science Podcast](https://podcasts.apple.com/us/podcast/super-data-science-ml-ai-podcast-with-jon-krohn/id1163599059) (Podcast)
+- [dbt Learn – Course Catalog](https://learn.getdbt.com/catalog?category=beginner) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/data-analyst/delivering-analyses-for-stakeholders?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

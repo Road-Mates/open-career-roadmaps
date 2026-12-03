@@ -15,11 +15,77 @@
 | 4 | [Ramping on Product and Pipeline](https://roadmates.co/roadmaps/sales-representative/ramping-on-product-and-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A CRM dashboard screenshot showing monthly activity and meeting targets met. |
 | 5 | [Hitting Quota Consistently](https://roadmates.co/roadmaps/sales-representative/hitting-quota-consistently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A quota attainment report showing 100%+ for at least two consecutive quarters. |
 
-## Free resources
+## Phase by phase
 
-- [HubSpot Academy Inbound Sales course](https://www.coursera.org/learn/inbound-sales-1) (Course, phase 1)
-- [Sales Gravy Podcast (Jeb Blount)](https://salesgravy.com/podcasts/) (Podcast, phase 2)
-- [30 Minutes to President's Club](https://podcasts.apple.com/us/podcast/30-minutes-to-presidents-club-no-nonsense-sales/id1510861233) (Podcast, phase 3)
+### 1. Learning Sales Fundamentals
+
+Studying core selling methods like prospecting, discovery questioning, objection handling and closing, and learning how CRMs and sales pipelines work. By the end, the person can explain a sales cycle and has practiced a pitch out loud.
+
+**Typical time:** 3–6 weeks · **Done when:** A recorded mock discovery call or a completed intro sales course certificate.
+
+**Resources:**
+
+- [HubSpot Academy Inbound Sales course](https://www.coursera.org/learn/inbound-sales-1) (Course)
+- [Trailhead: Salesforce CRM Basics](https://trailhead.salesforce.com/content/learn/modules/lex_implementation_basics) (Course)
+- [HubSpot Free CRM](https://www.hubspot.com/products/crm) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sales-representative/learning-sales-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Selling Something Real Yourself
+
+Getting direct selling reps through retail, commission side gigs, reselling products, or volunteering to sell for a local business or nonprofit. This produces concrete numbers and stories of persuading strangers to buy.
+
+**Typical time:** 1–3 months · **Done when:** A simple log showing deals closed, revenue or units sold, and conversion rate.
+
+**Resources:**
+
+- [To Sell Is Human (Daniel Pink)](https://www.danpink.com/books/to-sell-is-human/) (Book)
+- [Sales Gravy Podcast (Jeb Blount)](https://salesgravy.com/podcasts/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sales-representative/selling-something-real-yourself?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Landing an Entry Sales Role
+
+Building a results-focused resume, targeting SDR/BDR or inside sales openings, and treating the job hunt as a sales campaign through outreach, follow-ups and role-play interviews. The outcome is an accepted offer.
+
+**Typical time:** 1–3 months · **Done when:** A signed offer letter for a sales representative or SDR position.
+
+**Resources:**
+
+- [30 Minutes to President's Club](https://podcasts.apple.com/us/podcast/30-minutes-to-presidents-club-no-nonsense-sales/id1510861233) (Podcast)
+- [HubSpot Sales Training](https://www.hubspot.com/sales/sales-training) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sales-representative/landing-an-entry-sales-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Ramping on Product and Pipeline
+
+Learning the company's product, ideal customer, playbook and CRM, then running high-volume outbound calls and emails to book meetings while being coached. By the end, the person consistently hits activity and meeting targets without hand-holding.
+
+**Typical time:** 2–4 months · **Done when:** A CRM dashboard screenshot showing monthly activity and meeting targets met.
+
+**Resources:**
+
+- [Trailhead: Sales Cloud Quick Look](https://trailhead.salesforce.com/content/learn/modules/sales-cloud-platform-quick-look) (Course)
+- [Fanatical Prospecting (Jeb Blount)](https://www.wiley.com/en-us/Fanatical+Prospecting:+The+Ultimate+Guide+to+Opening+Sales+Conversations+and+Filling+the+Pipeline+by+Leveraging+Social+Selling,+Telephone,+Email,+Text,+and+Cold+Calling-p-9781119144755) (Book)
+- [30 Minutes to President's Club (Spotify)](https://open.spotify.com/show/28wBBJzGItlklSjZTIwqds) (Podcast)
+- [Sales Gravy Podcast (Jeb Blount)](https://podcasts.apple.com/us/podcast/sales-gravy-jeb-blount/id219558725) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sales-representative/ramping-on-product-and-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Hitting Quota Consistently
+
+Owning a pipeline end to end, running discovery, demos and negotiations, forecasting accurately and closing deals against a quota. This proves the person is a reliable, revenue-producing rep.
+
+**Typical time:** 6–12 months · **Done when:** A quota attainment report showing 100%+ for at least two consecutive quarters.
+
+**Resources:**
+
+- [30 Minutes to President's Club](https://podcasts.apple.com/us/podcast/30-minutes-to-presidents-club-no-nonsense-sales/id1510861233) (Podcast)
+- [Chris Voss & The Black Swan Group](https://www.youtube.com/@NegotiationMastery) (Video)
+- [Never Split the Difference (Chris Voss)](https://www.blackswanltd.com/never-split-the-difference) (Book)
+- [Gap Selling (Keenan)](https://salesgrowth.com/gap-selling-book/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/sales-representative/hitting-quota-consistently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

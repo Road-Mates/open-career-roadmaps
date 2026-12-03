@@ -14,11 +14,67 @@
 | 3 | [Immersing in Native Content](https://roadmates.co/roadmaps/italian-speaker/immersing-in-native-content?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–9 months | A reading log of 3+ Italian novels finished or 100+ hours of native audio/video tracked. |
 | 4 | [Living Through Italian Daily](https://roadmates.co/roadmaps/italian-speaker/living-through-italian-daily?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A CILS, CELI, or PLIDA certificate at B2 level or higher. |
 
-## Free resources
+## Phase by phase
 
-- [Duolingo Italian course](https://www.duolingo.com/course/it/en/Learn-Italian) (Course, phase 1)
-- [Tandem language exchange](https://tandem.net/) (Tool, phase 2)
-- [Il Post podcasts](https://www.ilpost.it/podcasts/) (Podcast, phase 3)
+### 1. Drilling Pronunciation and Core Vocabulary
+
+Learning Italian sounds, basic grammar (present tense, articles, gender), and the 500–1,000 most common words through daily spaced-repetition and a structured course. By the end, the person can read simple texts and form basic sentences aloud with correct pronunciation.
+
+**Typical time:** 2–3 months · **Done when:** A screenshot of a spaced-repetition deck showing 800+ mature Italian cards.
+
+**Resources:**
+
+- [Duolingo Italian course](https://www.duolingo.com/course/it/en/Learn-Italian) (Course)
+- [Learn Italian with Lucrezia](https://www.youtube.com/@lucreziaoddone) (Video)
+- [Anki spaced-repetition flashcards (docs)](https://docs.ankiweb.net/platform/windows/installing.html) (Tool)
+- [Coffee Break Italian](https://podcasts.apple.com/us/podcast/coffee-break-italian/id958179457) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/italian-speaker/drilling-pronunciation-and-core-vocabulary?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Speaking With Tutors Weekly
+
+Shifting from solo study to live conversation, booking regular sessions with tutors or exchange partners and forcing output on everyday topics while filling grammar gaps (past tenses, pronouns). By the end, the person can hold a 30-minute basic conversation without switching to English.
+
+**Typical time:** 4–6 months · **Done when:** A recording of a 30-minute Italian conversation with a tutor or exchange partner.
+
+**Resources:**
+
+- [Tandem language exchange](https://tandem.net/) (Tool)
+- [WordReference Italian-English forum](https://www.wordreference.com/enit/forum) (Community)
+- [Italy Made Easy (Manu)](https://www.youtube.com/user/manula2006/videos) (Video)
+- [italki – Italian tutors](https://www.italki.com/en/learn-italian-online) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/italian-speaker/speaking-with-tutors-weekly?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Immersing in Native Content
+
+Building listening and vocabulary range by consuming unscripted Italian podcasts, TV, news, and books daily, while continuing conversation to absorb idioms and regional speech. By the end, the person understands most native media without subtitles and handles the subjunctive and conditional in speech.
+
+**Typical time:** 6–9 months · **Done when:** A reading log of 3+ Italian novels finished or 100+ hours of native audio/video tracked.
+
+**Resources:**
+
+- [Il Post podcasts](https://www.ilpost.it/podcasts/) (Podcast)
+- [Podcast Italiano (Davide Gemello)](https://podcasts.apple.com/au/podcast/podcast-italiano/id1163599279) (Podcast)
+- [Podcast Italiano YouTube](https://www.youtube.com/@PodcastItaliano) (Video)
+- [Easy Italian](https://www.youtube.com/@EasyItalian) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/italian-speaker/immersing-in-native-content?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Living Through Italian Daily
+
+Using Italian for real-life tasks — extended stays in Italy, work, friendships, or discussing complex topics like politics and emotions — and correcting residual errors through native feedback. The person proves fluency by passing a recognized upper-level exam such as CILS or CELI at B2/C1.
+
+**Typical time:** 6–12 months · **Done when:** A CILS, CELI, or PLIDA certificate at B2 level or higher.
+
+**Resources:**
+
+- [WordReference English-Italian dictionary](https://www.wordreference.com/enit/) (Tool)
+- [Accademia della Crusca](https://accademiadellacrusca.it/en/contenuti/introduction/7497) (Doc)
+- [CILS certification (Italian Institute of Culture)](https://iicdublino.esteri.it/en/lingua-e-cultura/certificazioni/cils-certifications/) (Doc)
+- [Vocabolario Treccani](https://www.treccani.it/vocabolario/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/italian-speaker/living-through-italian-daily?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

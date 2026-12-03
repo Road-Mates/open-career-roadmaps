@@ -15,11 +15,78 @@
 | 4 | [Owning Cross-functional Supply Decisions](https://roadmates.co/roadmaps/supply-chain-manager/owning-cross-functional-supply-decisions?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A supplier contract, S&OP deck, or KPI dashboard you owned with results attributed to your decisions. |
 | 5 | [Leading a Team and Network](https://roadmates.co/roadmaps/supply-chain-manager/leading-a-team-and-network?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | An offer letter or org chart showing the supply chain manager title with direct reports. |
 
-## Free resources
+## Phase by phase
 
-- [Supply Chain Now Podcast](https://podcasts.apple.com/us/podcast/supply-chain-now/id1272147899) (Podcast, phase 1)
-- [ASCM CPIM Certification](https://www.ascm.org/learning-development/certifications-credentials/cpim/) (Doc, phase 2)
-- [ASCM CSCP Certification](https://www.ascm.org/learning-development/certifications-credentials/cscp/) (Doc, phase 3)
+### 1. Learning Supply Chain Fundamentals
+
+Studying the core flows of planning, sourcing, making, and delivering through coursework, a degree, or self-study, plus Excel and basic data analysis. By the end, the person can explain inventory models, lead times, and total landed cost, and can build a simple demand or reorder spreadsheet.
+
+**Typical time:** 6–12 months · **Done when:** A completed course certificate or transcript covering operations or supply chain management.
+
+**Resources:**
+
+- [Supply Chain Management: Strategy, Planning, and Operation (Chopra)](https://www.pearson.com/en-us/subject-catalog/p/chopra-supply-chain-management-strategy-planning-and-operation-subscription-7th-edition/P200000005863/9780134732442) (Book)
+- [Supply Chain Now Podcast](https://podcasts.apple.com/us/podcast/supply-chain-now/id1272147899) (Podcast)
+- [MITx MicroMasters in Supply Chain Management](https://micromasters.mit.edu/scm/frequently-asked-questions/) (Course)
+- [ASCM SCOR Digital Standard](https://www.ascm.org/corporate-solutions/standards-tools/scor-ds/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/supply-chain-manager/learning-supply-chain-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Executing Daily Operational Transactions
+
+Working in an entry role such as buyer, planner, logistics coordinator, or inventory analyst, placing POs, expediting shipments, and resolving stockouts and discrepancies. The person proves they can keep material moving reliably and learn the ERP system inside out.
+
+**Typical time:** 1–2 years · **Done when:** A performance review or reference letter confirming accurate, on-time handling of orders and shipments.
+
+**Resources:**
+
+- [ASCM CPIM Certification](https://www.ascm.org/learning-development/certifications-credentials/cpim/) (Doc)
+- [The Supply Chain Podcast](https://podcasts.apple.com/gb/podcast/the-supply-chain-podcast/id1518270958) (Podcast)
+- [ISM Certification Overview](https://www.ismworld.org/certification-and-training/certification/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/supply-chain-manager/executing-daily-operational-transactions?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Analyzing and Fixing Process Gaps
+
+Shifting from executing transactions to diagnosing problems: running forecast accuracy, inventory turns, supplier on-time delivery, and cost analyses, then proposing and driving fixes. Produces at least one documented improvement project with measurable savings or service gains, often alongside a professional certification such as APICS CPIM/CSCP or CIPS.
+
+**Typical time:** 1–2 years · **Done when:** A project write-up showing before/after metrics, or a supply chain certification such as CSCP.
+
+**Resources:**
+
+- [ASCM CSCP Certification](https://www.ascm.org/learning-development/certifications-credentials/cscp/) (Doc)
+- [Supply Chain Management Review](https://www.scmr.com/) (Article)
+- [MIT Center for Transportation & Logistics](https://ctl.mit.edu/about)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/supply-chain-manager/analyzing-and-fixing-process-gaps?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Owning Cross-functional Supply Decisions
+
+Leading S&OP inputs, negotiating with suppliers and carriers, and coordinating with sales, finance, and production to balance cost, service, and inventory for a product line or site. The person proves they can make tradeoff calls and own outcomes rather than just recommend them.
+
+**Typical time:** 1–3 years · **Done when:** A supplier contract, S&OP deck, or KPI dashboard you owned with results attributed to your decisions.
+
+**Resources:**
+
+- [ISM CPSM Certification](https://www.ismworld.org/certification-and-training/certification/cpsm/) (Doc)
+- [CSCMP SCPro Certification](https://cscmp.org/CSCMP/CSCMP/Certify/SCPro__Certification_Overview.aspx) (Doc)
+- [Let's Talk Supply Chain Podcast](https://podcasts.apple.com/us/podcast/lets-talk-supply-chain/id1114129223) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/supply-chain-manager/owning-cross-functional-supply-decisions?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Leading a Team and Network
+
+Managing planners, buyers, or logistics staff and accountable for end-to-end supply chain KPIs, budget, and risk mitigation across suppliers and facilities. Produces sustained performance on service level, cost, and inventory targets while developing direct reports.
+
+**Typical time:** Ongoing · **Done when:** An offer letter or org chart showing the supply chain manager title with direct reports.
+
+**Resources:**
+
+- [Gartner Global Supply Chain Top 25](https://www.gartner.com/en/newsroom/press-releases/2026-06-17-gartner-announces-2026-rankings-of-the-global-supply-chain-top-25) (Article)
+- [The Resilient Enterprise (Yossi Sheffi)](https://mitpress.mit.edu/9780262693493/the-resilient-enterprise/) (Book)
+- [Yossi Sheffi](https://sheffi.mit.edu/yossi-sheffi) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/supply-chain-manager/leading-a-team-and-network?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

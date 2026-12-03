@@ -17,11 +17,99 @@
 | 6 | [Managing Patients Under Supervision](https://roadmates.co/roadmaps/medical-doctor/managing-patients-under-supervision?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–7 years | A training completion certificate and specialty board or college exam pass. |
 | 7 | [Practicing As Licensed Physician](https://roadmates.co/roadmaps/medical-doctor/practicing-as-licensed-physician?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | A full medical license or specialist register entry in their own name. |
 
-## Free resources
+## Phase by phase
 
-- [Armando Hasudungan (YouTube)](https://www.youtube.com/channel/UCesNt4_Z-Pm41RzpAClfVcg) (Video, phase 1)
-- [AAMC Official MCAT Prep](https://store.aamc.org/) (Doc, phase 2)
-- [Ninja Nerd (YouTube)](https://www.youtube.com/channel/UC6QYFutt9cluQ3uSM963_KQ) (Video, phase 3)
+### 1. Completing Premedical Science Coursework
+
+Taking biology, chemistry, physics and math courses in an undergraduate degree or equivalent pre-entry program, while gaining clinical exposure through volunteering or shadowing. By the end, the person has the grades and prerequisite credits that medical schools require.
+
+**Typical time:** 2–4 years · **Done when:** An official transcript showing completed science prerequisites with competitive grades.
+
+**Resources:**
+
+- [Armando Hasudungan (YouTube)](https://www.youtube.com/channel/UCesNt4_Z-Pm41RzpAClfVcg) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-doctor/completing-premedical-science-coursework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Sitting Entrance Exams, Applying
+
+Preparing for and taking the medical school admissions test required in their country (e.g. the MCAT in the US or UCAT in the UK), writing personal statements, and interviewing. The phase ends with a secured place in a medical degree program.
+
+**Typical time:** 6–12 months · **Done when:** A medical school acceptance letter.
+
+**Resources:**
+
+- [AAMC Official MCAT Prep](https://store.aamc.org/) (Doc)
+- [UCAT Official Preparation Resources](https://www.ucat.ac.uk/prepare/preparation-resources/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-doctor/sitting-entrance-exams-applying?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Learning Preclinical Medical Sciences
+
+Studying anatomy, physiology, pathology, pharmacology and related sciences through lectures, labs and dissection, then passing the first-stage licensing exam where one exists (e.g. USMLE Step 1). The person proves they have mastered the scientific foundation of medicine.
+
+**Typical time:** 2 years · **Done when:** A transcript or score report showing passed preclinical modules and the first licensing exam.
+
+**Resources:**
+
+- [Ninja Nerd (YouTube)](https://www.youtube.com/channel/UC6QYFutt9cluQ3uSM963_KQ) (Video)
+- [USMLE (Official Site)](https://www.usmle.org/) (Doc)
+- [Osmosis from Elsevier (YouTube)](https://www.youtube.com/channel/UCNI0qOojpkhsUtaQ4_2NUhQ) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-doctor/learning-preclinical-medical-sciences?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Rotating Through Clinical Clerkships
+
+Working on hospital wards in internal medicine, surgery, pediatrics, obstetrics, psychiatry and other specialties, taking histories, examining patients and presenting cases under supervision. The phase ends with graduation and the medical degree conferred.
+
+**Typical time:** 2–3 years · **Done when:** A medical degree diploma (MD, MBBS or equivalent).
+
+**Resources:**
+
+- [The Curbsiders Internal Medicine Podcast](https://podcasts.apple.com/us/podcast/the-curbsiders-internal-medicine-podcast/id1198732014) (Podcast)
+- [Geeky Medics OSCE Stations](https://geekymedics.com/osce-stations/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-doctor/rotating-through-clinical-clerkships?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Matching Into Residency Training
+
+Passing the remaining national licensing exams (e.g. USMLE Step 2 in the US, PLAB or the UKMLA in the UK), applying to postgraduate training programs and interviewing. The person secures a supervised training post and provisional registration or a training license.
+
+**Typical time:** 6–12 months · **Done when:** A residency or foundation program match letter plus provisional license.
+
+**Resources:**
+
+- [NRMP – Residency Applicants](https://www.nrmp.org/residency-applicants/) (Doc)
+- [GMC PLAB](https://www.gmc-uk.org/registration-and-licensing/join-our-registers/plab) (Doc)
+- [USMLE (Official Site)](https://www.usmle.org/) (Doc)
+- [About the ERAS System (AAMC)](https://students-residents.aamc.org/applying-residencies-eras/about-eras-system) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-doctor/matching-into-residency-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Managing Patients Under Supervision
+
+Working as a resident or junior doctor, taking direct responsibility for patients, handling on-call shifts and building specialty skills while being assessed by senior physicians. By the end, the person has completed accredited training and passed specialty board or college exams.
+
+**Typical time:** 3–7 years · **Done when:** A training completion certificate and specialty board or college exam pass.
+
+**Resources:**
+
+- [The Curbsiders Podcast](https://thecurbsiders.com/curbsiders) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-doctor/managing-patients-under-supervision?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Practicing As Licensed Physician
+
+Obtaining full unrestricted licensure or specialist registration and practicing independently, making final clinical decisions and maintaining competence through continuing medical education. The person proves they can be the accountable doctor for their patients.
+
+**Typical time:** Ongoing · **Done when:** A full medical license or specialist register entry in their own name.
+
+**Resources:**
+
+- [Federation of State Medical Boards](https://www.fsmb.org/about-fsmb/who-we-are) (Doc)
+- [ABIM Maintenance of Certification](https://www.abim.org/maintenance-of-certification/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/medical-doctor/practicing-as-licensed-physician?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

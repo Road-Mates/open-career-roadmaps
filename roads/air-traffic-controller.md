@@ -15,11 +15,80 @@
 | 4 | [Certifying Positions On-the-job](https://roadmates.co/roadmaps/air-traffic-controller/certifying-positions-on-the-job?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | Facility certification or licence with unit rating endorsement. |
 | 5 | [Controlling Traffic Independently](https://roadmates.co/roadmaps/air-traffic-controller/controlling-traffic-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | Logbook or proficiency check record showing current independent ratings. |
 
-## Free resources
+## Phase by phase
 
-- [FAA Order 3930.3C – ATCS Health Program (medical standards)](https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.information/documentID/1036090) (Doc, phase 1)
-- [LiveATC.net Top Audio Feeds](https://www.liveatc.net/topfeeds.php) (Tool, phase 2)
-- [FAA Order JO 7110.65 – Air Traffic Control](https://www.faa.gov/air_traffic/publications/atpubs/atc_html/) (Doc, phase 3)
+### 1. Meeting Eligibility and Applying
+
+Checking the national provider's requirements (age limits, education, citizenship), getting a class-type aviation medical, and submitting an application during an open hiring window, e.g. FAA or NATS. The result is a completed application accepted for screening.
+
+**Typical time:** 1–3 months · **Done when:** Application confirmation email from the air navigation service provider.
+
+**Resources:**
+
+- [FAA Order 3930.3C – ATCS Health Program (medical standards)](https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.information/documentID/1036090) (Doc)
+- [BLS Occupational Outlook: Air Traffic Controllers](https://www.bls.gov/ooh/transportation-and-material-moving/air-traffic-controllers.htm) (Article)
+- [FAA Air Traffic Controller Qualifications](https://www.faa.gov/air-traffic-controller-qualifications) (Doc)
+- [FAA ATC Hiring](https://www.faa.gov/atc-hiring) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/air-traffic-controller/meeting-eligibility-and-applying?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Passing Aptitude and Selection
+
+Preparing for and sitting cognitive aptitude batteries (spatial reasoning, multitasking, memory), personality tests, interviews, and security and medical clearances. The result is a conditional offer and an academy start date.
+
+**Typical time:** 3–9 months · **Done when:** Conditional job offer or academy enrollment letter.
+
+**Resources:**
+
+- [LiveATC.net Top Audio Feeds](https://www.liveatc.net/topfeeds.php) (Tool)
+- [Pearson VUE FAA Examinations (ATSA testing)](https://www.pearsonvue.com/us/en/faa.html) (Doc)
+- [VASAviation](https://www.youtube.com/@VASAviation) (Video)
+- [EUROCONTROL FEAST selection test](https://feast-info.eurocontrol.int/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/air-traffic-controller/passing-aptitude-and-selection?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Completing Academy Initial Training
+
+Studying air law, meteorology, aircraft performance and separation standards, then running radar and tower simulator scenarios under evaluation. The result is passing all academic and simulator assessments needed to graduate to a unit.
+
+**Typical time:** 3–12 months · **Done when:** Academy graduation certificate or student controller licence.
+
+**Resources:**
+
+- [FAA Order JO 7110.65 – Air Traffic Control](https://www.faa.gov/air_traffic/publications/atpubs/atc_html/) (Doc)
+- [FAA Aeronautical Information Manual](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/) (Doc)
+- [FAA Air Traffic Basics new-hire information sheet](https://www.faa.gov/sites/faa.gov/files/AT_Basics_Information_Sheet.pdf) (Course)
+- [Pilot's Handbook of Aeronautical Knowledge](https://www.faa.gov/aviation/phak/pilots-handbook-aeronautical-knowledge-faa-h-8083-25b) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/air-traffic-controller/completing-academy-initial-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Certifying Positions On-the-job
+
+Working live traffic at an assigned facility under a qualified instructor's direct supervision, checking out on each operating position one by one. The result is full certification for the facility, e.g. FAA CPC or a UK unit endorsement.
+
+**Typical time:** 1–3 years · **Done when:** Facility certification or licence with unit rating endorsement.
+
+**Resources:**
+
+- [FAA Order JO 3120.4 – Air Traffic Technical Training](https://www.faa.gov/documentLibrary/media/Order/JO_3120.4P.pdf) (Doc)
+- [FAA Order JO 7210.3 – Facility Operation and Administration](https://www.faa.gov/documentLibrary/media/Order/7210.3EE_Basic_dtd_2-20-25.pdf) (Doc)
+- [FAA Air Traffic Plans and Publications](https://www.faa.gov/air_traffic/publications/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/air-traffic-controller/certifying-positions-on-the-job?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Controlling Traffic Independently
+
+Working solo shifts on all positions, maintaining currency hours, passing recurrent proficiency checks and periodic medicals. The result is a sustained record as a fully qualified controller.
+
+**Typical time:** Ongoing · **Done when:** Logbook or proficiency check record showing current independent ratings.
+
+**Resources:**
+
+- [FAA Order JO 7110.65 (current edition)](https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.current/documentnumber/7110.65) (Doc)
+- [NATCA – National Air Traffic Controllers Association](https://natca.org/about-us/) (Community)
+- [FAA Order 3930.3C – periodic ATCS medical requirements](https://www.faa.gov/documentLibrary/media/Order/Order_3930.3C_withCHG1.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/air-traffic-controller/controlling-traffic-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

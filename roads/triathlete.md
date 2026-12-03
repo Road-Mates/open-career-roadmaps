@@ -15,11 +15,78 @@
 | 4 | [Following Structured Periodized Training](https://roadmates.co/roadmaps/triathlete/following-structured-periodized-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Official results from an olympic-distance race plus a test-day log showing improved FTP and paces. |
 | 5 | [Executing Long-course Race Plans](https://roadmates.co/roadmaps/triathlete/executing-long-course-race-plans?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Official results link showing a completed 70.3 or full-distance triathlon finish. |
 
-## Free resources
+## Phase by phase
 
-- [NHS Couch to 5K Running Plan](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/) (Course, phase 1)
-- [TrainingPeaks: Easy Ways to Improve Your Transitions](https://www.trainingpeaks.com/blog/easy-ways-to-improve-your-transitions/) (Article, phase 2)
-- [USA Triathlon Multisport Rules](https://www.usatriathlon.org/multisport/rules) (Doc, phase 3)
+### 1. Building Swim-bike-run Base
+
+Learning to swim continuous freestyle laps, getting comfortable on a road bike, and running consistently without injury. By the end you can swim 750m, ride 20km, and run 5km on separate days.
+
+**Typical time:** 2–3 months · **Done when:** A training log export showing 8 weeks of consistent sessions across all three sports.
+
+**Resources:**
+
+- [NHS Couch to 5K Running Plan](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/) (Course)
+- [Swim Smooth Method](https://swimsmooth.com/method) (Article)
+- [Global Triathlon Network (GTN)](https://www.youtube.com/@gtn) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/triathlete/building-swim-bike-run-base?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Practicing Bricks and Transitions
+
+Stacking disciplines in the same session, rehearsing transitions, and swimming in open water with a wetsuit. You produce a race-ready routine and a gear setup you trust.
+
+**Typical time:** 1–2 months · **Done when:** A GPS file of a full sprint-distance brick workout including an open-water swim.
+
+**Resources:**
+
+- [TrainingPeaks: Easy Ways to Improve Your Transitions](https://www.trainingpeaks.com/blog/easy-ways-to-improve-your-transitions/) (Article)
+- [Triathlon Taren](https://www.youtube.com/channel/UC1AKDrz2GvLxD29W9tow66g/about) (Video)
+- [TrainingPeaks: Using Brick Workouts in Triathlon Training](https://www.trainingpeaks.com/blog/using-brick-workouts-in-triathlon-training/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/triathlete/practicing-bricks-and-transitions?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Racing First Sprint Triathlon
+
+Tapering, racing a sprint event, and executing your pacing and transition plan under race conditions. You prove you can complete all three legs back to back in competition.
+
+**Typical time:** 1 month · **Done when:** Official race results link showing your finish time at a sprint triathlon.
+
+**Resources:**
+
+- [USA Triathlon Multisport Rules](https://www.usatriathlon.org/multisport/rules) (Doc)
+- [World Triathlon Competition Rules 2026](https://cms.triathlon.org/download-file/world-triathlon-competition-rules-2026) (Doc)
+- [USA Triathlon: Top Tips for Your First Triathlon](https://www.usatriathlon.org/articles/training-tips/top-tips-for-your-first-triathlon) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/triathlete/racing-first-sprint-triathlon?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Following Structured Periodized Training
+
+Shifting from just finishing to a periodized plan with zones, intervals, strength work, and nutrition practice, while racing olympic distance. You produce measurable fitness gains like FTP, swim CSS, and threshold run pace.
+
+**Typical time:** 6–12 months · **Done when:** Official results from an olympic-distance race plus a test-day log showing improved FTP and paces.
+
+**Resources:**
+
+- [The Triathlete's Training Bible, 5th Ed. (Joe Friel)](https://joefrieltraining.com/book/the-triathletes-training-bible-5th-ed/) (Book)
+- [Slowtwitch Triathlon Forum](https://forum.slowtwitch.com/c/triathlon-forum/15) (Community)
+- [Intervals.icu](https://www.intervals.icu/) (Tool)
+- [That Triathlon Show (Scientific Triathlon)](https://scientifictriathlon.com/podcast/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/triathlete/following-structured-periodized-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Executing Long-course Race Plans
+
+Building endurance volume for 70.3 or full-distance events, rehearsing race-day fueling on long rides and runs, and targeting age-group placings or qualification slots. You prove you can pace and fuel through hours of racing.
+
+**Typical time:** 6–12 months · **Done when:** Official results link showing a completed 70.3 or full-distance triathlon finish.
+
+**Resources:**
+
+- [TrainingPeaks: The Ultimate Full-Distance Brick Workout](https://www.trainingpeaks.com/blog/the-ultimate-ironman-70-3-brick-workout/) (Article)
+- [TrainingPeaks Ultimate Full-Distance Triathlon Training Guide](https://trainingpeaks.com/guides/full-distance-triathlon/) (Article)
+- [Slowtwitch Forum](https://forum.slowtwitch.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/triathlete/executing-long-course-race-plans?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

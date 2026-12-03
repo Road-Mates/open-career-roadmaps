@@ -16,11 +16,84 @@
 | 5 | [Building a Cohesive Project](https://roadmates.co/roadmaps/rapper/building-a-cohesive-project?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 4–8 months | A link to a released EP or mixtape of 6+ tracks with cover art and at least one music video. |
 | 6 | [Scaling Fanbase and Income](https://roadmates.co/roadmaps/rapper/scaling-fanbase-and-income?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | Income records showing a full year of earnings from shows, streams, and merch covering your music costs. |
 
-## Free resources
+## Phase by phase
 
-- [RhymeZone rhyming dictionary](https://www.rhymezone.com/) (Tool, phase 1)
-- [Audacity free audio recorder/editor](https://audio.com/download/audacity) (Tool, phase 2)
-- [Spotify for Artists](https://artists.spotify.com/en/home) (Tool, phase 3)
+### 1. Writing and Rhyming Daily
+
+Filling notebooks with verses, studying flows of rappers you admire, and rapping over instrumentals to build breath control and rhythm. By the end you have a body of written verses and can deliver them on beat without losing your place.
+
+**Typical time:** 3–6 months · **Done when:** A notebook or notes file with 50+ complete verses and a phone recording of you rapping one on beat.
+
+**Resources:**
+
+- [How to Rap: The Art and Science of the Hip-Hop MC (Paul Edwards)](https://books.google.com/books/about/How_to_Rap.html?id=ZemzPXFgeEoC) (Book)
+- [RhymeZone rhyming dictionary](https://www.rhymezone.com/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/rapper/writing-and-rhyming-daily?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Recording First Finished Songs
+
+Stop writing loose verses and start building full songs with hooks and structure, recorded on a home setup or in a cheap studio. You learn basic recording, take mixing feedback, and finish tracks instead of abandoning them.
+
+**Typical time:** 3–4 months · **Done when:** Three fully mixed songs with hooks, exported as finished audio files.
+
+**Resources:**
+
+- [Audacity free audio recorder/editor](https://audio.com/download/audacity) (Tool)
+- [BandLab (free DAW / recording studio)](https://www.bandlab.com/download) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/rapper/recording-first-finished-songs?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Releasing Music Consistently
+
+Shift from perfecting tracks to putting them out on a schedule through a distributor to streaming platforms, plus short clips on social media. You learn what resonates from listener data and build a small, real audience.
+
+**Typical time:** 6–12 months · **Done when:** A streaming artist profile showing 6+ released tracks and growing monthly listeners.
+
+**Resources:**
+
+- [Spotify for Artists](https://artists.spotify.com/en/home) (Tool)
+- [Ari's Take – Advice for the New Music Business](https://aristake.com/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/rapper/releasing-music-consistently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Performing Live and Networking
+
+Start taking your music off the internet and onto stages: open mics, cyphers, opening slots, and collaborating with local producers and artists. You build stage presence and a local reputation that brings booking offers.
+
+**Typical time:** 6–12 months · **Done when:** Video of you performing a full set to a live crowd, plus a flyer listing you on the bill.
+
+**Resources:**
+
+- [New Music Business podcast (Ari Herstand)](https://aristake.com/new-music-business-podcast/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/rapper/performing-live-and-networking?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Building a Cohesive Project
+
+Stop dropping standalone singles and plan a mixtape, EP, or album with a clear sound, visuals, and rollout strategy. You coordinate producers, an engineer, cover art, and music videos to deliver one complete body of work.
+
+**Typical time:** 4–8 months · **Done when:** A link to a released EP or mixtape of 6+ tracks with cover art and at least one music video.
+
+**Resources:**
+
+- [Spotify for Artists Analytics](https://artists.spotify.com/en/analytics) (Tool)
+- [How to Make It in the New Music Business (Ari Herstand)](https://book.aristake.com/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/rapper/building-a-cohesive-project?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Scaling Fanbase and Income
+
+Focus on turning listeners into paying fans through headline shows, merch, features, sync placements, and possibly partnering with management or a label. You prove rapping can sustain itself as a business rather than a hobby.
+
+**Typical time:** 1–3 years · **Done when:** Income records showing a full year of earnings from shows, streams, and merch covering your music costs.
+
+**Resources:**
+
+- [ASCAP for Music Creators](https://www.ascap.com/music-creators) (Doc)
+- [All You Need to Know About the Music Business (Donald Passman)](https://www.simonandschuster.co.uk/books/All-You-Need-to-Know-About-the-Music-Business/Donald-S-Passman/9781668011065) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/rapper/scaling-fanbase-and-income?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

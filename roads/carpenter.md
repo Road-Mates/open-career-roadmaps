@@ -15,11 +15,78 @@
 | 4 | [Passing Journeyman Qualification](https://roadmates.co/roadmaps/carpenter/passing-journeyman-qualification?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | Journeyman card, trade certificate, or NVQ Level 3 certificate. |
 | 5 | [Leading Jobs Independently](https://roadmates.co/roadmaps/carpenter/leading-jobs-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | Portfolio of photos of completed jobs you led, with client or employer references. |
 
-## Free resources
+## Phase by phase
 
-- [Matt Risinger – The Build Show (YouTube)](https://www.youtube.com/@buildshow) (Video, phase 1)
-- [CSCS – Applying for Cards (UK)](https://www.cscs.uk.com/applying-for-cards/) (Doc, phase 2)
-- [Essential Craftsman Podcast](https://podcasts.apple.com/us/podcast/essential-craftsman-podcast/id1480924462) (Podcast, phase 3)
+### 1. Building Basic Projects Independently
+
+Learning hand and power tool safety, measuring, and basic joinery by building small projects like shelves, sawhorses, and a workbench at home or in a community shop or intro course. By the end you can read a simple plan, cut accurately, and assemble square, sturdy pieces.
+
+**Typical time:** 2–3 months · **Done when:** Photos of a completed workbench or set of shelves you built from a plan.
+
+**Resources:**
+
+- [Matt Risinger – The Build Show (YouTube)](https://www.youtube.com/@buildshow) (Video)
+- [OSHA 3950: Safe Use of Portable and Hand-Held Power Tools](https://www.osha.gov/sites/default/files/publications/OSHA3950.pdf) (Doc)
+- [OSHA Construction – Hand and Power Tools Publications](https://www.osha.gov/publications/bytopic/construction---hand-and-power-tools) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/carpenter/building-basic-projects-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Landing an Entry-level Position
+
+Assembling a portfolio of projects, getting any required safety cards (e.g. OSHA 10 in the US or CSCS in the UK), and applying to contractors, union halls, or pre-apprenticeship programs. You produce a signed offer as a helper, laborer, or indentured apprentice.
+
+**Typical time:** 1–2 months · **Done when:** Signed apprenticeship agreement or job offer letter from a contractor.
+
+**Resources:**
+
+- [CSCS – Applying for Cards (UK)](https://www.cscs.uk.com/applying-for-cards/) (Doc)
+- [OSHA Outreach Training Program (OSHA 10/30) Overview](https://www.osha.gov/training/outreach/overview) (Doc)
+- [BLS Occupational Outlook Handbook: Carpenters](https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm) (Doc)
+- [United Brotherhood of Carpenters – Join Us](https://www.carpenters.org/join-us/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/carpenter/landing-an-entry-level-position?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Working on Site Under Supervision
+
+Spending your days on job sites doing framing, formwork, hanging doors, and trim under a journeyman, while logging hours and attending required trade classes. You prove you can complete assigned tasks to spec, safely and at production speed.
+
+**Typical time:** 3–4 years · **Done when:** Logged apprenticeship hours record signed by your supervisor or training provider.
+
+**Resources:**
+
+- [Essential Craftsman Podcast](https://podcasts.apple.com/us/podcast/essential-craftsman-podcast/id1480924462) (Podcast)
+- [The Fine Homebuilding Podcast](https://podcasts.apple.com/us/podcast/the-fine-homebuilding-podcast/id1127408595) (Podcast)
+- [NCCER Carpentry Curriculum](https://www.nccer.org/craft-catalog/carpentry/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/carpenter/working-on-site-under-supervision?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Passing Journeyman Qualification
+
+Finishing the required hours and coursework, then preparing for and passing the trade assessment or journeyman exam required in your region (e.g. a state journeyman card in the US or NVQ Level 3 in the UK). You produce a recognized credential that lets you work unsupervised.
+
+**Typical time:** 2–4 months · **Done when:** Journeyman card, trade certificate, or NVQ Level 3 certificate.
+
+**Resources:**
+
+- [Red Seal – Carpenter Trade](https://red-seal.ca/eng/trades/carpenter.shtml) (Doc)
+- [CITB Carpentry and Joinery Apprenticeship Training Specification](https://www.citb.co.uk/media/xszbvorq/carpentry-and-joinery-apprenticeship-training-specification.pdf) (Doc)
+- [Red Seal Occupational Standard – Carpenter](https://red-seal.ca/_conf/assets/custom/docms/carpenter/rsos-eng.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/carpenter/passing-journeyman-qualification?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Leading Jobs Independently
+
+Running tasks or whole jobs on your own: reading full blueprints, laying out work, ordering materials, and directing apprentices or helpers. By the end you have a track record of completed jobs delivered on time and to quality without oversight.
+
+**Typical time:** 1–3 years · **Done when:** Portfolio of photos of completed jobs you led, with client or employer references.
+
+**Resources:**
+
+- [2021 International Residential Code (IRC)](https://codes.iccsafe.org/content/IRC2021V3.0/preface) (Doc)
+- [Larry Haun: Carpenter and Legendary Builder (Fine Homebuilding)](https://www.finehomebuilding.com/2024/08/06/larry-haun-1931-2011) (Article)
+- [ICC Digital Codes – 2021 I-Codes (free read access)](https://codes.iccsafe.org/codes/2021-icodes) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/carpenter/leading-jobs-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

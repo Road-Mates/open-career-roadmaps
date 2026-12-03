@@ -15,11 +15,79 @@
 | 4 | [Producing Welds on Jobsites](https://roadmates.co/roadmaps/welder/producing-welds-on-jobsites?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | An employer reference letter or pay stubs showing welding employment. |
 | 5 | [Qualifying for Specialized Work](https://roadmates.co/roadmaps/welder/qualifying-for-specialized-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | An advanced certification such as a 6G pipe qualification record. |
 
-## Free resources
+## Phase by phase
 
-- [OSHA 1910.252 Welding General Requirements](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252) (Doc, phase 1)
-- [weldingtipsandtricks (Jody Collier)](https://www.youtube.com/@weldingtipsandtricks) (Video, phase 2)
-- [AWS Certified Welder Program](https://www.aws.org/certification-and-education/professional-certification/certified-welder-program/) (Doc, phase 3)
+### 1. Learning Shop Safety Basics
+
+Taking an intro welding course or community college class to learn PPE, ventilation, metal prep, and how to set up MIG, stick, and TIG machines. By the end, the person can safely strike an arc and run basic beads on scrap plate.
+
+**Typical time:** 1–2 months · **Done when:** A safety course certificate or intro welding class completion record.
+
+**Resources:**
+
+- [OSHA 1910.252 Welding General Requirements](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252) (Doc)
+- [Welding: Principles and Applications (Jeffus, Cengage)](https://www.cengage.com/c/welding-principles-and-applications-9e-jeffus/9780357377659) (Book)
+- [Miller Welding Training Materials](https://www.millerwelds.com/resources/welding-guides/welding-training-resources) (Course)
+- [OSHA Welding, Cutting, and Brazing: Hazards and Solutions](https://www.osha.gov/welding-cutting-brazing/hazards-solutions) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/welder/learning-shop-safety-basics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Burning Rod on Coupons
+
+Spending most shop hours running practice welds on test coupons in flat, horizontal, vertical, and overhead positions, then cutting and bend-testing them to find defects. The output is a pile of consistent, sound welds across processes and positions.
+
+**Typical time:** 4–9 months · **Done when:** Photos of passed bend-test coupons in multiple positions.
+
+**Resources:**
+
+- [weldingtipsandtricks (Jody Collier)](https://www.youtube.com/@weldingtipsandtricks) (Video)
+- [Weld.com YouTube Channel](https://www.youtube.com/channel/UCM0kHJXSHR1k1wtLuliKmHg) (Video)
+- [Welding Tips and Tricks Podcast](https://wttpodcast.libsyn.com/) (Podcast)
+- [WeldingWeb Forum](https://www.weldingweb.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/welder/burning-rod-on-coupons?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Passing Certification Weld Tests
+
+Preparing for and taking a formal qualification test under a recognized code, such as an AWS D1.1 structural plate test in the US or an equivalent national standard. The person proves to an inspector that their welds meet code requirements.
+
+**Typical time:** 1–2 months · **Done when:** A welder qualification certificate from an accredited test facility.
+
+**Resources:**
+
+- [AWS Certified Welder Program](https://www.aws.org/certification-and-education/professional-certification/certified-welder-program/) (Doc)
+- [AWS D1.1 Structural Welding Code – Steel](https://www.aws.org/standards-and-publications/codes-and-standards/d1-1/) (Doc)
+- [AWS Professional Welding Certifications](https://www.aws.org/certification-and-education/professional-certification/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/welder/passing-certification-weld-tests?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Producing Welds on Jobsites
+
+Working as an entry-level welder or welder's helper in a fab shop, construction site, or manufacturing plant, reading blueprints and welding real parts under production pressure. The person builds a track record of passing inspections and meeting quotas.
+
+**Typical time:** 1–2 years · **Done when:** An employer reference letter or pay stubs showing welding employment.
+
+**Resources:**
+
+- [WeldingWeb General Welding Questions](https://www.weldingweb.com/forums/general-welding-questions.6/) (Community)
+- [The Fabricator Podcast](https://podcasts.apple.com/us/podcast/the-fabricator-podcast/id1652580613) (Podcast)
+- [Blueprint Reading for Welders (Bennett & Siy, Cengage)](https://www.cengage.com/c/blueprint-reading-for-welders-spiral-bound-version-9e-bennett-siy/9781133605782) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/welder/producing-welds-on-jobsites?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Qualifying for Specialized Work
+
+Testing into higher-paying specialties such as pipe welding (6G), pressure vessels, structural steel, or underwater welding, often adding more processes and materials like stainless or aluminum. The person ends up holding advanced certifications and working in their chosen niche.
+
+**Typical time:** 1–3 years · **Done when:** An advanced certification such as a 6G pipe qualification record.
+
+**Resources:**
+
+- [Pipe Welding Procedures (Rampaul)](https://books.google.com/books/about/Pipe_Welding_Procedures.html?id=cie00sSLFqoC) (Book)
+- [ASME BPV Code Section IX Welding Qualifications](https://www.asme.org/learning-development/find-course/asme-bpv-code-section-ix-welding-brazing-fusing-qualifications-(3)) (Doc)
+- [API Standard 1104 (Pipeline Welding)](https://www.api.org/products-and-services/standards/important-standards-announcements/1104) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/welder/qualifying-for-specialized-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

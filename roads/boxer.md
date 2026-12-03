@@ -17,11 +17,102 @@
 | 6 | [Turning Professional and Debuting](https://roadmates.co/roadmaps/boxer/turning-professional-and-debuting?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | A link to your professional record on BoxRec showing your debut fight. |
 | 7 | [Building a Professional Record](https://roadmates.co/roadmaps/boxer/building-a-professional-record?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 years | A BoxRec record showing a regional title fight or a world-sanctioning-body ranking. |
 
-## Free resources
+## Phase by phase
 
-- [Tony Jeffries (YouTube)](https://www.youtube.com/@Tony_Jeffries) (Video, phase 1)
-- [Precision Striking (YouTube)](https://www.youtube.com/@PrecisionBoxing) (Video, phase 2)
-- [England Boxing 2026 Rule Book](https://www.englandboxing.org/wp-content/uploads/2026/01/2026-Rule-Book-Final-01-26.pdf) (Doc, phase 3)
+### 1. Drilling Fundamentals on Bags
+
+Joining a boxing gym and spending sessions on stance, footwork, guard, and the basic punches through shadowboxing, heavy bag, pads, and conditioning. By the end you can throw clean combinations, move without crossing your feet, and hold a pace through full rounds.
+
+**Typical time:** 3–6 months · **Done when:** A video of you shadowboxing and hitting pads for three full rounds with clean technique.
+
+**Resources:**
+
+- [Tony Jeffries (YouTube)](https://www.youtube.com/@Tony_Jeffries) (Video)
+- [Shane Fazen – fightTIPS](https://x.com/fighttips?lang=en) (Person)
+- [ExpertBoxing (Johnny Nguyen)](https://expertboxing.com/about-expertboxing) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/boxer/drilling-fundamentals-on-bags?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Learning Defense Through Sparring
+
+Shifting from solo drills to controlled sparring with partners, practicing slips, blocks, rolls, and counters under live pressure. You prove you can take and give contact calmly, and your coach clears you as ready to compete.
+
+**Typical time:** 3–6 months · **Done when:** A recorded sparring session with your coach's written or verbal sign-off to compete.
+
+**Resources:**
+
+- [Precision Striking (YouTube)](https://www.youtube.com/@PrecisionBoxing) (Video)
+- [Tony Jeffries OLY](https://x.com/Tony_Jeffries) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/boxer/learning-defense-through-sparring?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Registering and Passing Medicals
+
+Getting the medical exams, bloodwork, and registration your amateur boxing body requires, and obtaining your competition passbook or license. In the US this means joining USA Boxing; in the UK, England Boxing or its equivalent.
+
+**Typical time:** 2–6 weeks · **Done when:** A photo of your amateur boxing registration card or medical passbook.
+
+**Resources:**
+
+- [England Boxing 2026 Rule Book](https://www.englandboxing.org/wp-content/uploads/2026/01/2026-Rule-Book-Final-01-26.pdf) (Doc)
+- [USA Boxing Medical Handbook](https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt6207d597c0043641/6a061613b79a656778281a33/USA_Boxing_Medical_Handbook.pdf) (Doc)
+- [USA Boxing Membership](https://www.usaboxing.org/membership) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/boxer/registering-and-passing-medicals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Fighting Amateur Bouts
+
+Running full fight camps, making weight, and competing in club shows, local tournaments, and novice championships. You build a record, learn ring generalship and scoring, and find out how your style holds up against varied opponents.
+
+**Typical time:** 2–4 years · **Done when:** Your official amateur record listing at least ten sanctioned bouts.
+
+**Resources:**
+
+- [Precision Striking (YouTube)](https://www.youtube.com/@PrecisionBoxing) (Video)
+- [USA Boxing National Rule Book](https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt5ff28f6e78e9624d/695ed2d8b45570d8a64b74b9/USA_Boxing_Rule_Book_Revisions_-_1.1.2026.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/boxer/fighting-amateur-bouts?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Competing in Elite Tournaments
+
+Entering regional and national championships and open tournaments against experienced amateurs, training with a structured performance program. You prove you can win at a high level and attract interest from national teams, managers, or promoters.
+
+**Typical time:** 1–3 years · **Done when:** A medal or bracket result from a regional or national championship.
+
+**Resources:**
+
+- [2026 USA Boxing National Championships](https://www.usaboxing.org/2026-usa-boxing-national-championships) (Doc)
+- [World Boxing News](https://worldboxing.org/news/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/boxer/competing-in-elite-tournaments?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Turning Professional and Debuting
+
+Signing with a manager or promoter, obtaining a professional license from your local boxing commission, and passing the stricter pro medicals. You complete a professional fight camp and step into the ring for your debut bout.
+
+**Typical time:** 3–6 months · **Done when:** A link to your professional record on BoxRec showing your debut fight.
+
+**Resources:**
+
+- [Nevada Athletic Commission – Professional Contestant Licensing](https://www.boxing.nv.gov/licensing/professional-contestant/) (Doc)
+- [ABC Boxing Acts](https://www.abcboxing.com/boxing-acts/) (Doc)
+- [ABC Medical Requirements by Commission](https://www.abcboxing.com/medical-requirements-by-commission/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/boxer/turning-professional-and-debuting?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Building a Professional Record
+
+Fighting regularly on promoted cards, stepping up opposition gradually, and growing a fan base that sells tickets. You work toward regional and ranked title shots that establish you as a contender.
+
+**Typical time:** 3–6 years · **Done when:** A BoxRec record showing a regional title fight or a world-sanctioning-body ranking.
+
+**Resources:**
+
+- [Association of Boxing Commissions on X](https://x.com/abcboxing?lang=en) (Community)
+- [BoxRec](https://boxrec.com/en/about) (Tool)
+- [World Boxing Association](https://www.wbaboxing.com/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/boxer/building-a-professional-record?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

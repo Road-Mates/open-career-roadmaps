@@ -15,11 +15,78 @@
 | 4 | [Simulating Full Test Days](https://roadmates.co/roadmaps/gre-high-scorer/simulating-full-test-days?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–4 weeks | Score reports from three consecutive full practice tests at or above the target score. |
 | 5 | [Sitting the Official Exam](https://roadmates.co/roadmaps/gre-high-scorer/sitting-the-official-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 weeks | The official ETS score report showing the high-percentile verbal, quant and writing scores. |
 
-## Free resources
+## Phase by phase
 
-- [Greg Mat GRE YouTube Channel](https://www.youtube.com/channel/UCktwzce9ncy_K78l1KBZkYQ) (Video, phase 1)
-- [ETS GRE Math Review (PDF)](https://www.tr.ets.org/content/dam/ets-org/pdfs/gre/gre-math-review.pdf) (Doc, phase 2)
-- [Prepare for the GRE General Test (ETS)](https://www.ets.org/gre/test-takers/general-test/prepare.html) (Doc, phase 4)
+### 1. Taking a Cold Diagnostic
+
+The person sits a full-length official practice test under timed conditions without prior study, then breaks down results by section and question type. They produce a baseline score and a target gap based on their programs' admitted-student ranges.
+
+**Typical time:** 1 week · **Done when:** A screenshot of a full-length official practice test score report with a section breakdown.
+
+**Resources:**
+
+- [Greg Mat GRE YouTube Channel](https://www.youtube.com/channel/UCktwzce9ncy_K78l1KBZkYQ) (Video)
+- [GRE General Test Structure (ETS)](https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html) (Doc)
+- [ETS POWERPREP Free Official GRE Practice Tests](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gre-high-scorer/taking-a-cold-diagnostic?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Rebuilding Core Content Knowledge
+
+They work through math fundamentals (algebra, geometry, data analysis, arithmetic) and build vocabulary through daily spaced-repetition decks and reading dense prose. By the end they can solve untimed problems of every quant type and know the high-frequency word list.
+
+**Typical time:** 4–6 weeks · **Done when:** A spreadsheet or app log showing completed content chapters and a mastered vocabulary deck.
+
+**Resources:**
+
+- [ETS GRE Math Review (PDF)](https://www.tr.ets.org/content/dam/ets-org/pdfs/gre/gre-math-review.pdf) (Doc)
+- [Anki Spaced-Repetition Flashcards](https://apps.ankiweb.net/) (Tool)
+- [Khan Academy Videos for GRE Quant (via ETS)](https://www.ets.org/gre/test-takers/general-test/prepare/khan-prep-videos.html) (Course)
+- [Magoosh Free GRE Vocabulary Flashcards](https://gre.magoosh.com/flashcards/vocabulary) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gre-high-scorer/rebuilding-core-content-knowledge?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Drilling Question Types Timed
+
+They stop learning new content and switch to timed sets organized by question type, keeping an error log that tags each miss by cause (concept, careless, time, trap). They produce consistent accuracy on mixed sections at real test pacing, plus a practiced Analytical Writing template.
+
+**Typical time:** 4–6 weeks · **Done when:** An error log spreadsheet with 500+ tagged questions and accuracy trends per type.
+
+**Resources:**
+
+- [Manhattan Prep 5 lb. Book of GRE Practice Problems](https://www.manhattanprep.com/gre/store/gre-strategy-guides/5-pound-book-gre-practice-problems/) (Book)
+- [Greg Mat GRE YouTube Channel](https://www.youtube.com/channel/UCktwzce9ncy_K78l1KBZkYQ) (Video)
+- [ETS GRE Prep Books & Services (Official Guide)](https://www.ets.org/gre/test-takers/general-test/prepare/prep-books-services.html) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gre-high-scorer/drilling-question-types-timed?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Simulating Full Test Days
+
+They take full-length official practice tests weekly under exact test conditions, then spend the following days reviewing every miss and targeting the weakest areas. They prove their scores have plateaued at or above target across multiple tests.
+
+**Typical time:** 3–4 weeks · **Done when:** Score reports from three consecutive full practice tests at or above the target score.
+
+**Resources:**
+
+- [Prepare for the GRE General Test (ETS)](https://www.ets.org/gre/test-takers/general-test/prepare.html) (Doc)
+- [ETS POWERPREP Official Practice Tests](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gre-high-scorer/simulating-full-test-days?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Sitting the Official Exam
+
+They book the test date, taper study to light review, and take the official GRE, retaking if the score falls short. They finish with an official score report ready to send to programs.
+
+**Typical time:** 1–2 weeks · **Done when:** The official ETS score report showing the high-percentile verbal, quant and writing scores.
+
+**Resources:**
+
+- [GRE General Test Scoring & Reporting (ETS)](https://www.ets.org/gre/score-users/about/general-test/scoring.html) (Doc)
+- [Schedule Your GRE General Test (ETS)](https://www.ets.org/gre/test-takers/general-test/schedule.html) (Doc)
+- [On Your GRE General Test Day (ETS)](https://www.ets.org/gre/test-takers/general-test/test-day.html) (Doc)
+- [Sending Your GRE General Test Scores (ETS)](https://www.ets.org/gre/test-takers/general-test/scores/send-scores.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gre-high-scorer/sitting-the-official-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

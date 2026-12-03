@@ -12,3 +12,4 @@ work/BLOCKED.md
 .env.*
 !.env.example
 secrets/
+work/*/evidence/

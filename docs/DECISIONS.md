@@ -10,3 +10,5 @@ Append-only. One line per decision, newest last. (Excluded from the Pages site b
 - 2026-12-03: UTM: repo Markdown utm_source=github, Pages site utm_source=github-pages; third-party snippets (embed, attribution) use the clean canonical road URL.
 - 2026-12-03: LICENSE is the verbatim CC BY 4.0 text (so GitHub detects it); the request to credit with a followed link to roadmates.co lives in ATTRIBUTION.md, as CC BY 4.0 §3(a)(1)(A)(i) allows.
 - 2026-12-03: The Pages site is one landing page, one page per category and an embed page. No per-road pages, no sitemap/robots files.
+- 2026-12-03: Homayoun: publish the road data untrimmed. Every official resource per phase (in the site's order, with type and note), every phase's description and stored sticking points. Community resources stay out (the Resources feature is off). The guide text stays out (link only).
+- 2026-12-03: The repo moved to Road-Mates/open-career-roadmaps and goes public. Hands-on evidence is not committed: work/*/evidence/ is gitignored, kept in ~/Projects/open-career-roadmaps-evidence/.

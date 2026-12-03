@@ -16,11 +16,89 @@
 | 5 | [Producing Analysis on the Job](https://roadmates.co/roadmaps/financial-analyst/producing-analysis-on-the-job?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 12–24 months | A positive performance review or manager-approved forecast/report you owned end to end. |
 | 6 | [Earning a Professional Credential](https://roadmates.co/roadmaps/financial-analyst/earning-a-professional-credential?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | An official pass certificate for a credential exam such as CFA Level I. |
 
-## Free resources
+## Phase by phase
 
-- [Wharton Business Foundations (Coursera)](https://www.coursera.org/specializations/wharton-business-foundations) (Course, phase 1)
-- [SEC EDGAR Filing Search](https://www.sec.gov/search-filings) (Tool, phase 2)
-- [Aswath Damodaran on Valuation (YouTube)](https://www.youtube.com/@AswathDamodaranonValuation) (Video, phase 3)
+### 1. Learning Accounting and Finance Fundamentals
+
+Studying financial accounting, corporate finance, and how the three financial statements link together, through a degree, coursework, or self-study. By the end, the person can read a 10-K and explain how a transaction flows through the income statement, balance sheet, and cash flow statement.
+
+**Typical time:** 3–6 months · **Done when:** A transcript or course certificate covering financial accounting and corporate finance.
+
+**Resources:**
+
+- [Wharton Business Foundations (Coursera)](https://www.coursera.org/specializations/wharton-business-foundations) (Course)
+- [MIT OpenCourseWare 15.401 Finance Theory I](https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/) (Course)
+- [Khan Academy – Finance and Capital Markets](https://www.khanacademy.org/economics-finance-domain/core-finance) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/financial-analyst/learning-accounting-and-finance-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Excel Financial Models
+
+Practicing hands-on Excel modeling: building three-statement models, DCF valuations, and comparable company analyses from real company filings. Produces at least two complete, error-checked models of public companies.
+
+**Typical time:** 2–3 months · **Done when:** A shared Excel file of a full three-statement and DCF model of a public company.
+
+**Resources:**
+
+- [Financial Modeling World Cup](https://fmworldcup.com/)
+- [SEC EDGAR Filing Search](https://www.sec.gov/search-filings) (Tool)
+- [Mergers & Inquisitions / Breaking Into Wall Street (YouTube)](https://www.youtube.com/financialmodeling) (Video)
+- [Investment Banking: Valuation, LBOs, M&A (Rosenbaum & Pearl, Wiley)](https://books.wiley.com/titles/9780470442203/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/financial-analyst/building-excel-financial-models?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Publishing Equity Research Write-ups
+
+Applying the models to form and defend investment views, writing short research reports with a thesis, valuation, and risks. This builds a portfolio that shows analytical judgment, not just mechanical skill.
+
+**Typical time:** 1–2 months · **Done when:** A link to a portfolio of 2–3 published stock pitch or research reports.
+
+**Resources:**
+
+- [Valuation: Measuring and Managing the Value of Companies (McKinsey, Wiley)](https://www.wiley.com/en-us/Valuation:+Measuring+and+Managing+the+Value+of+Companies,+University+Edition,+8th+Edition-p-9781394279487) (Book)
+- [Become a Seeking Alpha Analyst](https://about.seekingalpha.com/become-an-analyst)
+- [Aswath Damodaran on Valuation (YouTube)](https://www.youtube.com/@AswathDamodaranonValuation) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/financial-analyst/publishing-equity-research-write-ups?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing Internships or Interviews
+
+Networking with analysts, tailoring a resume, and drilling technical and case interview questions on accounting, valuation, and market topics. Completes modeling tests and superdays to secure an internship or full-time analyst offer.
+
+**Typical time:** 2–4 months · **Done when:** A signed offer letter for a financial analyst role or internship.
+
+**Resources:**
+
+- [Breaking Into Wall Street](https://breakingintowallstreet.com/) (Course)
+- [Wall Street Oasis Free Online Classes](https://www.wallstreetoasis.com/courses/free-online-classes) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/financial-analyst/landing-internships-or-interviews?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Producing Analysis on the Job
+
+Doing the day-to-day work: building budgets and forecasts, variance analysis, updating models, and preparing decks for managers or clients. Proves the ability to deliver accurate, on-time analysis that informs real decisions.
+
+**Typical time:** 12–24 months · **Done when:** A positive performance review or manager-approved forecast/report you owned end to end.
+
+**Resources:**
+
+- [Corporate Finance Institute (CFI)](https://corporatefinanceinstitute.com/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/financial-analyst/producing-analysis-on-the-job?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Earning a Professional Credential
+
+Studying for and passing a recognized credential such as the CFA, FMVA, or a local accounting qualification while working, to deepen expertise and support promotion. Ends with exam passes that signal advanced competence.
+
+**Typical time:** 6–12 months · **Done when:** An official pass certificate for a credential exam such as CFA Level I.
+
+**Resources:**
+
+- [Corporate Finance Institute – FMVA](https://corporatefinanceinstitute.com/) (Doc)
+- [CFA Program – CFA Institute](https://www.cfainstitute.org/programs/cfa-program) (Doc)
+- [AICPA – CPA Exam Toolkit](https://www.aicpa-cima.com/resources/toolkit/cpa-exam) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/financial-analyst/earning-a-professional-credential?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

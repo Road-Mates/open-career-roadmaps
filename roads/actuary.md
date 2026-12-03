@@ -15,11 +15,79 @@
 | 4 | [Working While Sitting Exams](https://roadmates.co/roadmaps/actuary/working-while-sitting-exams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–5 years | Associate-level designation certificate or listing in the actuarial body's member directory. |
 | 5 | [Completing Fellowship and Professionalism](https://roadmates.co/roadmaps/actuary/completing-fellowship-and-professionalism?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 years | Fellowship certificate from the actuarial body (e.g., FSA, FCAS or FIA). |
 
-## Free resources
+## Phase by phase
 
-- [Becoming an Actuary (American Academy of Actuaries)](https://actuary.org/becoming-an-actuary/) (Doc, phase 1)
-- [SOA Financial Mathematics (FM) Exam](https://www.soa.org/education/exam-req/edu-exam-fm-detail/) (Doc, phase 2)
-- [SOA Predictive Analytics (PA) Exam](https://www.soa.org/education/exam-req/edu-exam-pa-detail/) (Doc, phase 3)
+### 1. Building Quantitative Foundations
+
+Studying calculus, linear algebra, probability, statistics and introductory economics, typically through a math, statistics or actuarial science degree. The result is a transcript or coursework record showing strong quantitative ability that employers and exam bodies expect.
+
+**Typical time:** 1–4 years · **Done when:** Transcript showing completed calculus, probability and statistics courses with strong grades.
+
+**Resources:**
+
+- [Becoming an Actuary (American Academy of Actuaries)](https://actuary.org/becoming-an-actuary/) (Doc)
+- [MIT OCW 18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actuary/building-quantitative-foundations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Passing Preliminary Actuarial Exams
+
+Self-studying with manuals and timed practice problems to pass the first one or two professional exams, such as probability and financial mathematics (for example, SOA Exams P and FM in the US or the IFoA CS/CM papers in the UK). Passing exams before job hunting is the main signal entry-level employers screen for.
+
+**Typical time:** 6–12 months · **Done when:** Official exam pass letter or exam body record showing two passed preliminary exams.
+
+**Resources:**
+
+- [SOA Financial Mathematics (FM) Exam](https://www.soa.org/education/exam-req/edu-exam-fm-detail/) (Doc)
+- [SOA Exam Schedule](https://www.soa.org/education/exam-schedule/) (Doc)
+- [SOA Probability (P) Exam](https://www.soa.org/education/exam-req/edu-exam-p-detail/) (Doc)
+- [Actuarial Outpost forum](https://www.actuarialoutpost.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actuary/passing-preliminary-actuarial-exams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Landing Actuarial Internship/analyst Role
+
+Learning Excel, SQL and a language like R or Python, and building a small modeling project such as a loss reserving or mortality analysis. Applying to and interviewing for actuarial internships or entry-level analyst roles at insurers, pension firms or consultancies, ending with a signed offer.
+
+**Typical time:** 3–6 months · **Done when:** Signed offer letter for an actuarial analyst or internship position.
+
+**Resources:**
+
+- [SOA Predictive Analytics (PA) Exam](https://www.soa.org/education/exam-req/edu-exam-pa-detail/) (Doc)
+- [chainladder-python (CAS reserving library)](https://github.com/casact/chainladder-python) (Tool)
+- [CAS Monograph No. 1: Stochastic Loss Reserving](https://www.casact.org/monograph/cas-monograph-no-1) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actuary/landing-actuarial-internship-analyst-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Working While Sitting Exams
+
+Doing day-to-day pricing, reserving or valuation work under supervision while using employer study leave to pass the remaining exams and modules toward associate level. This produces both practical experience and the associate-level credential, for example ASA, ACAS or the IFoA associate qualification.
+
+**Typical time:** 3–5 years · **Done when:** Associate-level designation certificate or listing in the actuarial body's member directory.
+
+**Resources:**
+
+- [Casualty Actuarial Society](https://www.casact.org/) (Doc)
+- [Loss Models: From Data to Decisions (Klugman, Panjer, Willmot)](https://www.wiley.com/en-us/shop/general-introductory-statistics/loss-models-from-data-to-decisions-book-solutions-manual-set-5th-edition-p-9781119538080) (Book)
+- [SOA Fundamentals of Actuarial Practice (FAP) Course](https://www.soa.org/education/exam-req/edu-module-fap-detail/) (Doc)
+- [Actuarial Outpost forum](https://www.actuarialoutpost.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actuary/working-while-sitting-exams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Completing Fellowship and Professionalism
+
+Taking advanced specialty exams in a chosen track such as life, health, pensions or P&C, completing professionalism courses and meeting required supervised experience. This shifts the work toward owning models, signing off analyses and advising on business decisions, culminating in full fellowship.
+
+**Typical time:** 2–4 years · **Done when:** Fellowship certificate from the actuarial body (e.g., FSA, FCAS or FIA).
+
+**Resources:**
+
+- [CAS Monograph No. 3](https://www.casact.org/monograph/cas-monograph-no-3) (Doc)
+- [FSA Flexible Pathway and Courses](https://fsa2025.soa.org/flexible-pathway/) (Doc)
+- [CAS Syllabus of Basic Education](https://www.casact.org/sites/default/files/2025-01/2025_SOBE.pdf) (Doc)
+- [Fellow of the Society of Actuaries (FSA)](https://www.soa.org/education/fsa/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/actuary/completing-fellowship-and-professionalism?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -75,8 +75,9 @@ VALID_BODY = {
 
 
 def tables(road_on=True):
-    res = lambda i, ph, t, kind: {"id": f"r{i}", "template_phase_id": ph, "title": t, "url": f"https://ex.com/{t}",  # noqa: E731
-                                  "resource_type": kind, "created_at": f"2026-01-0{i}"}
+    res = lambda i, ph, t, kind, road="t1", url=None, note=None: {  # noqa: E731
+        "id": f"r{i}", "goal_template_id": road, "template_phase_id": ph, "title": t, "url": url or f"https://ex.com/{t}",
+        "resource_type": kind, "note": note, "created_at": f"2026-01-0{i}"}
     return {
         "feature_flags": [{"key": "road", "enabled": road_on}, {"key": "resources", "enabled": False}],
         "goal_templates": [
@@ -85,14 +86,18 @@ def tables(road_on=True):
             {"id": "t3", "canonical_name": "empty road", "slug": "empty-road", "category": "tech-data"},
         ],
         "template_phases": [
-            {"id": "p2", "template_id": "t1", "name": "shipping LLM apps", "typical_duration": "2 months", "proof_needed": "A live app.", "order_index": 1},
-            {"id": "p1", "template_id": "t1", "name": "learning python", "typical_duration": "3 months", "proof_needed": "A repo.", "order_index": 0},
-            {"id": "p3", "template_id": "t2", "name": "volunteering", "typical_duration": None, "proof_needed": None, "order_index": 0},
+            {"id": "p2", "template_id": "t1", "name": "shipping LLM apps", "typical_duration": "2 months", "proof_needed": "A live app.",
+             "description": "Ship it.", "common_bottlenecks": [{"text": "Scope creep"}, "Evals", {"what": "Cost"}, 3, ""], "order_index": 1},
+            {"id": "p1", "template_id": "t1", "name": "learning python", "typical_duration": "3 months", "proof_needed": "A repo.",
+             "description": " Learn it. ", "common_bottlenecks": [], "order_index": 0},
+            {"id": "p3", "template_id": "t2", "name": "volunteering", "typical_duration": None, "proof_needed": None,
+             "description": None, "common_bottlenecks": None, "order_index": 0},
         ],
         "phase_resources": [
-            res(1, "p1", "book", "book"), res(2, "p1", "docs", "doc"), res(3, "p1", "course", "course"),
-            res(4, "p1", "video", "video"), res(5, "p1", "fifth", "tool"),
-            res(6, "p2", "tool", "tool"),
+            res(5, "p1", "fifth", "tool", note=" Free. "), res(1, "p1", "book", "book"), res(2, "p1", "docs", "doc"),
+            res(3, "p1", "course", "course"), res(4, "p1", "video", "video"),
+            res(6, "p2", "tool", "tool"), res(7, "p2", "bad link", None, url="javascript:alert(1)"),
+            res(8, None, "whole road", "doc"),
         ],
         "road_articles": [{"template_id": "t1", "body": VALID_BODY}, {"template_id": "t2", "body": {"opening": "not a list"}}],
     }
@@ -111,8 +116,15 @@ class Build(unittest.TestCase):
         self.assertEqual(ai["summary"], "Two phases, from learning python to shipping LLM apps.")
         self.assertEqual(ai["guide_url"], "https://roadmates.co/roadmaps/ai-engineer/how-to-become")
         self.assertIsNone(data["roads"][1]["guide_url"])
-        # No book; spread across phases first; only the 4 the road page shows per phase; at most 3.
-        self.assertEqual([(r["title"], r["phase"]) for r in ai["resources"]], [("docs", 1), ("tool", 2), ("course", 1)])
+        # Every official resource, untrimmed, per phase, oldest first: books too, five in a phase, no cap.
+        p1, p2 = ai["phases"]
+        self.assertEqual([r["title"] for r in p1["resources"]], ["book", "docs", "course", "video", "fifth"])
+        self.assertEqual(p1["resources"][-1], {"title": "fifth", "url": "https://ex.com/fifth", "type": "tool", "note": "Free."})
+        self.assertEqual(p2["resources"][1], {"title": "bad link", "url": None, "type": None, "note": None})  # never an unsafe href
+        self.assertEqual(ai["road_resources"], [{"title": "whole road", "url": "https://ex.com/whole road", "type": "doc", "note": None}])
+        self.assertEqual((p1["description"], p2["description"]), ("Learn it.", "Ship it."))
+        self.assertEqual(p2["sticking_points"], ["Scope creep", "Evals", "Cost"])
+        self.assertEqual(data["roads"][1]["phases"][0]["sticking_points"], [])
         self.assertEqual(data["categories"], [{"slug": "tech-data", "label": "Tech & Data", "roads": 1},
                                               {"slug": "education", "label": "Education & Academia", "roads": 1}])
 
@@ -215,6 +227,16 @@ class Render(unittest.TestCase):
         self.assertIn("tutorial hell", after)
         self.assertIn("| 4 months |", after)
         self.assertEqual(render.plan(self.data)[f], after)  # idempotent
+
+    def test_road_file_has_every_phase_and_resource(self):
+        files = render.plan(self.data)
+        text = files[self.tmp / "roads" / "ai-engineer.md"]
+        for needle in ["### 1. Learning Python", "Learn it.", "**Done when:** A repo.", "- [book](https://ex.com/book) (Book)",
+                       "- [fifth](https://ex.com/fifth) (Tool): Free.", "- bad link", "**Where people get stuck:**",
+                       "- Scope creep", "## Resources for the whole road"]:
+            self.assertIn(needle, text)
+        self.assertNotIn("javascript:", text)
+        self.assertEqual(text.count("](https://ex.com/"), 7)  # 6 linked phase resources + the road's one
 
     def test_readme_prose_is_kept(self):
         self.write(render.plan(self.data))

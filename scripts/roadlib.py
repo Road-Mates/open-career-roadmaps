@@ -26,10 +26,9 @@ CATEGORIES = [
 ]
 _ORDER = {c["slug"]: i for i, c in enumerate(CATEGORIES)}
 
-# Resources: the road page shows the first 4 official resources of a phase (OFFICIAL_RESOURCES_PER_PHASE). "Free"
-# keeps the types that are openable at no cost; books are usually paid, a person or "other" is not a resource to open.
-RESOURCES_SHOWN_PER_PHASE = 4
-FREE_TYPES = {"doc", "course", "video", "podcast", "community", "tool", "article"}
+# Resource types as roadmates.co labels them (src/lib/phase-resource-display.ts); "other" and none have no label.
+RESOURCE_TYPE_LABELS = {"doc": "Doc", "course": "Course", "video": "Video", "podcast": "Podcast", "community": "Community",
+                        "person": "Person", "book": "Book", "tool": "Tool", "article": "Article"}
 
 UTM_GITHUB = "utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps"
 UTM_PAGES = "utm_source=github-pages&utm_medium=referral&utm_campaign=open-roadmaps"

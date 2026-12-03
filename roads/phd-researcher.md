@@ -16,11 +16,83 @@
 | 5 | [Generating Original Research Results](https://roadmates.co/roadmaps/phd-researcher/generating-original-research-results?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–3 years | A link to a peer-reviewed paper or accepted conference publication. |
 | 6 | [Writing and Defending Dissertation](https://roadmates.co/roadmaps/phd-researcher/writing-and-defending-dissertation?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Your final deposited dissertation or a letter confirming a successful defense. |
 
-## Free resources
+## Phase by phase
 
-- [How to Read a Paper (S. Keshav)](https://web.stanford.edu/class/cs114/reading-keshav.pdf) (Article, phase 1)
-- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) (Doc, phase 2)
-- [MIT OpenCourseWare](https://ocw.mit.edu/) (Course, phase 3)
+### 1. Assisting on Undergraduate Research
+
+Joining a lab or faculty project as an assistant, running experiments, cleaning data, or reviewing literature under supervision. By the end, you have a concrete research output and a mentor who can vouch for your work.
+
+**Typical time:** 6–18 months · **Done when:** A poster, thesis, or co-authored report from your research project.
+
+**Resources:**
+
+- [How to Read a Paper (S. Keshav)](https://web.stanford.edu/class/cs114/reading-keshav.pdf) (Article)
+- [NSF Research Experiences for Undergraduates (REU)](https://www.nsf.gov/funding/initiatives/reu) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/phd-researcher/assisting-on-undergraduate-research?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Securing a Funded PhD Position
+
+Identifying potential supervisors, writing a statement of purpose or research proposal, gathering recommendation letters, and taking any required exams (e.g. GRE in the US). You finish with a formal offer that includes funding or a scholarship.
+
+**Typical time:** 4–8 months · **Done when:** An official admission letter with a funding or stipend offer.
+
+**Resources:**
+
+- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) (Doc)
+- [ETS GRE Tests (official)](https://www.ets.org/gre.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/phd-researcher/securing-a-funded-phd-position?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Completing Coursework and Qualifying
+
+Taking required graduate courses, reading deeply in your field, and preparing for qualifying or comprehensive exams. You prove you have the foundational knowledge to do independent research.
+
+**Typical time:** 1–2 years · **Done when:** An official record of passing your qualifying or comprehensive exam.
+
+**Resources:**
+
+- [MIT OpenCourseWare](https://ocw.mit.edu/) (Course)
+- [How to Read a Paper (S. Keshav)](https://web.stanford.edu/class/cs114/reading-keshav.pdf) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/phd-researcher/completing-coursework-and-qualifying?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Defining and Defending Proposal
+
+Narrowing down a research question, conducting a systematic literature review, designing methods, and running pilot studies. You produce a written proposal approved by your committee.
+
+**Typical time:** 4–9 months · **Done when:** A committee-approved dissertation proposal document.
+
+**Resources:**
+
+- [PRISMA 2020 Statement for Systematic Reviews](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005924/) (Doc)
+- [Overleaf LaTeX Editor](https://www.overleaf.com/about/features-overview) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/phd-researcher/defining-and-defending-proposal?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Generating Original Research Results
+
+Running experiments, fieldwork, analysis, or proofs, iterating on failures, and writing up findings as papers. You present at conferences and submit manuscripts to peer-reviewed venues.
+
+**Typical time:** 2–3 years · **Done when:** A link to a peer-reviewed paper or accepted conference publication.
+
+**Resources:**
+
+- [Overleaf LaTeX Editor](https://www.overleaf.com/about/features-overview) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/phd-researcher/generating-original-research-results?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Writing and Defending Dissertation
+
+Synthesizing your papers and results into a coherent dissertation, revising with your supervisor's feedback, and preparing for the oral defense or viva. You finish by passing the defense and submitting the final thesis.
+
+**Typical time:** 6–12 months · **Done when:** Your final deposited dissertation or a letter confirming a successful defense.
+
+**Resources:**
+
+- [Overleaf LaTeX Editor (thesis templates)](https://www.overleaf.com/about/features-overview) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/phd-researcher/writing-and-defending-dissertation?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

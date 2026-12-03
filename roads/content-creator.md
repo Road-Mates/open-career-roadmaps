@@ -15,11 +15,78 @@
 | 4 | [Building Multiple Revenue Streams](https://roadmates.co/roadmaps/content-creator/building-multiple-revenue-streams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Media kit plus income records showing several months of creator revenue from multiple sources. |
 | 5 | [Running a Sustainable Content Business](https://roadmates.co/roadmaps/content-creator/running-a-sustainable-content-business?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | Business financials showing creator income covering living costs for 6+ consecutive months. |
 
-## Free resources
+## Phase by phase
 
-- [CapCut free video editor](https://www.capcut.com/tools/video-editor-download) (Tool, phase 1)
-- [Get started with YouTube Analytics](https://support.google.com/youtube/answer/9002587?hl=en&co=GENIE.Platform%3DDesktop) (Doc, phase 2)
-- [Get Involved with the YouTube Community](https://www.youtube.com/creators/grow/get-involved/) (Doc, phase 3)
+### 1. Publishing Experimental Content Weekly
+
+Picking one or two platforms and posting on a fixed schedule across several topics and formats to learn the tools and discover what you enjoy making. By the end you have a body of published work and a sense of which niche and format fit you.
+
+**Typical time:** 2–3 months · **Done when:** A channel or profile link showing 20+ published pieces posted over consecutive weeks.
+
+**Resources:**
+
+- [Show Your Work! by Austin Kleon](https://austinkleon.com/show-your-work/) (Book)
+- [CapCut free video editor](https://www.capcut.com/tools/video-editor-download) (Tool)
+- [YouTube Creators (official getting-started hub)](https://www.youtube.com/creators/) (Doc)
+- [DaVinci Resolve (free video editor)](https://www.blackmagicdesign.com/products/davinciresolve) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/content-creator/publishing-experimental-content-weekly?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Narrowing Niche and Format
+
+Stopping the scattershot posting and committing to one niche, one core format and a recognizable style. You study your analytics and competitors and iterate on hooks, thumbnails and structure to find what retains viewers.
+
+**Typical time:** 3–6 months · **Done when:** Analytics screenshot showing a repeatable format with retention or engagement above your early baseline.
+
+**Resources:**
+
+- [Get started with YouTube Analytics](https://support.google.com/youtube/answer/9002587?hl=en&co=GENIE.Platform%3DDesktop) (Doc)
+- [Ali Abdaal YouTube channel](https://www.youtube.com/@aliabdaal) (Video)
+- [Paddy Galloway – YouTube Expert Breakdown](https://www.youtube.com/watch?v=WpghnKjBBG8) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/content-creator/narrowing-niche-and-format?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Growing an Engaged Audience
+
+Scaling output of the proven format, collaborating with peers, repurposing across platforms and replying to your community. You stop tinkering with what to make and focus on volume, consistency and distribution until growth compounds.
+
+**Typical time:** 6–12 months · **Done when:** Profile link showing a sustained follower milestone (e.g. 10k) with steady monthly growth.
+
+**Resources:**
+
+- [Get Involved with the YouTube Community](https://www.youtube.com/creators/grow/get-involved/) (Doc)
+- [Creator Science with Jay Clouse](https://podcasts.apple.com/us/podcast/creator-science-with-jay-clouse/id1498801064) (Podcast)
+- [The Colin and Samir Show](https://open.spotify.com/show/5QaSbbv2eD4SFrlFR6IyY7) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/content-creator/growing-an-engaged-audience?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building Multiple Revenue Streams
+
+Turning attention into income through platform monetization, brand sponsorships, affiliate links and your own products or memberships. You pitch brands, create a media kit, set rates and track earnings against your time.
+
+**Typical time:** 6–12 months · **Done when:** Media kit plus income records showing several months of creator revenue from multiple sources.
+
+**Resources:**
+
+- [YouTube Partner Program overview & eligibility](https://support.google.com/youtube/answer/72851?hl=en&co=GENIE.Platform%3DAndroid) (Doc)
+- [1,000 True Fans by Kevin Kelly](https://kk.org/thetechnium/1000-true-fans/) (Article)
+- [FTC Disclosures 101 for Social Media Influencers](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/content-creator/building-multiple-revenue-streams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Running a Sustainable Content Business
+
+Transitioning to full-time by systematizing production, delegating editing or management, and owning direct channels like an email list. You operate as a business with budgets, contracts and a reliable publishing pipeline that doesn't depend on you doing everything.
+
+**Typical time:** Ongoing · **Done when:** Business financials showing creator income covering living costs for 6+ consecutive months.
+
+**Resources:**
+
+- [Content Inc. by Joe Pulizzi](https://openlibrary.org/books/OL27199825M/Content_Inc) (Book)
+- [Justin Welsh (The Saturday Solopreneur newsletter)](https://thejustinwelsh.substack.com/) (Person)
+- [Creator Science Podcast](https://podcast.creatorscience.com/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/content-creator/running-a-sustainable-content-business?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

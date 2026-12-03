@@ -18,11 +18,117 @@
 | 7 | [Querying Agents or Self-publishing](https://roadmates.co/roadmaps/writer/querying-agents-or-self-publishing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–18 months | An agent offer email or a live retail link to your published book. |
 | 8 | [Building a Sustained Publishing Career](https://roadmates.co/roadmaps/writer/building-a-sustained-publishing-career?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A second published or contracted book and a mailing list dashboard. |
 
-## Free resources
+## Phase by phase
 
-- [Writing Excuses podcast](https://writingexcuses.com/) (Podcast, phase 1)
-- [Brandon Sanderson Lecture #3: Plot Part 2](https://www.youtube.com/watch?v=Qgbsz7Gnrd8) (Video, phase 2)
-- [Critique Circle online writing workshop](https://www.critiquecircle.com/) (Community, phase 3)
+### 1. Building a Daily Writing Habit
+
+Writing every day on a fixed schedule, producing short pieces and exercises while reading widely in your chosen genre. By the end you have proven you can sustain output and have a pile of raw drafts.
+
+**Typical time:** 2–3 months · **Done when:** A writing log or folder showing 60+ days of dated drafts.
+
+**Resources:**
+
+- [Writing Excuses podcast](https://writingexcuses.com/) (Podcast)
+- [On Writing: A Memoir of the Craft by Stephen King](https://www.simonandschuster.com/books/On-Writing/Stephen-King/9780743563376) (Book)
+- [Bird by Bird by Anne Lamott](https://www.penguinrandomhouse.com/books/97395/bird-by-bird-by-anne-lamott/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/building-a-daily-writing-habit?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Finishing Complete Short Stories
+
+Shifting from fragments to taking stories from idea to final draft, learning structure, endings, and revision. You produce several polished, complete short stories.
+
+**Typical time:** 3–6 months · **Done when:** A folder of five revised, complete short stories.
+
+**Resources:**
+
+- [A Swim in a Pond in the Rain by George Saunders](https://www.penguinrandomhouse.com/books/609280/a-swim-in-a-pond-in-the-rain-by-george-saunders/) (Book)
+- [Brandon Sanderson Lecture #3: Plot Part 2](https://www.youtube.com/watch?v=Qgbsz7Gnrd8) (Video)
+- [Writing Excuses on Apple Podcasts](https://podcasts.apple.com/us/podcast/writing-excuses/id990871441) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/finishing-complete-short-stories?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Getting Critique and Revising
+
+Joining a workshop or critique group, swapping manuscripts, and rewriting based on feedback instead of writing alone. You learn to diagnose your own weaknesses and produce markedly stronger revisions.
+
+**Typical time:** 2–4 months · **Done when:** Marked-up critique notes alongside the revised drafts they produced.
+
+**Resources:**
+
+- [Critique Circle online writing workshop](https://www.critiquecircle.com/) (Community)
+- [Brandon Sanderson Lecture #9: Characters](https://www.youtube.com/watch?v=1NCiuI6F5O0) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/getting-critique-and-revising?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Submitting to Literary Markets
+
+Researching magazines and contests, formatting manuscripts, sending submissions, and tracking rejections while continuing to revise. The goal is a first acceptance that proves your work meets editorial standards.
+
+**Typical time:** 6–12 months · **Done when:** A link to a published story or an acceptance email from a magazine.
+
+**Resources:**
+
+- [Proper Manuscript Format by William Shunn](https://www.shunn.net/format/) (Doc)
+- [The Submission Grinder](https://thegrinder.diabolicalplots.com/) (Tool)
+- [Writer Beware (SFWA)](https://sfwa.org/other-resources/writer-beware/about/) (Doc)
+- [Poets & Writers Literary Magazines Database](https://www.pw.org/literary_magazines) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/submitting-to-literary-markets?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Drafting a Full-length Manuscript
+
+Committing to a single long project, outlining and writing a complete novel or collection through to the end. You produce a finished first draft of book length.
+
+**Typical time:** 6–12 months · **Done when:** A complete first-draft manuscript file of 70,000+ words.
+
+**Resources:**
+
+- [Brandon Sanderson Lecture #5: Worldbuilding Part One](https://www.youtube.com/watch?v=ATNvOk5rIJA) (Video)
+- [Save the Cat! Writes a Novel by Jessica Brody](https://www.penguinrandomhouse.com/books/554039/save-the-cat-writes-a-novel-by-jessica-brody/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/drafting-a-full-length-manuscript?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Revising the Manuscript to Submission-ready
+
+Stopping new drafting to restructure, rewrite, and line-edit the book, using beta readers to test it. You end with a polished manuscript ready for agents or self-publishing.
+
+**Typical time:** 4–8 months · **Done when:** A final manuscript file plus beta reader feedback summaries.
+
+**Resources:**
+
+- [Self-Editing for Fiction Writers by Renni Browne & Dave King](https://books.google.com/books/about/Self_editing_for_Fiction_Writers.html?id=mJgkAAAAMAAJ) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/revising-the-manuscript-to-submission-ready?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Querying Agents or Self-publishing
+
+Writing a query letter and synopsis and querying agents, or alternatively commissioning a cover, editing, and launching the book yourself. You prove the book can reach readers through a publishing path.
+
+**Typical time:** 6–18 months · **Done when:** An agent offer email or a live retail link to your published book.
+
+**Resources:**
+
+- [Writer Beware: Self-Publishing](https://sfwa.org/other-resources/writer-beware/pod/) (Doc)
+- [ALLi Self-Publishing Advice Center](https://selfpublishingadvice.org/) (Article)
+- [Writer Beware: Literary Agents](https://www.sfwa.org/other-resources/for-authors/writer-beware/agents/) (Doc)
+- [QueryTracker](https://querytracker.net/help/about/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/querying-agents-or-self-publishing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 8. Building a Sustained Publishing Career
+
+Writing the next book while marketing existing work, growing a reader mailing list, and meeting deadlines. You demonstrate repeatable output and a growing readership.
+
+**Typical time:** 1–3 years · **Done when:** A second published or contracted book and a mailing list dashboard.
+
+**Resources:**
+
+- [The Authors Guild](https://authorsguild.org/) (Community)
+- [The Creative Penn Podcast](https://www.thecreativepenn.com/podcasts/) (Podcast)
+- [Alliance of Independent Authors](https://www.allianceindependentauthors.org/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/writer/building-a-sustained-publishing-career?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

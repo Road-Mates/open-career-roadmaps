@@ -15,11 +15,73 @@
 | 4 | [Immersing in Native Media](https://roadmates.co/roadmaps/korean-speaker/immersing-in-native-media?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A TOPIK II level 4 score report or log of 300+ hours of native content watched without subtitles. |
 | 5 | [Living Through Korean Daily](https://roadmates.co/roadmaps/korean-speaker/living-through-korean-daily?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A TOPIK II level 5–6 certificate or a recorded Korean presentation on a complex topic. |
 
-## Free resources
+## Phase by phase
 
-- [Talk To Me In Korean Podcast](https://podcasts.apple.com/us/podcast/talk-to-me-in-korean/id351065142) (Podcast, phase 1)
-- [Real-Life Korean Conversations For Beginners (podcast)](https://podcasts.apple.com/us/podcast/real-life-korean-conversations-for-beginners/id1456327498) (Podcast, phase 3)
-- [Language Reactor (Netflix/YouTube dual subtitles)](https://www.languagereactor.com/) (Tool, phase 4)
+### 1. Drilling Hangul and Sounds
+
+Learning to read and write Hangul and practicing pronunciation of consonants, vowels, batchim and sound-change rules out loud. By the end, the person can read any Korean text aloud accurately, even without understanding it.
+
+**Typical time:** 2–3 weeks · **Done when:** A recording of yourself reading a Korean paragraph aloud with correct pronunciation.
+
+**Resources:**
+
+- [Talk To Me In Korean Podcast](https://podcasts.apple.com/us/podcast/talk-to-me-in-korean/id351065142) (Podcast)
+- [How to Study Korean – Unit 0: Learn How to Read Hangul](https://www.howtostudykorean.com/unit0/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/korean-speaker/drilling-hangul-and-sounds?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Core Vocabulary and Grammar
+
+Studying daily with a textbook or course and spaced-repetition flashcards to acquire the top 1,500–2,000 words, polite speech endings and basic particles and verb conjugations. They produce simple sentences about themselves and their daily life and can follow slow learner content.
+
+**Typical time:** 4–6 months · **Done when:** A TOPIK I score report or a completed beginner textbook series with flashcard stats.
+
+**Resources:**
+
+- [Talk To Me In Korean Podcast](https://podcasts.apple.com/us/podcast/talk-to-me-in-korean/id351065142) (Podcast)
+- [Anki – spaced-repetition flashcards](https://apps.ankiweb.net/) (Tool)
+- [Guide to studying Korean online with King Sejong Institute (Korea.net)](https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=184158) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/korean-speaker/building-core-vocabulary-and-grammar?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Speaking With Live Partners
+
+Shifting from solo study to regular conversation with tutors or language-exchange partners several times a week, forcing real-time sentence production and listening. By the end, they can hold a 30-minute everyday conversation with mistakes but no breakdowns.
+
+**Typical time:** 4–6 months · **Done when:** A recorded 30-minute unscripted Korean conversation with a native speaker.
+
+**Resources:**
+
+- [Real-Life Korean Conversations For Beginners (podcast)](https://podcasts.apple.com/us/podcast/real-life-korean-conversations-for-beginners/id1456327498) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/korean-speaker/speaking-with-live-partners?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Immersing in Native Media
+
+Replacing learner materials with native dramas, podcasts, YouTube, webtoons and news, mining unknown words and shadowing speech to master casual speech, honorifics and natural phrasing. They prove they can understand native content without subtitles for most of the meaning.
+
+**Typical time:** 6–12 months · **Done when:** A TOPIK II level 4 score report or log of 300+ hours of native content watched without subtitles.
+
+**Resources:**
+
+- [Language Reactor (Netflix/YouTube dual subtitles)](https://www.languagereactor.com/) (Tool)
+- [Talk To Me In 100% Korean](https://podcasts.apple.com/us/podcast/talk-to-me-in-100-korean/id1500848034) (Podcast)
+- [IYAGI – Natural Korean Conversations For Learners](https://podcasts.apple.com/us/podcast/iyagi-natural-korean-conversations-for-learners/id1313678234) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/korean-speaker/immersing-in-native-media?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Living Through Korean Daily
+
+Using Korean as a working language: in a job, study abroad, community or long stay where most interactions happen in Korean, while refining register, idioms and fluency on complex topics. They end able to discuss abstract and professional subjects naturally and be taken for a highly competent speaker.
+
+**Typical time:** 1–2 years · **Done when:** A TOPIK II level 5–6 certificate or a recorded Korean presentation on a complex topic.
+
+**Resources:**
+
+- [Talk To Me In 100% Korean](https://podcasts.apple.com/us/podcast/talk-to-me-in-100-korean/id1500848034) (Podcast)
+- [National Institute of Korean Language](https://www.korean.go.kr/front_eng/main.do) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/korean-speaker/living-through-korean-daily?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

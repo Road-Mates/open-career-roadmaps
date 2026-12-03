@@ -16,11 +16,86 @@
 | 5 | [Leading a First Unit](https://roadmates.co/roadmaps/military-officer/leading-a-first-unit?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A signed officer evaluation report rating performance in the first leadership billet. |
 | 6 | [Running Staff and Company Command](https://roadmates.co/roadmaps/military-officer/running-staff-and-company-command?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 years | A promotion order to captain/lieutenant or equivalent plus a command evaluation report. |
 
-## Free resources
+## Phase by phase
 
-- [GoArmy: Find Your Path to Becoming an Officer](https://www.goarmy.com/careers-and-jobs/find-your-path) (Doc, phase 1)
-- [Army ROTC (official)](https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc) (Doc, phase 2)
-- [ADP 6-22 Army Leadership and the Profession](https://irp.fas.org/doddir/army/adp6_22.pdf) (Doc, phase 3)
+### 1. Meeting Commissioning Eligibility Requirements
+
+Completing or nearly completing a bachelor's degree, raising fitness scores, and clearing medical and background screening. The person proves they meet age, citizenship, education and health standards for a commissioning source.
+
+**Typical time:** 3–12 months · **Done when:** A passed medical qualification letter or official fitness test score sheet.
+
+**Resources:**
+
+- [GoArmy: Find Your Path to Becoming an Officer](https://www.goarmy.com/careers-and-jobs/find-your-path) (Doc)
+- [DoD Medical Examination Review Board (DoDMERB)](https://www.dha.mil/dodmerb) (Doc)
+- [Army Fitness Test (official)](https://www.army.mil/aft/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/military-officer/meeting-commissioning-eligibility-requirements?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Competing for a Commissioning Slot
+
+Applying to an academy, officer training program, or university cadet program, sitting aptitude tests, gathering recommendations and interviewing before selection boards. Ends with a formal offer or acceptance into a commissioning pipeline.
+
+**Typical time:** 3–9 months · **Done when:** An acceptance or selection letter from an academy, ROTC-type program, or officer candidate school.
+
+**Resources:**
+
+- [Army ROTC (official)](https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc) (Doc)
+- [Army ROTC Scholarships](https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc/scholarships) (Doc)
+- [Air Force ROTC Academic Standards](https://www.afrotc.com/what-it-takes/academic/) (Doc)
+- [AFOQT Information Pamphlet (AFPC)](https://access.afpc.af.mil/pcsmdmz/a_AFOQT%20Pamphlet%202014_20150825.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/military-officer/competing-for-a-commissioning-slot?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Surviving Initial Officer Training
+
+Living under the stress of officer candidate school, academy, or cadet training: drill, field exercises, leadership evaluations, and academic tests on military law and tactics. The person proves they can lead peers under pressure and earns a commission.
+
+**Typical time:** 3 months–4 years · **Done when:** A commissioning certificate or oath of office document.
+
+**Resources:**
+
+- [ADP 6-22 Army Leadership and the Profession](https://irp.fas.org/doddir/army/adp6_22.pdf) (Doc)
+- [Army Leadership Doctrine guide (CARL, CGSC)](https://carlcgsc.libguides.com/c.php?g=896217&p=8995522) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/military-officer/surviving-initial-officer-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Mastering Branch Technical Training
+
+Attending the branch or specialty basic course, such as infantry, logistics, aviation or intelligence, learning the specific technical and tactical skills of the job. Ends with qualification in a military occupational specialty.
+
+**Typical time:** 3–18 months · **Done when:** A branch basic course graduation certificate or specialty qualification badge.
+
+**Resources:**
+
+- [Center for Army Lessons Learned](https://www.army.mil/article/152822/center_for_army_lessons_learned_celebrates_30_years_of_service_to_the_army) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/military-officer/mastering-branch-technical-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Leading a First Unit
+
+Serving as platoon leader, division officer or equivalent, responsible for the training, welfare and readiness of a small team. The person builds a track record through exercises, inspections or deployments and receives formal performance evaluations.
+
+**Typical time:** 1–3 years · **Done when:** A signed officer evaluation report rating performance in the first leadership billet.
+
+**Resources:**
+
+- [Platoon Leader by James R. McDonough](https://en.wikipedia.org/wiki/Platoon_Leader_(memoir)) (Book)
+- [From The Green Notebook Podcast](https://podcasts.apple.com/us/podcast/from-the-green-notebook/id1537731886) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/military-officer/leading-a-first-unit?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Running Staff and Company Command
+
+Moving into staff planning roles and then commanding a larger unit, handling budgets, operations orders, discipline and mission planning. Completes career-level professional military education and earns promotion to mid-grade rank.
+
+**Typical time:** 3–6 years · **Done when:** A promotion order to captain/lieutenant or equivalent plus a command evaluation report.
+
+**Resources:**
+
+- [FM 5-0 Planning and Orders Production](https://www.elon.edu/assets/docs/rotc/FM%205-0%20Army%20Planning%20and%20Orders%20Production%20.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/military-officer/running-staff-and-company-command?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

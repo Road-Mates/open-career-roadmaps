@@ -17,11 +17,103 @@
 | 6 | [Responding to Processing Requests](https://roadmates.co/roadmaps/visa-applicant/responding-to-processing-requests?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2 weeks–6 months | The official decision letter or passport visa vignette or e-visa grant notice. |
 | 7 | [Entering and Activating Status](https://roadmates.co/roadmaps/visa-applicant/entering-and-activating-status?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 weeks | Entry stamp or residence permit card showing your activated immigration status. |
 
-## Free resources
+## Phase by phase
 
-- [U.S. Other Visa Categories (travel.state.gov)](https://travel.state.gov/content/travel/en/us-visas/other-visa-categories.html) (Doc, phase 1)
-- [UK Skilled Worker visa overview (GOV.UK)](https://www.gov.uk/skilled-worker-visa) (Doc, phase 2)
-- [U.S. Visa Forms (travel.state.gov)](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms.html) (Doc, phase 3)
+### 1. Identifying the Right Visa
+
+Researching the destination country's official immigration site to match your purpose (work, study, family, visit) to a specific visa category and confirming you meet its eligibility rules. You end with a chosen category and an official checklist of required documents and fees.
+
+**Typical time:** 1–2 weeks · **Done when:** A saved official checklist for your chosen visa category, with each eligibility rule marked as met.
+
+**Resources:**
+
+- [U.S. Other Visa Categories (travel.state.gov)](https://travel.state.gov/content/travel/en/us-visas/other-visa-categories.html) (Doc)
+- [Check if you need a visa or eTA to travel to Canada (IRCC)](https://ircc.canada.ca/english/visit/visas.asp) (Tool)
+- [U.S. Department of State – Visas](https://www.state.gov/visas/) (Doc)
+- [Check if you need a UK visa (GOV.UK)](https://www.gov.uk/check-uk-visa) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/visa-applicant/identifying-the-right-visa?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Securing Qualifying Sponsorship or Admission
+
+If the category requires it, obtaining the anchor document from a third party: a job offer and employer sponsorship, a university admission letter, or a family sponsor's petition. You end with the formal sponsor document the application depends on (e.g. a UK Certificate of Sponsorship or US I-20).
+
+**Typical time:** 1–6 months · **Done when:** The issued sponsorship, admission or petition approval document with its reference number.
+
+**Resources:**
+
+- [UK Skilled Worker visa overview (GOV.UK)](https://www.gov.uk/skilled-worker-visa) (Doc)
+- [USCIS – Working in the United States](https://www.uscis.gov/working-in-the-united-states) (Doc)
+- [Study in the States (DHS)](https://studyinthestates.dhs.gov/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/visa-applicant/securing-qualifying-sponsorship-or-admission?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Gathering Supporting Documents
+
+Collecting and preparing every item on the checklist: valid passport, financial statements, police certificates, medical exams, language test results, certified translations and photos. You end with a complete, organized evidence file that matches the checklist line by line.
+
+**Typical time:** 3–8 weeks · **Done when:** A folder of all checklist documents, each translated and certified where required.
+
+**Resources:**
+
+- [U.S. Visa Forms (travel.state.gov)](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms.html) (Doc)
+- [Visa Reciprocity and Civil Documents by Country – e.g. India (travel.state.gov)](https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/India.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/visa-applicant/gathering-supporting-documents?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Submitting the Application
+
+Completing the official online or paper form, paying the government fees, and booking biometrics or a visa centre appointment. You end with a lodged application and a confirmation receipt.
+
+**Typical time:** 1–2 weeks · **Done when:** The application submission confirmation and fee payment receipt.
+
+**Resources:**
+
+- [Online Nonimmigrant Visa Application DS-160 (CEAC)](https://ceac.state.gov/genniv/) (Tool)
+- [How to apply for or renew a U.S. tourist visa (USA.gov)](https://www.usa.gov/tourist-visa) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/visa-applicant/submitting-the-application?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Attending Biometrics and Interview
+
+Giving fingerprints and photos, and preparing for and attending any consular interview by rehearsing clear answers about purpose, ties and finances. You end having completed all in-person steps the authority requires.
+
+**Typical time:** 1–4 weeks · **Done when:** A stamped biometrics appointment letter or interview attendance confirmation.
+
+**Resources:**
+
+- [Adjudicating NIV Applicants in Their Country of Residence (State Dept)](https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html) (Doc)
+- [U.S. Embassy & Consulates in the UK – Visas](https://uk.usembassy.gov/visas/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/visa-applicant/attending-biometrics-and-interview?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Responding to Processing Requests
+
+Monitoring case status and promptly answering any requests for further evidence or administrative checks until a decision is issued. You end with a final decision; if refused, you analyse the refusal reasons and reapply or appeal.
+
+**Typical time:** 2 weeks–6 months · **Done when:** The official decision letter or passport visa vignette or e-visa grant notice.
+
+**Resources:**
+
+- [USCIS Contact Center](https://www.uscis.gov/contactcenter) (Doc)
+- [USCIS Case Status Online](https://egov.uscis.gov/) (Tool)
+- [Check your case status – U.S. Embassy & Consulates in India](https://in.usembassy.gov/check-your-case-status/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/visa-applicant/responding-to-processing-requests?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Entering and Activating Status
+
+Travelling within the visa's validity window, clearing border control, and completing post-arrival steps such as collecting a residence permit card or registering with local authorities. You end with lawful status fully activated in the destination country.
+
+**Typical time:** 2–4 weeks · **Done when:** Entry stamp or residence permit card showing your activated immigration status.
+
+**Resources:**
+
+- [CBP I-94 Traveler Compliance](https://www.cbp.gov/travel/international-visitors/i-94/traveler-compliance) (Doc)
+- [CBP Arrival/Departure Form I-94](https://www.cbp.gov/travel/international-visitors/i-94) (Doc)
+- [Travel and identification documents for entering Canada (CBSA)](https://www.cbsa-asfc.gc.ca/travel-voyage/td-dv-eng.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/visa-applicant/entering-and-activating-status?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

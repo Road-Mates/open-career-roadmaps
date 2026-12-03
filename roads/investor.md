@@ -15,11 +15,78 @@
 | 4 | [Analyzing Individual Companies](https://roadmates.co/roadmaps/investor/analyzing-individual-companies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A journal of 10+ written stock theses with entry prices and outcomes. |
 | 5 | [Managing Portfolio Through Cycles](https://roadmates.co/roadmaps/investor/managing-portfolio-through-cycles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–5 years | Annual performance report comparing your returns to a benchmark index over 2+ years. |
 
-## Free resources
+## Phase by phase
 
-- [Khan Academy: Personal Finance](https://www.khanacademy.org/college-careers-more/personal-finance) (Course, phase 1)
-- [Ben Felix (YouTube)](https://m.youtube.com/channel/UCDXTQ8nWmx_EhZ2v-kp7QxA/featured) (Video, phase 2)
-- [Rational Reminder Podcast](https://rationalreminder.ca/) (Podcast, phase 3)
+### 1. Building Savings and Foundations
+
+Clearing high-interest debt, building an emergency fund, and studying core concepts like compounding, diversification, fees, and risk. By the end, you have a written budget, a cash buffer, and money set aside that you won't need for years.
+
+**Typical time:** 3–6 months · **Done when:** A screenshot of a funded emergency account and a written monthly budget.
+
+**Resources:**
+
+- [Khan Academy: Personal Finance](https://www.khanacademy.org/college-careers-more/personal-finance) (Course)
+- [Investor.gov: Introduction to Investing](https://www.investor.gov/introduction-investing) (Doc)
+- [FINRA: For Investors](https://www.finra.org/investors) (Doc)
+- [Investor.gov Free Financial Planning Tools (Compound Interest Calculator)](https://www.investor.gov/free-financial-planning-tools) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/investor/building-savings-and-foundations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Automating Index Fund Contributions
+
+Opening a brokerage or tax-advantaged retirement account (e.g. an IRA in the US or ISA in the UK) and setting up recurring purchases of low-cost index funds. You prove you can invest consistently through market moves without panic-selling.
+
+**Typical time:** 6–12 months · **Done when:** Brokerage statement showing 6+ months of automatic monthly contributions.
+
+**Resources:**
+
+- [The Little Book of Common Sense Investing (John C. Bogle)](https://en.wikipedia.org/wiki/The_Little_Book_of_Common_Sense_Investing) (Book)
+- [Ben Felix (YouTube)](https://m.youtube.com/channel/UCDXTQ8nWmx_EhZ2v-kp7QxA/featured) (Video)
+- [Bogleheads Forum](https://www.bogleheads.org/forum/about) (Community)
+- [Investor.gov: Individual Retirement Accounts (IRAs)](https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advantaged-accounts/retirement-savings/individual-retirement-accounts-iras) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/investor/automating-index-fund-contributions?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Writing an Investment Policy
+
+Defining your goals, time horizon, risk tolerance, target asset allocation, and rebalancing rules in a written plan. This turns ad-hoc decisions into a repeatable system you can follow during downturns.
+
+**Typical time:** 2–4 weeks · **Done when:** A signed one-to-two page investment policy statement document.
+
+**Resources:**
+
+- [Rational Reminder Podcast](https://rationalreminder.ca/) (Podcast)
+- [Portfolio Visualizer Analysis Tools](https://www.portfoliovisualizer.com/analysis) (Tool)
+- [Bogleheads Wiki: Investment Policy Statement](https://www.bogleheads.org/wiki/Investment_policy_statement) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/investor/writing-an-investment-policy?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Analyzing Individual Companies
+
+Reading annual reports, building simple valuation models, and writing investment theses for specific stocks, while paper-trading or using a small capped slice of the portfolio. You produce a track record of documented decisions to compare against an index benchmark.
+
+**Typical time:** 6–12 months · **Done when:** A journal of 10+ written stock theses with entry prices and outcomes.
+
+**Resources:**
+
+- [SEC EDGAR Filing Search](https://www.sec.gov/search-filings) (Tool)
+- [The Intelligent Investor (Benjamin Graham), HarperCollins](https://www.harpercollins.com.au/9780063423534/the-intelligent-investor-third-edition) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/investor/analyzing-individual-companies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Managing Portfolio Through Cycles
+
+Running the full portfolio according to your policy: rebalancing, harvesting tax losses where allowed, reviewing performance against benchmarks, and holding through at least one significant drawdown. You prove your process survives real stress and compounds over time.
+
+**Typical time:** 2–5 years · **Done when:** Annual performance report comparing your returns to a benchmark index over 2+ years.
+
+**Resources:**
+
+- [Bogleheads Wiki: Tax Loss Harvesting](https://www.bogleheads.org/wiki/Tax_loss_harvesting) (Doc)
+- [The Rational Reminder Podcast (Apple Podcasts)](https://podcasts.apple.com/us/podcast/the-rational-reminder-podcast/id1426530582) (Podcast)
+- [Portfolio Visualizer Backtest Dynamic Allocation](https://www.portfoliovisualizer.com/backtest-dynamic-allocation) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/investor/managing-portfolio-through-cycles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

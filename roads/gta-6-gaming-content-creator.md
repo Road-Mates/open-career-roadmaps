@@ -16,11 +16,84 @@
 | 5 | [Building Sustainable Content Pipeline](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/building-sustainable-content-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A content calendar showing at least 2 months of scheduled uploads across your main and short-form channels. |
 | 6 | [Monetizing and Landing Sponsorships](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/monetizing-and-landing-sponsorships?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | A partner program acceptance or a signed sponsorship deal, or a revenue dashboard screenshot. |
 
-## Free resources
+## Phase by phase
 
-- [YouTube Creators: Create, Grow & Earn](https://www.youtube.com/creators/) (Course, phase 1)
-- [OBS Studio](https://obsproject.com/download) (Tool, phase 2)
-- [Paddy Galloway on Video A/B Testing (YouTube Blog)](https://blog.youtube/creator-and-artist-stories/creator-insider-paddy-galloway-youtube-ab-testing-ask-studio/) (Article, phase 3)
+### 1. Picking Niche and Format
+
+Studying existing GTA channels and choosing a specific angle such as news and leaks, map breakdowns, roleplay, guides or comedy clips. Also choosing the primary platform: long-form YouTube, Shorts/TikTok, or Twitch. The result is a written channel concept and a basic recording and editing setup that works.
+
+**Typical time:** 2–3 weeks · **Done when:** A one-page channel plan plus a test recording exported from your capture and editing setup.
+
+**Resources:**
+
+- [YouTube Creators: Create, Grow & Earn](https://www.youtube.com/creators/) (Course)
+- [Rockstar Games Policy on Posting Copyrighted Material](https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material) (Doc)
+- [Broughy1322 (GTA YouTube channel)](https://www.youtube.com/@broughy1322) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/picking-niche-and-format?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Publishing Pre-launch GTA Content
+
+Before or around GTA 6's release, posting consistently on trailers, leaks, theories and GTA 5/Online content to build an early audience. This trains a fast workflow from script to edit to upload. By the end you have a regular posting rhythm and baseline analytics.
+
+**Typical time:** 2–4 months · **Done when:** A channel link showing 20+ uploads posted on a consistent weekly schedule.
+
+**Resources:**
+
+- [OBS Studio](https://obsproject.com/download) (Tool)
+- [Rockstar Games Newswire](https://www.rockstargames.com/newswire) (Doc)
+- [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/publishing-pre-launch-gta-content?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Iterating on Titles and Thumbnails
+
+Shifting from just posting to running deliberate experiments with hooks, thumbnails, titles and video length based on retention and click-through data. Doubling down on whichever video types outperform. The goal is a repeatable format that reliably beats your channel average.
+
+**Typical time:** 2–3 months · **Done when:** Analytics screenshot showing several videos with above-average CTR and retention from one repeatable format.
+
+**Resources:**
+
+- [Paddy Galloway on Video A/B Testing (YouTube Blog)](https://blog.youtube/creator-and-artist-stories/creator-insider-paddy-galloway-youtube-ab-testing-ask-studio/) (Article)
+- [Creator Insider](https://www.youtube.com/@creatorinsider) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/iterating-on-titles-and-thumbnails?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Capitalizing on Launch Window
+
+When GTA 6 releases, producing a high volume of timely content such as guides, secrets, money methods, map discoveries and livestreams to catch the search surge. Speed and coverage matter most here. By the end you have breakout videos and a jump in subscribers.
+
+**Typical time:** 1–2 months · **Done when:** A launch-period video with significantly more views than your pre-launch average, shown with its view count.
+
+**Resources:**
+
+- [OBS Studio (livestreaming)](https://obsproject.com/download) (Tool)
+- [Rockstar Games Newswire](https://www.rockstargames.com/newswire) (Doc)
+- [Broughy1322 (GTA YouTube channel)](https://www.youtube.com/@broughy1322) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/capitalizing-on-launch-window?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Building Sustainable Content Pipeline
+
+Moving from reactive launch coverage to a long-term schedule built around updates, online events and community series. You may batch production, hire an editor or thumbnail designer, and cross-post clips to short-form platforms. The result is steady output that doesn't depend on news spikes.
+
+**Typical time:** 2–4 months · **Done when:** A content calendar showing at least 2 months of scheduled uploads across your main and short-form channels.
+
+**Resources:**
+
+- [Creator Science Podcast: Paddy Galloway](https://podcast.creatorscience.com/paddy-galloway/) (Podcast)
+- [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) (Tool)
+- [YouTube Creators](https://www.youtube.com/creators/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/building-sustainable-content-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Monetizing and Landing Sponsorships
+
+Qualifying for a platform partner program, then pitching brands and setting up additional income such as memberships or merch. You produce a media kit and negotiate deals. This proves the channel can generate income.
+
+**Typical time:** 3–6 months · **Done when:** A partner program acceptance or a signed sponsorship deal, or a revenue dashboard screenshot.
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/gta-6-gaming-content-creator/monetizing-and-landing-sponsorships?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

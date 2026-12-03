@@ -16,11 +16,92 @@
 | 5 | [Landing an Industry Role](https://roadmates.co/roadmaps/robotics-engineer/landing-an-industry-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–6 months | A signed offer letter for a robotics, controls, or autonomy engineering role. |
 | 6 | [Delivering Production Robot Features](https://roadmates.co/roadmaps/robotics-engineer/delivering-production-robot-features?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A merged feature or subsystem running on deployed robots, cited in a performance review. |
 
-## Free resources
+## Phase by phase
 
-- [Khan Academy Math](https://www.khanacademy.org/math) (Course, phase 1)
-- [Adafruit Learning System](https://learn.adafruit.com/) (Course, phase 2)
-- [Gazebo Simulator](https://gazebosim.org/) (Tool, phase 3)
+### 1. Learning Math and Programming
+
+Working through linear algebra, calculus, basic physics, and Python/C++ through courses or a degree program. By the end, the person can write working code and solve kinematics-style math problems by hand.
+
+**Typical time:** 6–12 months · **Done when:** A GitHub repo with completed coursework exercises in Python and C++ plus math problem sets.
+
+**Resources:**
+
+- [Khan Academy Math](https://www.khanacademy.org/math) (Course)
+- [LearnCpp.com](https://www.learncpp.com/) (Course)
+- [3Blue1Brown](https://www.youtube.com/@3blue1brown) (Video)
+- [MIT OCW 18.06 Linear Algebra (Gilbert Strang)](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/robotics-engineer/learning-math-and-programming?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Small Hardware Projects
+
+Wiring microcontrollers, motors, and sensors on hobby platforms like Arduino or Raspberry Pi, debugging circuits and writing embedded control code. Produces a working mobile robot that senses and reacts to its environment.
+
+**Typical time:** 3–6 months · **Done when:** A video of a self-built robot avoiding obstacles or following a line, linked with its code.
+
+**Resources:**
+
+- [Adafruit Learning System](https://learn.adafruit.com/) (Course)
+- [Arduino Documentation](https://docs.arduino.cc/) (Doc)
+- [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/robotics-engineer/building-small-hardware-projects?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Mastering Robot Software Stacks
+
+Learning ROS, simulation tools like Gazebo, and core algorithms for control, kinematics, localization, and path planning. Ends with a simulated robot that maps an environment and navigates autonomously.
+
+**Typical time:** 4–8 months · **Done when:** A GitHub repo and demo video of a ROS-based robot doing SLAM and navigation in simulation.
+
+**Resources:**
+
+- [Gazebo Simulator](https://gazebosim.org/) (Tool)
+- [Modern Robotics (Lynch & Park)](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) (Book)
+- [ROS 2 Documentation](https://docs.ros.org/) (Doc)
+- [Articulated Robotics](https://www.youtube.com/@ArticulatedRobotics) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/robotics-engineer/mastering-robot-software-stacks?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Shipping an Integrated Capstone
+
+Designing and building one substantial robot end to end, combining mechanical design, electronics, perception, and control on real hardware, often via a thesis, competition team, or research lab. Produces a documented system that works outside simulation.
+
+**Typical time:** 6–12 months · **Done when:** A project writeup with CAD, code, and video of the physical robot completing its task.
+
+**Resources:**
+
+- [KiCad EDA](https://www.kicad.org/) (Tool)
+- [MIT Underactuated Robotics (Russ Tedrake)](https://underactuated.mit.edu/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/robotics-engineer/shipping-an-integrated-capstone?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Landing an Industry Role
+
+Applying to internships and engineering jobs, tailoring the portfolio to target domains, and practicing technical interviews on controls, C++, and systems design. Ends with a signed offer for a robotics engineering position.
+
+**Typical time:** 2–6 months · **Done when:** A signed offer letter for a robotics, controls, or autonomy engineering role.
+
+**Resources:**
+
+- [MATLAB (Brian Douglas Control Systems lectures)](https://www.youtube.com/@MATLAB) (Video)
+- [The Robot Report](https://www.therobotreport.com/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/robotics-engineer/landing-an-industry-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Delivering Production Robot Features
+
+Owning subsystems on a real team: writing tested code, tuning controllers on deployed hardware, debugging field failures, and going through design reviews. Proves the ability to ship reliable robotics work others depend on.
+
+**Typical time:** 1–2 years · **Done when:** A merged feature or subsystem running on deployed robots, cited in a performance review.
+
+**Resources:**
+
+- [GoogleTest User Guide](https://google.github.io/googletest/) (Tool)
+- [Nav2 Documentation](https://docs.nav2.org/) (Doc)
+- [Feedback Systems (Åström & Murray)](https://fbswiki.org/) (Book)
+- [Google Engineering Practices (Code Review)](https://google.github.io/eng-practices/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/robotics-engineer/delivering-production-robot-features?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

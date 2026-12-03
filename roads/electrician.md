@@ -15,11 +15,78 @@
 | 4 | [Passing the Licensing Exam](https://roadmates.co/roadmaps/electrician/passing-the-licensing-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A journeyman electrician license or equivalent competency certificate. |
 | 5 | [Working Jobs Independently](https://roadmates.co/roadmaps/electrician/working-jobs-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | Passed inspection reports from jobs completed under the person's own license. |
 
-## Free resources
+## Phase by phase
 
-- [Electrician U (YouTube)](https://www.youtube.com/@electricianu) (Video, phase 1)
-- [Electrical Training Alliance (IBEW/NECA) – Apply](https://apply.electricalalliance.org/) (Doc, phase 2)
-- [OSHA Electrical Hazards in Construction Workbook](https://www.osha.gov/sites/default/files/2022-01/Electrical%20Hazards%20in%20Construction%20Student%20Workbook.pdf) (Doc, phase 3)
+### 1. Learning Electrical Theory Basics
+
+Studying fundamentals like Ohm's law, circuits, the local wiring code, and safety practices, often through a pre-apprenticeship or trade school course. The person ends this phase with enough foundational knowledge and basic math skills to pass an apprenticeship aptitude test or entry interview.
+
+**Typical time:** 3–12 months · **Done when:** A pre-apprenticeship or trade school course completion certificate.
+
+**Resources:**
+
+- [Electrician U (YouTube)](https://www.youtube.com/@electricianu) (Video)
+- [OSHA – Electrical Contractors Hazards and Solutions](https://www.osha.gov/electrical-contractors/hazards-solutions) (Doc)
+- [Khan Academy – Ohm's law](https://www.khanacademy.org/test-prep/mcat/physical-processes/current-and-resistance/v/circuits-part-1) (Course)
+- [All About Circuits – Lessons in Electric Circuits (free textbook)](https://www.allaboutcircuits.com/textbook/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/electrician/learning-electrical-theory-basics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Securing an Apprenticeship Placement
+
+Applying to union or non-union apprenticeship programs, or directly to electrical contractors. This includes taking aptitude tests, doing interviews, and registering as an apprentice or trainee with the relevant licensing body. The phase ends with a signed apprenticeship agreement and an employer sponsor.
+
+**Typical time:** 1–6 months · **Done when:** A signed apprenticeship agreement or apprentice registration card.
+
+**Resources:**
+
+- [Electrical Training Alliance (IBEW/NECA) – Apply](https://apply.electricalalliance.org/) (Doc)
+- [IEC Electrical Apprenticeships Near You](https://ieci.org/apprenticeship/) (Doc)
+- [Apprenticeship.gov Apprenticeship Finder](https://www.apprenticeship.gov/apprenticeship-job-finder) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/electrician/securing-an-apprenticeship-placement?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Logging Supervised On-site Hours
+
+Working under licensed electricians to pull wire, bend conduit, install panels and devices, and troubleshoot circuits, while attending required classroom instruction. The person builds the documented work hours and classroom credits their jurisdiction requires, for example about 8,000 hours in many US states.
+
+**Typical time:** 3–5 years · **Done when:** A logbook or employer-verified record showing the required supervised hours and classroom credits.
+
+**Resources:**
+
+- [Mike Holt Free Resources](https://www.mikeholt.com/free-resources.php)
+- [OSHA Electrical Hazards in Construction Workbook](https://www.osha.gov/sites/default/files/2022-01/Electrical%20Hazards%20in%20Construction%20Student%20Workbook.pdf) (Doc)
+- [Electrician U (YouTube)](https://www.youtube.com/@electricianu) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/electrician/logging-supervised-on-site-hours?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Passing the Licensing Exam
+
+Studying the electrical code and calculations intensively, then sitting the jurisdiction's journeyman or equivalent competency assessment, such as a state journeyman exam in the US or an NVQ Level 3 with AM2 in the UK. The phase ends with a license or certification that allows independent work.
+
+**Typical time:** 2–4 months · **Done when:** A journeyman electrician license or equivalent competency certificate.
+
+**Resources:**
+
+- [Mike Holt Free Resources](https://www.mikeholt.com/free-resources.php)
+- [PSI Electrician Candidate Information Bulletin](https://proctor2.psionline.com/media/programs/350.pdf) (Doc)
+- [Mike Holt Exam Preparation](https://www.mikeholt.com/exam-preparation-menu.php) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/electrician/passing-the-licensing-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Working Jobs Independently
+
+Running installations and service calls without direct supervision, reading blueprints, pulling permits where allowed, passing inspections, and often supervising apprentices. The person builds a track record of inspected, code-compliant work, and this record can count toward a master or contractor license later.
+
+**Typical time:** Ongoing · **Done when:** Passed inspection reports from jobs completed under the person's own license.
+
+**Resources:**
+
+- [Electrician U (YouTube)](https://www.youtube.com/@electricianu) (Video)
+- [OSHA – Electrical Contractors Hazards and Solutions](https://www.osha.gov/electrical-contractors/hazards-solutions) (Doc)
+- [Ugly's Electrical References (Google Books)](https://books.google.com/books/about/Ugly_s_Electrical_References_2023_Editio.html?id=BTaoEAAAQBAJ) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/electrician/working-jobs-independently?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

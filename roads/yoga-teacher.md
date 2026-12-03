@@ -15,11 +15,80 @@
 | 4 | [Landing Paid Recurring Classes](https://roadmates.co/roadmaps/yoga-teacher/landing-paid-recurring-classes?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–9 months | A published studio or gym schedule listing your recurring classes. |
 | 5 | [Specializing and Growing Following](https://roadmates.co/roadmaps/yoga-teacher/specializing-and-growing-following?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | A booking page or website showing your own sold workshops, privates or retreats. |
 
-## Free resources
+## Phase by phase
 
-- [Yoga Journal Pose Library](https://www.yogajournal.com/pose-finder/pose-finder/) (Doc, phase 1)
-- [Yoga Alliance – Explore Teacher Training Options](https://yogaalliance.org/explore-training-options/) (Doc, phase 2)
-- [Yoga Alliance – Code of Conduct](https://yogaalliance.org/policies-priorities-progress/code-of-conduct/) (Doc, phase 3)
+### 1. Building a Personal Practice
+
+Attending classes several times a week across styles and teachers, and developing a consistent home practice. By the end, you know which style you want to teach and can move through standard sequences with steady breath and alignment.
+
+**Typical time:** 6–12 months · **Done when:** A practice log showing 6+ months of regular classes and home sessions.
+
+**Resources:**
+
+- [Yoga Journal Pose Library](https://www.yogajournal.com/pose-finder/pose-finder/) (Doc)
+- [Light on Yoga – B.K.S. Iyengar](https://www.penguinrandomhouse.com/books/85770/light-on-yoga-by-b-k-s-iyengar/) (Book)
+- [Yoga With Adriene – Free Yoga Videos](https://do.yogawithadriene.com/free-yoga-videos) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/yoga-teacher/building-a-personal-practice?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Completing Foundational Teacher Training
+
+Enrolling in and finishing a 200-hour teacher training covering anatomy, sequencing, cueing, philosophy and teaching methodology. You produce lesson plans, practice-teach peers, and pass the program's assessments.
+
+**Typical time:** 1–6 months · **Done when:** A 200-hour teacher training certificate (e.g. Yoga Alliance RYT-200 eligible).
+
+**Resources:**
+
+- [Teaching Yoga – Mark Stephens](https://www.penguinrandomhouse.com/books/730750/teaching-yoga-second-edition-by-mark-stephens/) (Book)
+- [Yoga Anatomy – Kaminoff & Matthews](https://www.human-kinetics.co.uk/9781492596479/yoga-anatomy/) (Book)
+- [Yoga Alliance – Explore Teacher Training Options](https://yogaalliance.org/explore-training-options/) (Doc)
+- [Yoga Alliance – Standards for RYT Credentials](https://yogaalliance.org/wp-content/uploads/2025/05/Standards-for-RYT-Credentials_NB22my-.pdf) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/yoga-teacher/completing-foundational-teacher-training?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Teaching Real Bodies Regularly
+
+Leading free or low-cost classes for friends, community centres, gyms or as a studio sub to build cueing confidence and handle mixed levels. You register with a credentialing body if relevant, get liability insurance, and refine a repeatable class format from feedback.
+
+**Typical time:** 3–6 months · **Done when:** A log of 50+ taught classes plus proof of teaching insurance.
+
+**Resources:**
+
+- [Yoga Alliance – Code of Conduct](https://yogaalliance.org/policies-priorities-progress/code-of-conduct/) (Doc)
+- [Yoga Alliance – Credentials Offered](https://help.yogaalliance.org/s/article/What-credentials-does-Yoga-Alliance-offer) (Doc)
+- [J. Brown Yoga Talks](https://www.jbrownyoga.com/yoga-talks-podcast) (Podcast)
+- [Yoga Alliance – Scope of Practice](https://yogaalliance.org/policies-priorities-progress/scope-of-practice/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/yoga-teacher/teaching-real-bodies-regularly?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing Paid Recurring Classes
+
+Auditioning at studios and gyms, pitching corporate or private sessions, and securing a weekly schedule of paid classes. By the end you have a stable timetable and students who return to your classes specifically.
+
+**Typical time:** 3–9 months · **Done when:** A published studio or gym schedule listing your recurring classes.
+
+**Resources:**
+
+- [J. Brown Yoga Talks (Apple Podcasts)](https://podcasts.apple.com/us/podcast/j-brown-yoga-talks/id1029751323) (Podcast)
+- [Yoga Alliance – Teacher Resources & RYT Guide](https://yogaalliance.org/teacher-resources/) (Doc)
+- [Yoga Alliance – Find a Yoga Teacher Directory](https://yogaalliance.org/find-a-yoga-teacher/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/yoga-teacher/landing-paid-recurring-classes?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Specializing and Growing Following
+
+Taking advanced or specialty training (e.g. 300-hour, prenatal, yin, trauma-informed) and building your own offerings like workshops, retreats, private clients or online classes. You produce a distinct niche and a student base that sustains part- or full-time income.
+
+**Typical time:** 1–3 years · **Done when:** A booking page or website showing your own sold workshops, privates or retreats.
+
+**Resources:**
+
+- [The Complete Guide to Yin Yoga – Bernie Clark](https://yinyoga.com/cgyy/) (Book)
+- [Bernie Clark – YinYoga.com](https://yinyoga.com/) (Person)
+- [Overcoming Trauma through Yoga – Emerson & Hopper](https://www.penguinrandomhouse.com/books/206348/overcoming-trauma-through-yoga-by-david-emerson-and-elizabeth-hopper-phd/) (Book)
+- [Yoga Alliance – Continuing Education Requirements](https://help.yogaalliance.org/s/article/What-are-the-requirements-to-offer-Continuing-Education-to-Yoga-Alliance-members) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/yoga-teacher/specializing-and-growing-following?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -16,11 +16,83 @@
 | 5 | [Pitching and Landing Clients](https://roadmates.co/roadmaps/illustrator/pitching-and-landing-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–6 months | An invoice or published credit from a first paid illustration commission. |
 | 6 | [Sustaining a Client Pipeline](https://roadmates.co/roadmaps/illustrator/sustaining-a-client-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Client list showing six months of recurring paid illustration work. |
 
-## Free resources
+## Phase by phase
 
-- [Proko (YouTube channel)](https://www.youtube.com/channel/UClM2LuQ1q5WEc23462tQzBg) (Video, phase 1)
-- [Procreate Handbook (official)](https://help.procreate.com/procreate/handbook/5.2/actions/actions-help) (Doc, phase 2)
-- [Inktober – Daily Ink Drawing Challenge](https://inktober.com/) (Community, phase 3)
+### 1. Drilling Drawing Fundamentals Daily
+
+Filling sketchbooks with daily studies of anatomy, perspective, gesture, value and color from life and reference. By the end, the person can draw believable figures, objects and spaces without copying.
+
+**Typical time:** 6–12 months · **Done when:** A scanned sketchbook of 100+ dated pages of fundamentals studies.
+
+**Resources:**
+
+- [Proko (YouTube channel)](https://www.youtube.com/channel/UClM2LuQ1q5WEc23462tQzBg) (Video)
+- [Drawabox – Free Drawing Fundamentals Lessons](https://drawabox.com/lesson/0) (Course)
+- [Line of Action – Timed Figure & Gesture Practice](https://line-of-action.com/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/illustrator/drilling-drawing-fundamentals-daily?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Learning a Production Toolchain
+
+Moving from sketchbook studies to finished pieces in a professional medium, digital tools like Procreate or Photoshop or a traditional medium scanned to print spec. Produces a handful of fully rendered illustrations at proper resolution and color mode.
+
+**Typical time:** 2–3 months · **Done when:** Five finished, print-ready illustration files at 300 dpi.
+
+**Resources:**
+
+- [Procreate Handbook (official)](https://help.procreate.com/procreate/handbook/5.2/actions/actions-help) (Doc)
+- [Krita – Free Digital Painting Software](https://krita.org/en/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/illustrator/learning-a-production-toolchain?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Developing a Personal Style
+
+Making many self-initiated pieces around chosen themes and a target niche, such as editorial, children's books, publishing or games, to find a consistent visual voice. Ends with a cohesive body of work that looks like it came from one artist.
+
+**Typical time:** 4–8 months · **Done when:** A set of 10–15 pieces in a consistent style around one niche.
+
+**Resources:**
+
+- [Inktober – Daily Ink Drawing Challenge](https://inktober.com/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/illustrator/developing-a-personal-style?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building a Targeted Portfolio
+
+Creating mock briefs that mirror real client work in the niche, like book covers, editorial spots or character sheets, and curating only the strongest pieces. Publishes a portfolio website and active social profiles.
+
+**Typical time:** 2–3 months · **Done when:** Live portfolio website link with 12–20 curated niche pieces.
+
+**Resources:**
+
+- [Society of Illustrators](https://societyillustrators.org/become-a-member/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/illustrator/building-a-targeted-portfolio?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Pitching and Landing Clients
+
+Sending targeted outreach to art directors, publishers and agencies, applying to job boards, and entering competitions while setting rates and contracts. Completes the first paid commissions to brief and deadline.
+
+**Typical time:** 3–6 months · **Done when:** An invoice or published credit from a first paid illustration commission.
+
+**Resources:**
+
+- [SCBWI Podcast](https://open.spotify.com/show/2M3Gxb9hKHDju6WL9jtCzq) (Podcast)
+- [Muddy Colors – Spectrum Competition Entry Tips](https://www.muddycolors.com/2015/01/spectrum-22-entry-tips/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/illustrator/pitching-and-landing-clients?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Sustaining a Client Pipeline
+
+Delivering steady commissions, managing revisions, licensing and finances, and refining the portfolio with published work to win repeat and higher-paying clients. Proves the practice is a reliable income source.
+
+**Typical time:** 6–12 months · **Done when:** Client list showing six months of recurring paid illustration work.
+
+**Resources:**
+
+- [Society of Illustrators Membership](https://societyillustrators.org/become-a-member/) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/illustrator/sustaining-a-client-pipeline?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

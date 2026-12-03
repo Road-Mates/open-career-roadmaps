@@ -16,11 +16,88 @@
 | 5 | [Applying and Interviewing for Roles](https://roadmates.co/roadmaps/web-developer/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–4 months | A signed offer letter or contract for a web developer role. |
 | 6 | [Delivering Features in Production](https://roadmates.co/roadmaps/web-developer/delivering-features-in-production?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A feature you owned that is live in production, cited in a performance review. |
 
-## Free resources
+## Phase by phase
 
-- [freeCodeCamp Forum](https://forum.freecodecamp.org/) (Community, phase 1)
-- [The Odin Project Curriculum](https://github.com/theodinproject/curriculum) (Course, phase 2)
-- [Prisma Documentation](https://www.prisma.io/docs) (Doc, phase 3)
+### 1. Learning HTML CSS JavaScript
+
+Working through structured tutorials and exercises to learn markup, styling, layout, and core JavaScript, plus Git and the browser dev tools. By the end, the person can hand-build a responsive static page and add basic interactivity without copying code line by line.
+
+**Typical time:** 2–3 months · **Done when:** A GitHub repo with a hand-coded responsive page deployed to a live URL.
+
+**Resources:**
+
+- [Pro Git Book](https://git-scm.com/book/en/v2) (Book)
+- [freeCodeCamp Forum](https://forum.freecodecamp.org/) (Community)
+- [MDN Learn Web Development](https://developer.mozilla.org/en-US/docs/Learn_web_development) (Doc)
+- [The Modern JavaScript Tutorial (javascript.info)](https://javascript.info/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/web-developer/learning-html-css-javascript?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Projects Without Tutorials
+
+Stopping guided courses and building their own small apps from a blank folder: a to-do app, an API-driven dashboard, a clone of a familiar site. They learn a framework such as React and fetch data from public APIs, debugging on their own and reading documentation instead of following videos.
+
+**Typical time:** 2–4 months · **Done when:** Three self-designed projects live online with source code on GitHub.
+
+**Resources:**
+
+- [The Odin Project Curriculum](https://github.com/theodinproject/curriculum) (Course)
+- [Syntax Podcast](https://syntax.fm/about) (Podcast)
+- [MDN JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/web-developer/building-projects-without-tutorials?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Shipping a Full-stack Application
+
+Adding a backend, a database, authentication, and deployment to build one substantial app that real people can sign up for and use. This phase produces a production-grade project with tests, environment configuration, and a readable README.
+
+**Typical time:** 2–3 months · **Done when:** Live URL of a full-stack app with user accounts and a public repo.
+
+**Resources:**
+
+- [Prisma Documentation](https://www.prisma.io/docs) (Doc)
+- [Full Stack Open (University of Helsinki)](https://fullstackopen.com/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/web-developer/shipping-a-full-stack-application?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Working on Real Codebases
+
+Moving from solo projects to code other people depend on: contributing to open-source repos, doing freelance sites for small clients, or volunteering for nonprofits. The person learns code review, pull request etiquette, and working within existing conventions and deadlines.
+
+**Typical time:** 1–3 months · **Done when:** Merged pull requests on someone else's repo or a paid client site that is live.
+
+**Resources:**
+
+- [First Contributions](https://github.com/firstcontributions) (Tool)
+- [Google Engineering Practices: The CL Author's Guide](https://github.com/google/eng-practices/blob/master/review/developer/index.md) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/web-developer/working-on-real-codebases?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Applying and Interviewing for Roles
+
+Polishing a portfolio site and resume, sending targeted applications, networking, and practicing technical interviews and take-home assignments. The phase ends with an accepted offer for a paid web developer position.
+
+**Typical time:** 1–4 months · **Done when:** A signed offer letter or contract for a web developer role.
+
+**Resources:**
+
+- [Tech Interview Handbook](https://www.techinterviewhandbook.org/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/web-developer/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Delivering Features in Production
+
+Shipping tickets in a team's codebase, owning features from spec to deployment, fixing bugs, and responding to code review. Over time the person takes on larger features independently and learns performance, accessibility, and testing practices on the job.
+
+**Typical time:** 6–12 months · **Done when:** A feature you owned that is live in production, cited in a performance review.
+
+**Resources:**
+
+- [Google Code Review Standard](https://github.com/google/eng-practices/blob/master/review/reviewer/standard.md) (Doc)
+- [What to Look For in a Code Review](https://github.com/google/eng-practices/blob/master/review/reviewer/looking-for.md) (Doc)
+- [Kent C. Dodds](https://kentcdodds.com/info) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/web-developer/delivering-features-in-production?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

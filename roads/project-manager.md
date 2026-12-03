@@ -16,11 +16,87 @@
 | 5 | [Delivering Multiple Concurrent Projects](https://roadmates.co/roadmaps/project-manager/delivering-multiple-concurrent-projects?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–3 years | A portfolio summary listing delivered projects with dates, budgets and outcomes. |
 | 6 | [Earning Advanced PM Certification](https://roadmates.co/roadmaps/project-manager/earning-advanced-pm-certification?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A PMP, PRINCE2 Practitioner or equivalent advanced certificate. |
 
-## Free resources
+## Phase by phase
 
-- [PMI Kickoff (free intro to project management)](https://www.pmi.org/kickoff) (Course, phase 1)
-- [Google: Foundations of Project Management (Coursera)](https://www.coursera.org/learn/project-management-foundations) (Course, phase 2)
-- [Projectified podcast by PMI](https://podcasts.apple.com/us/podcast/projectified/id1299131209) (Podcast, phase 3)
+### 1. Coordinating Work in Current Role
+
+The person volunteers to run small initiatives inside their existing job: scheduling meetings, tracking tasks in a shared tool, chasing owners and reporting status. They produce a record of at least one small project they coordinated from kickoff to delivery.
+
+**Typical time:** 2–4 months · **Done when:** A project tracker or status report you maintained for a completed small initiative.
+
+**Resources:**
+
+- [PMI Kickoff (free intro to project management)](https://www.pmi.org/kickoff) (Course)
+- [Atlassian: Resources for project managers](https://www.atlassian.com/project-management/project-managers) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/project-manager/coordinating-work-in-current-role?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Learning Formal PM Methods
+
+They study structured project management, covering scope, schedule, budget, risk, stakeholder management, and agile versus waterfall approaches. They also practice building artifacts like charters, WBS, Gantt charts and RAID logs, and may earn an entry credential such as CAPM, PRINCE2 Foundation, or Scrum Master.
+
+**Typical time:** 2–3 months · **Done when:** An entry-level PM certificate or a portfolio of sample charter, schedule and risk log files.
+
+**Resources:**
+
+- [Google: Foundations of Project Management (Coursera)](https://www.coursera.org/learn/project-management-foundations) (Course)
+- [The Scrum Guide (official)](https://scrumguides.org/) (Doc)
+- [MIT OpenCourseWare 1.040 Project Management](https://ocw.mit.edu/courses/1-040-project-management-spring-2009/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/project-manager/learning-formal-pm-methods?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Owning a Full Project
+
+They take formal ownership of a real project with a budget, a deadline and a cross-functional team, running planning, execution, change control and closeout themselves. By the end they can point to a delivered outcome with measurable results and a retrospective.
+
+**Typical time:** 4–9 months · **Done when:** A project closeout report showing scope, timeline, budget outcome and lessons learned.
+
+**Resources:**
+
+- [Making Things Happen by Scott Berkun (O'Reilly)](https://www.oreilly.com/library/view/making-things-happen/9780596517717/) (Book)
+- [Projectified podcast by PMI](https://podcasts.apple.com/us/podcast/projectified/id1299131209) (Podcast)
+- [Atlassian: Project management principles and concepts](https://www.atlassian.com/work-management/project-management/principles) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/project-manager/owning-a-full-project?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Landing a PM Title
+
+They turn their project results into a resume, portfolio and interview stories in STAR format. Then they apply for project manager or project coordinator roles, internally or externally, and negotiate an offer.
+
+**Typical time:** 1–3 months · **Done when:** A signed offer letter or internal role change with the project manager title.
+
+**Resources:**
+
+- [Google Project Management Certificate (career program)](https://grow.google/certificates/project-management/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/project-manager/landing-a-pm-title?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Delivering Multiple Concurrent Projects
+
+They manage several projects at once, balancing shared resources, escalating risks, managing senior stakeholders and handling vendors and contracts. They build a track record of on-time, on-budget delivery and log the documented experience hours needed for advanced certification.
+
+**Typical time:** 2–3 years · **Done when:** A portfolio summary listing delivered projects with dates, budgets and outcomes.
+
+**Resources:**
+
+- [Projectified podcast by PMI](https://podcasts.apple.com/us/podcast/projectified/id1299131209) (Podcast)
+- [PMI: The Standard for Portfolio Management](https://www.pmi.org/standards/for-portfolio-management) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/project-manager/delivering-multiple-concurrent-projects?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Earning Advanced PM Certification
+
+Using their logged experience, they prepare for and pass a senior credential such as PMP or PRINCE2 Practitioner, or an equivalent in their country. This validates them for senior PM and program-level roles.
+
+**Typical time:** 2–4 months · **Done when:** A PMP, PRINCE2 Practitioner or equivalent advanced certificate.
+
+**Resources:**
+
+- [PMI: Project Management Professional (PMP) certification](https://www.pmi.org/certifications/project-management-pmp) (Doc)
+- [PeopleCert: PRINCE2 certifications](https://www.peoplecert.org/Frameworks-Professionals/PRINCE2-Framework) (Doc)
+- [Projectified: PMP exam prep tips and advice](https://www.pmi.org/projectified-podcast/podcasts/pmp-exam-prep-advice) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/project-manager/earning-advanced-pm-certification?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

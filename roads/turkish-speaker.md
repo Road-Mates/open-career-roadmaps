@@ -15,11 +15,71 @@
 | 4 | [Immersing in Native Media](https://roadmates.co/roadmaps/turkish-speaker/immersing-in-native-media?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 4–6 months | A log of 20+ hours of Turkish shows or podcasts watched without subtitles in your own language. |
 | 5 | [Proving Fluency Formally](https://roadmates.co/roadmaps/turkish-speaker/proving-fluency-formally?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–3 months | A C1 Turkish proficiency certificate from a recognized exam body. |
 
-## Free resources
+## Phase by phase
 
-- [Learn Turkish with Jihan (YouTube)](https://www.youtube.com/c/LearnTurkishwithJihan/featured) (Video, phase 1)
-- [Anki spaced-repetition flashcards (official repository)](https://github.com/ankitects/anki) (Tool, phase 2)
-- [Easy Turkish street interviews (YouTube)](https://www.youtube.com/@EasyTurkish/videos) (Video, phase 3)
+### 1. Decoding Sounds and Suffixes
+
+Learning the Turkish alphabet, vowel harmony, and the agglutinative suffix system through a structured course or textbook, drilling present tense, cases, and possessives daily. By the end, the person can read any Turkish word aloud correctly and build simple sentences from root plus suffixes.
+
+**Typical time:** 1–2 months · **Done when:** A recording of yourself reading a short Turkish paragraph aloud with correct pronunciation.
+
+**Resources:**
+
+- [Turkish: A Comprehensive Grammar (Göksel & Kerslake, Routledge)](https://www.routledge.com/Turkish-A-Comprehensive-Grammar/Goksel-Kerslake/p/book/9781138350533) (Book)
+- [Learn Turkish with Jihan (YouTube)](https://www.youtube.com/c/LearnTurkishwithJihan/featured) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/turkish-speaker/decoding-sounds-and-suffixes?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Core Vocabulary Daily
+
+Running a daily spaced-repetition routine for the most frequent 1,500–2,000 words while working through A2-level grammar: past, future, and conditional tenses. The person stops studying sound rules and starts mass-acquiring words and patterns, finishing able to handle basic transactional exchanges.
+
+**Typical time:** 3–4 months · **Done when:** A spaced-repetition deck screenshot showing 1,500+ mature cards.
+
+**Resources:**
+
+- [Anki spaced-repetition flashcards (official repository)](https://github.com/ankitects/anki) (Tool)
+- [Turkish: A Comprehensive Grammar (for A2 tenses and conditionals)](https://www.routledge.com/Turkish-A-Comprehensive-Grammar/Goksel-Kerslake/p/book/9781138350533) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/turkish-speaker/building-core-vocabulary-daily?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Speaking With Live Partners
+
+Shifting from solo study to regular spoken sessions with tutors or exchange partners several times a week, forcing real-time sentence production and correcting recurring errors. By the end, the person can hold a 30-minute everyday conversation without switching to another language.
+
+**Typical time:** 3–6 months · **Done when:** A recorded 30-minute Turkish conversation with a native speaker, uninterrupted by English.
+
+**Resources:**
+
+- [Easy Turkish street interviews (YouTube)](https://www.youtube.com/@EasyTurkish/videos) (Video)
+- [Tandem language exchange](https://tandem.net/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/turkish-speaker/speaking-with-live-partners?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Immersing in Native Media
+
+Replacing learner materials with native Turkish TV series, podcasts, news, and books, mining unknown words and expressions from them. The person builds listening comprehension at natural speed and a B2-level range of idioms and registers.
+
+**Typical time:** 4–6 months · **Done when:** A log of 20+ hours of Turkish shows or podcasts watched without subtitles in your own language.
+
+**Resources:**
+
+- [Easy Turkish (YouTube)](https://www.youtube.com/channel/UC1U-NW0ci6d1aHLc2gOHv8Q) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/turkish-speaker/immersing-in-native-media?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Proving Fluency Formally
+
+Preparing for and taking a standardized proficiency test such as the TÖMER or Yunus Emre Institute exam, while using Turkish in demanding real contexts like work meetings, travel, or writing. This phase ends with external verification of C1-level command.
+
+**Typical time:** 2–3 months · **Done when:** A C1 Turkish proficiency certificate from a recognized exam body.
+
+**Resources:**
+
+- [Yunus Emre Institute exams](https://www.yee.org.tr/en/turkce-ogretimi/sinavlar) (Doc)
+- [Ankara University TÖMER Turkish courses and exams](https://tomer.ankara.edu.tr/en/turkish/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/turkish-speaker/proving-fluency-formally?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

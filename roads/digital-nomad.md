@@ -15,11 +15,80 @@
 | 4 | [Testing a First Base Abroad](https://roadmates.co/roadmaps/digital-nomad/testing-a-first-base-abroad?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 months | A stamped visa or entry record plus a month of on-time delivered work from abroad. |
 | 5 | [Running a Sustainable Travel Rhythm](https://roadmates.co/roadmaps/digital-nomad/running-a-sustainable-travel-rhythm?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A travel log showing six-plus months across multiple countries with steady income records. |
 
-## Free resources
+## Phase by phase
 
-- [freeCodeCamp](https://www.freecodecamp.org/) (Course, phase 1)
-- [Remote OK](https://remoteok.com/) (Tool, phase 2)
-- [SafetyWing Nomad Insurance policy](https://safetywing.com/nomad-insurance/policy) (Doc, phase 3)
+### 1. Building a Remote-ready Skill
+
+Choosing a skill that clients or employers pay for remotely (development, design, writing, marketing, support) and practicing it until you can deliver paid-quality work. By the end you have a small portfolio of finished projects.
+
+**Typical time:** 3–6 months · **Done when:** A portfolio link showing at least three completed work samples.
+
+**Resources:**
+
+- [Remote: Office Not Required (Fried & Heinemeier Hansson)](https://basecamp.com/books/remote/) (Book)
+- [freeCodeCamp](https://www.freecodecamp.org/) (Course)
+- [freeCodeCamp Forum](https://forum.freecodecamp.org/) (Community)
+- [Google Digital Garage courses (Skillshop)](https://skillshop.exceedlms.com/student/catalog/list?category_ids=7879-google-digital-garage) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-nomad/building-a-remote-ready-skill?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Landing Location-independent Income
+
+Applying to remote jobs or pitching freelance clients while still living at home, then delivering the work fully online. You prove that your income does not depend on where you sit.
+
+**Typical time:** 2–4 months · **Done when:** A signed remote contract or three months of remote income statements.
+
+**Resources:**
+
+- [Remote OK](https://remoteok.com/) (Tool)
+- [We Work Remotely](https://weworkremotely.com/) (Tool)
+- [Pieter Levels (@levelsio)](https://x.com/levelsio) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-nomad/landing-location-independent-income?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Stabilizing Finances and Logistics
+
+Building an emergency fund, sorting tax residency, travel health insurance, banking that works abroad, and reducing home obligations like leases and belongings. You produce a setup that lets you leave without breaking anything.
+
+**Typical time:** 2–3 months · **Done when:** A screenshot of a 3–6 month savings buffer plus an active nomad insurance policy.
+
+**Resources:**
+
+- [SafetyWing Nomad Insurance policy](https://safetywing.com/nomad-insurance/policy) (Doc)
+- [IRS Foreign Earned Income Exclusion](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion) (Doc)
+- [Wise multi-currency account](https://wise.com/us/account/) (Tool)
+- [IRS FEIE: Tax Home in Foreign Country](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-tax-home-in-foreign-country) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-nomad/stabilizing-finances-and-logistics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Testing a First Base Abroad
+
+Spending one or two months in a single destination while working full hours, handling time zones, wifi, coworking and visa rules (for example a tourist entry or a digital nomad visa where offered). You prove you can keep clients or your employer happy while living abroad.
+
+**Typical time:** 1–2 months · **Done when:** A stamped visa or entry record plus a month of on-time delivered work from abroad.
+
+**Resources:**
+
+- [EU Schengen Short-Stay Calculator](https://ec.europa.eu/assets/home/visa-calculator/calculator.htm?lang=en) (Tool)
+- [timeanddate Meeting Planner](https://www.timeanddate.com/worldclock/meeting.html) (Tool)
+- [Nomads.com (Nomad List)](https://nomads.com/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-nomad/testing-a-first-base-abroad?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Running a Sustainable Travel Rhythm
+
+Moving between bases at a pace that protects your work, planning routes around visa limits, costs and community, and refining routines, gear and income growth. You end with a repeatable lifestyle you can sustain for years.
+
+**Typical time:** 6–12 months · **Done when:** A travel log showing six-plus months across multiple countries with steady income records.
+
+**Resources:**
+
+- [The 4-Hour Workweek (Tim Ferriss)](https://fourhourworkweek.com/) (Book)
+- [Nomads.com (Nomad List)](https://nomads.com/) (Community)
+- [timeanddate World Clock](https://www.timeanddate.com/worldclock/) (Tool)
+- [EU Schengen Short-Stay Calculator](https://ec.europa.eu/assets/home/visa-calculator/calculator.htm?lang=en) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/digital-nomad/running-a-sustainable-travel-rhythm?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

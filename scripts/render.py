@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from roadlib import (  # noqa: E402
-    PAGES_URL, REPO_URL, SITE, UTM_GITHUB, UTM_PAGES, attribution_html, embed_card, embed_iframe, esc, md_text,
+    PAGES_URL, REPO_URL, RESOURCE_TYPE_LABELS, SITE, UTM_GITHUB, UTM_PAGES, attribution_html, embed_card, embed_iframe, esc, md_text,
     with_article, with_utm,
 )
 
@@ -90,13 +90,25 @@ def road_body(road, cat_label):
     for p in road["phases"]:
         lines.append(f"| {p['position']} | [{md_text(p['name'])}]({gh(p['url'])}) | {md_text(p['duration'] or '—')} | "
                      f"{md_text(p['done_when'] or '—')} |")
-    lines += ["", "## Free resources", ""]
-    if road["resources"]:
-        for r in road["resources"]:
-            kind = f"{r['type'].capitalize()}, " if r["type"] else ""
-            lines.append(f"- [{md_text(r['title'])}]({r['url']}) ({kind}phase {r['phase']})")
-    else:
-        lines.append(f"_None picked yet. The [full roadmap]({gh(road['url'])}) lists what each phase needs._")
+    lines += ["", "## Phase by phase"]
+    for p in road["phases"]:
+        lines += ["", f"### {p['position']}. {md_text(p['name'])}", ""]
+        if p["description"]:
+            lines += [md_text(p["description"]), ""]
+        facts = []
+        if p["duration"]:
+            facts.append(f"**Typical time:** {md_text(p['duration'])}")
+        if p["done_when"]:
+            facts.append(f"**Done when:** {md_text(p['done_when'])}")
+        if facts:
+            lines += [" · ".join(facts), ""]
+        if p["sticking_points"]:
+            lines += ["**Where people get stuck:**", ""] + [f"- {md_text(b)}" for b in p["sticking_points"]] + [""]
+        if p["resources"]:
+            lines += ["**Resources:**", ""] + [resource_line(r) for r in p["resources"]] + [""]
+        lines.append(f"[This phase on Road Mates →]({gh(p['url'])})")
+    if road["road_resources"]:
+        lines += ["", "## Resources for the whole road", ""] + [resource_line(r) for r in road["road_resources"]]
     lines += [
         "",
         "## Go deeper on Road Mates",
@@ -129,6 +141,13 @@ def road_body(road, cat_label):
         "</details>",
     ]
     return "\n".join(lines)
+
+
+def resource_line(r):
+    label = RESOURCE_TYPE_LABELS.get(r["type"] or "")
+    title = f"[{md_text(r['title'])}]({r['url']})" if r["url"] else md_text(r["title"])
+    tail = (f" ({label})" if label else "") + (f": {md_text(r['note'])}" if r["note"] else "")
+    return f"- {title}{tail}"
 
 
 def footer_body(road):
@@ -266,13 +285,17 @@ def copy_box(label, code, id_):
 </div>"""
 
 
+def resource_count(road):
+    return sum(len(p["resources"]) for p in road["phases"]) + len(road["road_resources"])
+
+
 def road_card(r):
     pages = lambda u: with_utm(u, UTM_PAGES)  # noqa: E731
     guide = f'<a href="{esc(pages(r["guide_url"]))}">How to become ↗</a>' if r["guide_url"] else ""
     return f"""<article class="card road" id="{r['slug']}">
   <h2><a href="{esc(pages(r['url']))}">{esc(r['title'])}</a></h2>
   <p class="summary">{esc(r['summary'])}</p>
-  <p class="meta"><span>{len(r['phases'])} phases</span>{'<span>Guide</span>' if r['guide_url'] else ''}{f"<span>{len(r['resources'])} free resources</span>" if r['resources'] else ''}</p>
+  <p class="meta"><span>{len(r['phases'])} phases</span>{'<span>Guide</span>' if r['guide_url'] else ''}{f"<span>{resource_count(r)} resources</span>" if resource_count(r) else ''}</p>
   <p class="actions"><a class="primary" href="{esc(pages(r['url']))}">Full roadmap ↗</a>{guide}<a href="embed.html#{r['slug']}">Embed</a><a href="{REPO_URL}/blob/main/roads/{r['slug']}.md">GitHub</a></p>
 </article>"""
 

@@ -17,11 +17,106 @@
 | 6 | [Applying and Interviewing for Roles](https://roadmates.co/roadmaps/ux-engineer/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 months | A signed offer letter for a UX engineer or design technologist role. |
 | 7 | [Shipping Production UI With Designers](https://roadmates.co/roadmaps/ux-engineer/shipping-production-ui-with-designers?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A merged pull request or release note for a design-system feature you owned in production. |
 
-## Free resources
+## Phase by phase
 
-- [freeCodeCamp Responsive Web Design Certification](https://www.freecodecamp.org/learn/responsive-web-design-v9/) (Course, phase 1)
-- [Figma Help Center: Courses and collections](https://help.figma.com/hc/en-us/sections/23691657321239-Courses-and-collections) (Course, phase 2)
-- [React Docs: Learn](https://react.dev/learn) (Doc, phase 3)
+### 1. Building HTML, CSS, JavaScript Fundamentals
+
+Working daily through semantic HTML, modern CSS layout (flexbox, grid), and vanilla JavaScript by rebuilding real web pages from screenshots. By the end, the person can turn a static design into a responsive, accessible page without a framework.
+
+**Typical time:** 2–3 months · **Done when:** A live link to three hand-coded responsive pages rebuilt from real-site screenshots.
+
+**Resources:**
+
+- [freeCodeCamp Responsive Web Design Certification](https://www.freecodecamp.org/learn/responsive-web-design-v9/) (Course)
+- [MDN Curriculum](https://developer.mozilla.org/en-US/curriculum/) (Doc)
+- [Kevin Powell on YouTube (CSS)](https://www.kevinpowell.co/youtube/) (Video)
+- [MDN Learn Web Development](https://developer.mozilla.org/en-US/docs/Learn_web_development) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ux-engineer/building-html-css-javascript-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Learning Design and Usability Principles
+
+Studying visual hierarchy, typography, spacing, interaction patterns, and usability heuristics while practicing in Figma. They redesign existing flows and run informal usability tests, producing annotated design files that explain decisions.
+
+**Typical time:** 1–2 months · **Done when:** A Figma file of a redesigned flow with usability test notes and rationale annotations.
+
+**Resources:**
+
+- [Figma Help Center: Courses and collections](https://help.figma.com/hc/en-us/sections/23691657321239-Courses-and-collections) (Course)
+- [Laws of UX, 2nd Edition (Jon Yablonski)](https://www.oreilly.com/library/view/laws-of-ux/9781098146955/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ux-engineer/learning-design-and-usability-principles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Building Components in a Framework
+
+Learning a component framework like React with TypeScript and building reusable, accessible UI components with states, variants, and keyboard support. The output is a small component library documented in Storybook and checked against WCAG.
+
+**Typical time:** 2–3 months · **Done when:** A public Storybook link for a self-built accessible component library.
+
+**Resources:**
+
+- [React Docs: Learn](https://react.dev/learn) (Doc)
+- [Storybook Tutorials](https://storybook.js.org/tutorials/) (Course)
+- [WAI-ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) (Doc)
+- [Inclusive Components (Heydon Pickering)](https://www.smashingmagazine.com/2019/12/inclusive-components-release/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ux-engineer/building-components-in-a-framework?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Prototyping Interactions in Code
+
+Shifting from static components to high-fidelity coded prototypes with animation, transitions, and realistic data that designers and users can actually click through. They take a design concept end to end, test it with users, and iterate based on findings.
+
+**Typical time:** 1–2 months · **Done when:** A deployed interactive prototype link plus a short write-up of test findings and iterations.
+
+**Resources:**
+
+- [An Interactive Guide to CSS Transitions](https://www.joshwcomeau.com/animation/css-transitions/) (Article)
+- [Josh W. Comeau](https://www.joshwcomeau.com/) (Person)
+- [Motion for React Docs](https://motion.dev/docs/react) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ux-engineer/prototyping-interactions-in-code?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Assembling Portfolio Case Studies
+
+Writing 2–3 case studies that show the bridge between design and engineering: the problem, design decisions, technical implementation, accessibility, and outcomes. The person polishes code repos and publishes a portfolio site that is itself a showcase of craft.
+
+**Typical time:** 1 month · **Done when:** A live portfolio site link with at least two complete design-to-code case studies.
+
+**Resources:**
+
+- [Building an Effective Dev Portfolio (Josh Comeau)](https://www.joshwcomeau.com/effective-portfolio/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ux-engineer/assembling-portfolio-case-studies?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Applying and Interviewing for Roles
+
+Targeting UX engineer, design technologist, and design-systems frontend roles, tailoring applications and practicing coding, portfolio walkthrough, and design critique interviews. Contributing to open-source design systems in parallel strengthens credibility.
+
+**Typical time:** 2–4 months · **Done when:** A signed offer letter for a UX engineer or design technologist role.
+
+**Resources:**
+
+- [GreatFrontEnd Front End System Design Playbook](https://www.greatfrontend.com/front-end-system-design-playbook/introduction) (Course)
+- [Front End Interview Handbook](https://github.com/yangshun/front-end-interview-handbook) (Doc)
+- [Tech Interview Handbook](https://www.techinterviewhandbook.org/) (Doc)
+- [GreatFrontEnd Front End Interview Playbook](https://www.greatfrontend.com/front-end-interview-playbook/introduction) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ux-engineer/applying-and-interviewing-for-roles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Shipping Production UI With Designers
+
+Working embedded with designers and engineers to build and maintain production components, design tokens, and prototypes. Over time they own pieces of the design system and measurably improve consistency, accessibility, or delivery speed.
+
+**Typical time:** 6–12 months · **Done when:** A merged pull request or release note for a design-system feature you owned in production.
+
+**Resources:**
+
+- [Front-End Developer Handbook 2024](https://github.com/FrontendMasters/front-end-handbook-2024) (Doc)
+- [Design Tokens Community Group](https://www.designtokens.org/) (Doc)
+- [Atomic Design (Brad Frost)](https://bradfrost.com/blog/post/atomic-design-book/) (Book)
+- [Design Systems Podcast](https://podcasts.apple.com/us/podcast/design-systems-podcast/id1491843793) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/ux-engineer/shipping-production-ui-with-designers?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

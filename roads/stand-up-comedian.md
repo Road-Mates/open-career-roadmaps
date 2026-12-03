@@ -15,11 +15,74 @@
 | 4 | [Working Paid Road Gigs](https://roadmates.co/roadmaps/stand-up-comedian/working-paid-road-gigs?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–4 years | A booking calendar or contracts showing recurring paid feature or host gigs. |
 | 5 | [Building Audience and Headlining](https://roadmates.co/roadmaps/stand-up-comedian/building-audience-and-headlining?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–5 years | A ticketed headline show listing or a released hour-long special or album. |
 
-## Free resources
+## Phase by phase
 
-- [Good One: A Podcast About Jokes (Vulture)](https://podcasts.apple.com/us/podcast/good-one/id1203393721) (Podcast, phase 1)
-- [Badslava Open Mic Listings](https://badslava.com/los-angeles-open-mics.php) (Tool, phase 2)
-- [Comedy Cellar USA YouTube Channel](https://www.youtube.com/channel/UCcmKHz6KWV7XHgQC2LZVzLQ) (Video, phase 3)
+### 1. Writing First Five Minutes
+
+Writing jokes daily in a notebook, watching live comedy, and shaping material into a tight first set. By the end you have a written, rehearsed five-minute set you can deliver from memory.
+
+**Typical time:** 1–2 months · **Done when:** A written five-minute set with a timed rehearsal recording.
+
+**Resources:**
+
+- [Born Standing Up – Steve Martin](https://www.simonandschuster.co.uk/books/Born-Standing-Up/Steve-Martin/9781847391483) (Book)
+- [Good One: A Podcast About Jokes (Vulture)](https://podcasts.apple.com/us/podcast/good-one/id1203393721) (Podcast)
+- [The Comedy Bible – Judy Carter](https://www.simonandschuster.com/books/The-Comedy-Bible/Judy-Carter/9780743201254) (Book)
+- [The Greg Dean Method (Step by Step to Stand-Up Comedy)](https://stand-upcomedy.com/the-greg-dean-method/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/stand-up-comedian/writing-first-five-minutes?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Grinding Open Mic Nights
+
+Performing at open mics several nights a week, recording every set, and cutting or rewriting what doesn't land. You produce a tested, reliable set where most bits consistently get laughs.
+
+**Typical time:** 1–2 years · **Done when:** Recordings from 50+ open mic sets showing consistent laughs on a core five.
+
+**Resources:**
+
+- [Badslava Open Mic Listings](https://badslava.com/los-angeles-open-mics.php) (Tool)
+- [The Comedian's Comedian Podcast – Stuart Goldsmith](https://podcasts.apple.com/us/podcast/the-comedians-comedian-podcast/id513734888) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/stand-up-comedian/grinding-open-mic-nights?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Booking Showcase and Guest Spots
+
+Stop relying only on open mics and start pitching bookers, running or co-producing your own shows, and getting guest spots at clubs. You build a tight 10–15 minutes and relationships that lead to repeat bookings.
+
+**Typical time:** 1–2 years · **Done when:** A clean video of a 10–15 minute set at a booked club or showcase.
+
+**Resources:**
+
+- [Comedy Cellar](https://www.comedycellar.com/)
+- [Comedy Cellar USA YouTube Channel](https://www.youtube.com/channel/UCcmKHz6KWV7XHgQC2LZVzLQ) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/stand-up-comedian/booking-showcase-and-guest-spots?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Working Paid Road Gigs
+
+Taking paid hosting and feature spots at clubs, colleges, and road gigs while expanding to 30+ minutes of polished material. You prove you can hold a paying room reliably night after night.
+
+**Typical time:** 2–4 years · **Done when:** A booking calendar or contracts showing recurring paid feature or host gigs.
+
+**Resources:**
+
+- [The Comedian's Comedian Podcast (British Comedy Guide)](https://www.comedy.co.uk/podcasts/comedians_comedian_podcast/) (Podcast)
+- [WTF with Marc Maron Podcast](https://podcasts.apple.com/us/podcast/wtf-with-marc-maron-podcast/id329875043) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/stand-up-comedian/working-paid-road-gigs?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Building Audience and Headlining
+
+Developing a full hour, releasing clips and podcasts to grow a following, and selling tickets under your own name. You produce a headline set that draws an audience and can be recorded as a special or album.
+
+**Typical time:** 2–5 years · **Done when:** A ticketed headline show listing or a released hour-long special or album.
+
+**Resources:**
+
+- [Dry Bar Comedy YouTube Channel](https://www.youtube.com/drybarcomedy) (Video)
+- [Good One Podcast on X](https://x.com/GoodOnePodcast) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/stand-up-comedian/building-audience-and-headlining?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

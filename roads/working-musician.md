@@ -16,11 +16,91 @@
 | 5 | [Stacking Diversified Income Streams](https://roadmates.co/roadmaps/working-musician/stacking-diversified-income-streams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A spreadsheet showing 3 consecutive months of music income covering your basic living costs. |
 | 6 | [Raising Rates and Expanding Reach](https://roadmates.co/roadmaps/working-musician/raising-rates-and-expanding-reach?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing, 1–3 years | A tax return or annual income statement showing music as your primary full-time income. |
 
-## Free resources
+## Phase by phase
 
-- [JustinGuitar Free Beginner Course](https://www.justinguitar.com/signup/free-beginner-course) (Course, phase 1)
-- [The New Music Business with Ari Herstand (podcast)](https://podcasts.apple.com/us/podcast/the-new-music-business-with-ari-herstand/id1499897111) (Podcast, phase 2)
-- [DIY Musician Podcast (CD Baby)](https://podcast.cdbaby.com/) (Podcast, phase 3)
+### 1. Building Core Playing Fundamentals
+
+Daily structured practice on your instrument or voice: technique, timing, reading or ear training, and learning a core repertoire of songs. By the end you can play a full set of material cleanly and in time without stopping.
+
+**Typical time:** 6–18 months · **Done when:** A recorded 30-minute unedited run-through of a full set, uploaded as a private video link.
+
+**Resources:**
+
+- [JustinGuitar Free Beginner Course](https://www.justinguitar.com/signup/free-beginner-course) (Course)
+- [musictheory.net Exercises (ear training, note reading, theory drills)](https://www.musictheory.net/exercises) (Tool)
+- [MuseScore (free notation software)](https://musescore.org/en) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/working-musician/building-core-playing-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Playing Open Mics and Jams
+
+You stop practicing alone and start performing in front of people at open mics, jam sessions, and informal gatherings, learning stage presence and how to play with others on the fly. You produce a network of local players and proof you can hold a room.
+
+**Typical time:** 3–6 months · **Done when:** Video of a live performance at a public open mic or jam with an audience visible.
+
+**Resources:**
+
+- [The New Music Business with Ari Herstand (podcast)](https://podcasts.apple.com/us/podcast/the-new-music-business-with-ari-herstand/id1499897111) (Podcast)
+- [Audacity (record and review your performances)](https://www.audacityteam.org/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/working-musician/playing-open-mics-and-jams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Assembling Gigging Act and Materials
+
+You form or join a band, duo, or solo act with a defined sound, then rehearse a sellable 2–3 hour set and create a press kit with live recordings, photos, and a booking page. By the end you have something a venue or client can evaluate and hire.
+
+**Typical time:** 2–4 months · **Done when:** A live electronic press kit (EPK) link with demo audio, photos, setlist, and contact info.
+
+**Resources:**
+
+- [How To Make It in the New Music Business by Ari Herstand](https://aristake.com/book-intro/) (Book)
+- [DIY Musician Podcast (CD Baby)](https://podcast.cdbaby.com/) (Podcast)
+- [Audacity (edit live recordings for your press kit)](https://www.audacityteam.org/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/working-musician/assembling-gigging-act-and-materials?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Booking First Paid Gigs
+
+Most of your time shifts to outreach: pitching bars, restaurants, weddings, private events, and offering to sub for other bands. You learn to negotiate fees, handle load-in and sound, and deliver reliably for paying clients.
+
+**Typical time:** 3–6 months · **Done when:** Invoices or payment records from at least 5 paid gigs.
+
+**Resources:**
+
+- [Indie on the Move venue and booking contact database](https://www.indieonthemove.com/venues) (Tool)
+- [Ari's Take (Ari Herstand)](https://aristake.com/author/) (Person)
+- [Berklee Music Business Foundations (Coursera)](https://www.coursera.org/learn/music-business-foundations) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/working-musician/booking-first-paid-gigs?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Stacking Diversified Income Streams
+
+You build a repeatable monthly calendar by combining regular residencies, private events, session or sub work, teaching lessons, and merch or streaming income. You track finances and drop low-paying work in favor of reliable, better-paying clients.
+
+**Typical time:** 1–2 years · **Done when:** A spreadsheet showing 3 consecutive months of music income covering your basic living costs.
+
+**Resources:**
+
+- [DIY Musician Podcast (CD Baby)](https://podcast.cdbaby.com/) (Podcast)
+- [BMI: Join as a Music Creator](https://www.bmi.com/join) (Doc)
+- [Berklee Music Business Specialization (Coursera)](https://www.coursera.org/specializations/music-business) (Course)
+- [ASCAP for Music Creators](https://www.ascap.com/music-creators) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/working-musician/stacking-diversified-income-streams?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Raising Rates and Expanding Reach
+
+With steady work established, you focus on raising your fee, getting agency or booker representation, touring regionally, or releasing original material to grow demand. You prove you can sustain a full-time living from music with rising income.
+
+**Typical time:** Ongoing, 1–3 years · **Done when:** A tax return or annual income statement showing music as your primary full-time income.
+
+**Resources:**
+
+- [All You Need to Know About the Music Business by Donald S. Passman](https://www.simonandschuster.co.uk/books/All-You-Need-to-Know-About-the-Music-Business/Donald-S-Passman/9781668011065) (Book)
+- [Indie on the Move (regional tour booking)](https://www.indieonthemove.com/home) (Tool)
+- [The New Music Business with Ari Herstand (podcast)](https://podcasts.apple.com/us/podcast/the-new-music-business-with-ari-herstand/id1499897111) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/working-musician/raising-rates-and-expanding-reach?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

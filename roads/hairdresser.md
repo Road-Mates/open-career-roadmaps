@@ -15,11 +15,78 @@
 | 4 | [Building a Personal Clientele](https://roadmates.co/roadmaps/hairdresser/building-a-personal-clientele?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A booking-system report showing a consistently full schedule and repeat-client rate. |
 | 5 | [Specializing and Raising Prices](https://roadmates.co/roadmaps/hairdresser/specializing-and-raising-prices?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–3 years | An online portfolio link showcasing specialty work alongside an updated price list. |
 
-## Free resources
+## Phase by phase
 
-- [Sam Villa Hair Tutorials (YouTube)](https://www.youtube.com/@samvillahair/videos) (Video, phase 1)
-- [City & Guilds Level 2 Diploma for Hair Professionals: Apprenticeship Logbook](https://www.cityandguilds.com/-/media/productdocuments/hairdressing/hairdressing/7002/additional_documents/7002-02-and--03-logbooks-only/7002-level-2-diploma-for-hair-professionals-hairdressing-apprenticeship-logbook-pdf.pdf) (Doc, phase 2)
-- [Modern Salon](https://www.modernsalon.com/) (Article, phase 3)
+### 1. Training in Cosmetology School
+
+Enrolling in a cosmetology program or apprenticeship and learning cutting, coloring, chemical services, sanitation and client safety on mannequins and classmates. By the end, the person has logged the required training hours set by their local regulator.
+
+**Typical time:** 9–12 months · **Done when:** A certificate of completion or transcript showing required training hours logged.
+
+**Resources:**
+
+- [Milady Standard Cosmetology (Milady official page)](https://www.milady.com/catalog/milady-standard-cosmetology) (Book)
+- [Sam Villa Hair Tutorials (YouTube)](https://www.youtube.com/@samvillahair/videos) (Video)
+- [Pivot Point Cosmetology Fundamentals](https://www.pivot-point.com/product-category/education/school-education/cosmetology/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hairdresser/training-in-cosmetology-school?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Passing the Licensing Exam
+
+Studying theory and rehearsing practical exam procedures, then sitting the required licensing or qualification assessment (e.g. a US state board exam or UK NVQ Level 2/3). The result is legal authorization to work on paying clients.
+
+**Typical time:** 1–3 months · **Done when:** A photo of the issued hairdressing license or national qualification certificate.
+
+**Resources:**
+
+- [City & Guilds Level 2 Diploma for Hair Professionals: Apprenticeship Logbook](https://www.cityandguilds.com/-/media/productdocuments/hairdressing/hairdressing/7002/additional_documents/7002-02-and--03-logbooks-only/7002-level-2-diploma-for-hair-professionals-hairdressing-apprenticeship-logbook-pdf.pdf) (Doc)
+- [California Board of Barbering and Cosmetology: Applicant Information](https://www.barbercosmo.ca.gov/applicants/index.shtml) (Doc)
+- [NIC Cosmetology Exam References](https://nictesting.org/wp-content/uploads/2020/03/NIC-References-3.1.2020.pdf) (Doc)
+- [NIC National Cosmetology Theory Exam Candidate Information Bulletin](https://prov-testing.github.io/nic_cib/cosmetology_national_theory_english.html) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hairdresser/passing-the-licensing-exam?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Assisting on the Salon Floor
+
+Working as an assistant or junior in a salon, shampooing, blow-drying, applying color under supervision and attending in-house technical classes. By the end, the person is signed off by senior stylists to take clients independently.
+
+**Typical time:** 6–18 months · **Done when:** A salon sign-off or written confirmation of promotion to stylist.
+
+**Resources:**
+
+- [Modern Salon](https://www.modernsalon.com/) (Article)
+- [Brad Mondo (YouTube)](https://www.youtube.com/bradmondo) (Video)
+- [Sam Villa Hair Tutorials (YouTube)](https://www.youtube.com/@samvillahair/videos) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hairdresser/assisting-on-the-salon-floor?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building a Personal Clientele
+
+Taking own clients, converting walk-ins into regulars, posting before-and-after work on social media and asking for rebookings and referrals. The output is a steadily booked column with a meaningful share of repeat clients.
+
+**Typical time:** 1–2 years · **Done when:** A booking-system report showing a consistently full schedule and repeat-client rate.
+
+**Resources:**
+
+- [Modern Salon Career](https://www.modernsalon.com/career) (Article)
+- [SUMM IT UP podcast (Summit Salon Business Center)](https://podcasts.apple.com/us/podcast/summ-it-up/id1585046656) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hairdresser/building-a-personal-clientele?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Specializing and Raising Prices
+
+Investing in advanced education in a niche such as balayage, curly hair, extensions or bridal, building a portfolio around it and raising rates accordingly. The person ends with a recognized specialty and premium pricing, ready to rent a chair or open a salon if desired.
+
+**Typical time:** 1–3 years · **Done when:** An online portfolio link showcasing specialty work alongside an updated price list.
+
+**Resources:**
+
+- [BTC Show Classes & Workshops](https://theshow.behindthechair.com/classes) (Course)
+- [Modern Salon Advanced Academies](https://www.modernsalon.com/page/21140/advanced-academies) (Doc)
+- [Guy Tang (YouTube)](https://www.youtube.com/@Guy_Tang) (Video)
+- [Curly Girl: The Handbook by Lorraine Massey](https://books.google.com/books/about/Curly_Girl.html?id=nlZaDwAAQBAJ) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/hairdresser/specializing-and-raising-prices?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -15,11 +15,77 @@
 | 4 | [Passing Licensing Examinations](https://roadmates.co/roadmaps/architect/passing-licensing-examinations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 1–2 years | A registration certificate or license number from your national or state architecture board. |
 | 5 | [Leading Projects End-to-end](https://roadmates.co/roadmaps/architect/leading-projects-end-to-end?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 3–5 years | Photos of a completed building where you were architect of record. |
 
-## Free resources
+## Phase by phase
 
-- [SketchUp Free (browser-based 3D modeling)](https://sketchup.trimble.com/en/plans-and-pricing/sketchup-free) (Tool, phase 1)
-- [MIT OCW: Basic Structural Design](https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/) (Course, phase 2)
-- [AIA: AXP Resources](https://www.aia.org/resource-center/axp-resources) (Doc, phase 3)
+### 1. Building a Design Portfolio
+
+Sketching, drawing, model-making, and studying buildings to assemble a portfolio of creative work. You end this phase with a portfolio strong enough to win admission to an accredited architecture program.
+
+**Typical time:** 6–12 months · **Done when:** An admission letter to an accredited architecture degree program.
+
+**Resources:**
+
+- [SketchUp Free (browser-based 3D modeling)](https://sketchup.trimble.com/en/plans-and-pricing/sketchup-free) (Tool)
+- [MIT OCW: Introduction to the History and Theory of Architecture](https://ocw.mit.edu/courses/4-605-introduction-to-the-history-and-theory-of-architecture-spring-2012/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/architect/building-a-design-portfolio?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Completing Accredited Design Studios
+
+Working through design studios, structures, building technology, and history coursework while producing increasingly complex building projects under critique. You finish with an accredited professional degree and a graduate portfolio of full building designs.
+
+**Typical time:** 4–6 years · **Done when:** A diploma from an accredited professional architecture degree program.
+
+**Resources:**
+
+- [MIT OCW: Basic Structural Design](https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/) (Course)
+- [MIT OCW: Architecture Studio: Building in Landscapes](https://ocw.mit.edu/courses/4-125-architecture-studio-building-in-landscapes-fall-2002/) (Course)
+- [MIT OCW: Architecture Studio: Intentions](https://ocw.mit.edu/courses/4-104-architecture-studio-intentions-spring-2005/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/architect/completing-accredited-design-studios?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Logging Supervised Practice Hours
+
+Working in an architecture firm under a licensed architect, producing construction drawings, coordinating consultants, and documenting experience across required practice areas. You finish with your regulator's experience requirement formally signed off (e.g. AXP in the US, Part 1/2 practical experience in the UK).
+
+**Typical time:** 2–3 years · **Done when:** A signed-off experience record from your licensing board or professional body.
+
+**Resources:**
+
+- [AIA: AXP Resources](https://www.aia.org/resource-center/axp-resources) (Doc)
+- [NCARB: Beginner's Guide to the Architectural Experience Program (AXP)](https://www.ncarb.org/blog/beginners-guide-to-ncarbs-architectural-experience-program-axp) (Doc)
+- [RIBA Plan of Work](https://www.riba.org/work/insights-and-resources/riba-plan-of-work/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/architect/logging-supervised-practice-hours?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Passing Licensing Examinations
+
+Studying codes, contracts, structures, and practice management, then sitting your jurisdiction's licensing exams (e.g. the ARE in the US or Part 3 in the UK). You end with official registration and the legal right to use the title architect.
+
+**Typical time:** 1–2 years · **Done when:** A registration certificate or license number from your national or state architecture board.
+
+**Resources:**
+
+- [NCARB: Architect Registration Examination (ARE) Overview](https://www.ncarb.org/pass-the-are) (Doc)
+- [ICC: Where to view the building codes for free](https://support.iccsafe.org/ht_kb/codes-faq/where-can-i-view-the-codes-for-free/) (Doc)
+- [Architects Registration Board (UK)](https://arb.org.uk/) (Doc)
+- [Young Architect (ARE prep and podcast)](https://youngarchitect.com/) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/architect/passing-licensing-examinations?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Leading Projects End-to-end
+
+Taking responsibility for whole projects: winning client trust, setting design direction, stamping drawings, managing budgets, and administering construction. You prove yourself by delivering completed, occupied buildings under your own name.
+
+**Typical time:** 3–5 years · **Done when:** Photos of a completed building where you were architect of record.
+
+**Resources:**
+
+- [Business of Architecture Podcast](https://podcasts.apple.com/us/podcast/business-of-architecture-podcast/id588987926) (Podcast)
+- [List of current AIA Contract Documents](https://learn.aiacontracts.com/articles/list-of-all-current-aia-contract-documents/) (Doc)
+- [The Architect's Handbook of Professional Practice (AIA/Wiley)](https://newsroom.wiley.com/press-releases/press-release-details/2013/The-Architects-Handbook-of-Professional-Practice-15th-Edition/default.aspx) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/architect/leading-projects-end-to-end?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

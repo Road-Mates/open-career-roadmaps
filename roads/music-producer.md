@@ -16,11 +16,89 @@
 | 5 | [Releasing and Building Audience](https://roadmates.co/roadmaps/music-producer/releasing-and-building-audience?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A streaming profile showing consistent releases and growing monthly listeners. |
 | 6 | [Landing Paid Production Work](https://roadmates.co/roadmaps/music-producer/landing-paid-production-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A signed production agreement, split sheet, or invoice for a paid placement. |
 
-## Free resources
+## Phase by phase
 
-- [Ableton Live Manual](https://help.ableton.com/hc/en-us/articles/206769450-Live-Manual) (Doc, phase 1)
-- [Andrew Huang (YouTube)](https://www.youtube.com/@andrewhuang) (Video, phase 2)
-- [Ableton: Learning Synths](https://www.ableton.com/en/blog/learn-synthesis-in-your-browser/) (Course, phase 3)
+### 1. Learning the DAW Basics
+
+Picking one DAW and working through tutorials on arrangement, MIDI programming, sampling, and stock plugins. By the end, the person can build a full beat or loop from scratch without looking up every step.
+
+**Typical time:** 1–2 months · **Done when:** A DAW project file of a complete 8–16 bar loop built from scratch.
+
+**Resources:**
+
+- [Ableton Live Manual](https://help.ableton.com/hc/en-us/articles/206769450-Live-Manual) (Doc)
+- [In The Mix (YouTube)](https://www.youtube.com/channel/UCl207GzD8x8RBTKyk1fFVEA) (Video)
+- [Ableton: Learn Music for Free in Your Browser (Learning Music)](https://www.ableton.com/en/blog/learn-music-in-your-browser/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/music-producer/learning-the-daw-basics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Finishing Tracks At Volume
+
+Stopping endless loop-tweaking and forcing full songs to completion, one or two per week, often by recreating reference tracks to learn structure. The output is a backlog of finished, arranged songs, imperfect but complete.
+
+**Typical time:** 4–8 months · **Done when:** A folder or SoundCloud playlist of 20+ finished, fully arranged tracks.
+
+**Resources:**
+
+- [Andrew Huang (YouTube)](https://www.youtube.com/@andrewhuang) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/music-producer/finishing-tracks-at-volume?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Training Mixing and Sound Design
+
+Shifting focus from quantity to quality, the person studies EQ, compression, gain staging, synthesis, and reference-matching, then remixes their own back catalog. They prove their mixes translate across headphones, car, and phone speakers.
+
+**Typical time:** 4–6 months · **Done when:** A before/after mix comparison of the same track, shared as a link.
+
+**Resources:**
+
+- [Mixing Secrets for the Small Studio (Mike Senior)](https://cambridge-mt.com/ms3/main/) (Book)
+- [Ableton: Learning Synths](https://www.ableton.com/en/blog/learn-synthesis-in-your-browser/) (Course)
+- [Dan Worrall (YouTube)](https://www.youtube.com/channel/UCQnz5mUTDkGwKvIQ9uyqiXw) (Video)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/music-producer/training-mixing-and-sound-design?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Collaborating With Other Artists
+
+Moving from solo production to working with vocalists, rappers, or instrumentalists, recording sessions, taking feedback, and handling stems and file exchange. The result is released songs credited to both the producer and other artists.
+
+**Typical time:** 3–6 months · **Done when:** A streaming link to a released track featuring an outside artist with producer credit.
+
+**Resources:**
+
+- [Splice: Tips for Exporting Stems to Collaborate](https://splice.com/blog/exporting-stems-collaboration-splice/) (Article)
+- [Ableton: Importing and Exporting Stems](https://help.ableton.com/hc/en-us/articles/360000843404-Importing-and-exporting-stems) (Doc)
+- [Recording Secrets for the Small Studio (Mike Senior)](https://cambridge-mt.com/rs2/main/) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/music-producer/collaborating-with-other-artists?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Releasing and Building Audience
+
+Running a consistent release schedule on streaming platforms, pitching to playlists, posting production content, and placing beats on marketplaces or sending packs to artists. The person proves listeners and artists are finding the work.
+
+**Typical time:** 6–12 months · **Done when:** A streaming profile showing consistent releases and growing monthly listeners.
+
+**Resources:**
+
+- [Ari's Take (Ari Herstand)](https://aristake.com/) (Article)
+- [Spotify for Artists: Pitching to Playlist Editors](https://support.spotify.com/us/artists/article/pitching-music-and-videos-to-playlist-editors/) (Doc)
+- [Spotify for Artists: Playlisting](https://artists.spotify.com/playlisting) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/music-producer/releasing-and-building-audience?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Landing Paid Production Work
+
+Converting reach into income through beat leases and sales, custom production for clients, placements, sync licensing, or label releases, while handling contracts, splits, and royalty registration. Success is recurring paid work rather than one-off sales.
+
+**Typical time:** 6–12 months · **Done when:** A signed production agreement, split sheet, or invoice for a paid placement.
+
+**Resources:**
+
+- [All You Need to Know About the Music Business (Donald Passman)](https://www.simonandschuster.co.uk/books/All-You-Need-to-Know-About-the-Music-Business/Donald-S-Passman/9781668011065) (Book)
+- [U.S. Copyright Office: Music Modernization FAQ](https://www.copyright.gov/music-modernization/faq.html) (Doc)
+- [U.S. Copyright Office: Music Modernization Act](https://www.copyright.gov/music-modernization/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/music-producer/landing-paid-production-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

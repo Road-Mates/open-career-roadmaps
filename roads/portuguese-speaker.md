@@ -15,11 +15,77 @@
 | 4 | [Immersing in Native-speed Media](https://roadmates.co/roadmaps/portuguese-speaker/immersing-in-native-speed-media?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 4–6 months | Log of 150+ hours of Portuguese media watched or listened to without native-language subtitles. |
 | 5 | [Living and Working in Portuguese](https://roadmates.co/roadmaps/portuguese-speaker/living-and-working-in-portuguese?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | Official proficiency certificate (e.g., CELPE-Bras or CAPLE) at B2 level or higher. |
 
-## Free resources
+## Phase by phase
 
-- [Anki (free spaced-repetition flashcards)](https://github.com/ankitects/anki) (Tool, phase 1)
-- [Conjuguemos: practice all Portuguese verb tenses](https://conjuguemos.com/verb/homework/100) (Tool, phase 2)
-- [Tandem language exchange](https://tandem.net/) (Tool, phase 3)
+### 1. Drilling Sounds and Core Vocabulary
+
+Learning Portuguese pronunciation (nasal vowels, reduced vowels), choosing a variety (Brazilian or European), and drilling the 1,000 most common words with spaced repetition. By the end, you can read simple sentences aloud correctly and recognize basic words by ear.
+
+**Typical time:** 1–2 months · **Done when:** Screenshot of a spaced-repetition deck showing 1,000+ mature Portuguese cards.
+
+**Resources:**
+
+- [Anki (free spaced-repetition flashcards)](https://github.com/ankitects/anki) (Tool)
+- [Speak Portugal (YouTube)](https://www.youtube.com/channel/UCCDbVCjJSFvDuamzZ1tZgJw) (Video)
+- [Forvo pronunciation guide (native-speaker audio)](https://forvo.com/pronounce/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/portuguese-speaker/drilling-sounds-and-core-vocabulary?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Building Grammar Through Structured Study
+
+Working through a course or textbook covering present, past (preterite vs imperfect), future, ser/estar, pronouns, and the subjunctive basics, while doing daily written exercises. You produce short written paragraphs about your life and get them corrected.
+
+**Typical time:** 3–4 months · **Done when:** A notebook or doc of 30+ corrected Portuguese paragraphs covering major tenses.
+
+**Resources:**
+
+- [Conjuguemos: practice all Portuguese verb tenses](https://conjuguemos.com/verb/homework/100) (Tool)
+- [Dicionário Priberam da Língua Portuguesa](https://dicionario.priberam.org/) (Tool)
+- [FSI Portuguese Courses (free)](https://www.fsi-language-courses.org/portuguese/) (Course)
+- [Ponto de Encontro: Portuguese as a World Language (Pearson)](https://www.pearson.com/en-us/subject-catalog/p/ponto-de-encontro-portuguese-as-a-world-language/P200000000043/9780137614080) (Book)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/portuguese-speaker/building-grammar-through-structured-study?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Speaking With Live Tutors
+
+Shifting from solo study to regular spoken conversations with tutors or exchange partners, several times a week, forcing yourself to produce speech in real time. By the end, you can hold a 30-minute conversation on everyday topics without switching to another language.
+
+**Typical time:** 3–6 months · **Done when:** Recording of a 30-minute unscripted conversation in Portuguese.
+
+**Resources:**
+
+- [Tandem language exchange](https://tandem.net/) (Tool)
+- [Speaking Brazilian free resources](https://www.speakingbrazilian.com/free-resources/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/portuguese-speaker/speaking-with-live-tutors?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Immersing in Native-speed Media
+
+Consuming large volumes of native content — podcasts, TV series, YouTube, novels — without subtitles in your own language, and shadowing speech to absorb rhythm and slang. You prove you can follow native media and discussions at natural speed.
+
+**Typical time:** 4–6 months · **Done when:** Log of 150+ hours of Portuguese media watched or listened to without native-language subtitles.
+
+**Resources:**
+
+- [RTP Play (free Portuguese public TV and radio)](https://www.rtp.pt/play/) (Tool)
+- [Speaking Brazilian Podcast](https://podcasts.apple.com/us/podcast/speaking-brazilian-podcast/id1282188788) (Podcast)
+- [Practice Portuguese Podcast (European Portuguese)](https://podcasts.apple.com/us/podcast/practice-portuguese/id599326719) (Podcast)
+- [Café Brasil podcast](https://open.spotify.com/show/7eMfWoLIa0E60OzustCxM9) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/portuguese-speaker/immersing-in-native-speed-media?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Living and Working in Portuguese
+
+Using Portuguese for real-life tasks: traveling or living in a Portuguese-speaking region, doing work, volunteering, or handling bureaucracy in the language, and refining accuracy on complex topics. You end by validating your level with an official exam such as CELPE-Bras or CAPLE at B2–C1.
+
+**Typical time:** 6–12 months · **Done when:** Official proficiency certificate (e.g., CELPE-Bras or CAPLE) at B2 level or higher.
+
+**Resources:**
+
+- [Celpe-Bras official commented task booklet (INEP)](https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/caderno_tarefas_comentadas_celpebras_edicao_2019_2_segunda_edicao.pdf) (Doc)
+- [Celpe-Bras Exam information (Georgetown)](https://spanport.georgetown.edu/celpe-bras-exam/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/portuguese-speaker/living-and-working-in-portuguese?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

@@ -16,11 +16,80 @@
 | 5 | [Applying and Landing Work](https://roadmates.co/roadmaps/animator/applying-and-landing-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 2–6 months | A signed offer letter or freelance contract for paid animation work. |
 | 6 | [Delivering Shots in Production](https://roadmates.co/roadmaps/animator/delivering-shots-in-production?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–12 months | A screen credit or released project listing the person as animator. |
 
-## Free resources
+## Phase by phase
 
-- [Blender (free 3D animation software)](https://www.blender.org/download/) (Tool, phase 1)
-- [Animation Mentor – 11 Second Club resource](https://www.animationmentor.com/resources/11-second-club/) (Article, phase 2)
-- [11 Second Club – Monthly Character Animation Competition](https://www.11secondclub.com/home/FAQ) (Community, phase 3)
+### 1. Drilling Core Animation Principles
+
+Working through classic exercises like bouncing balls, pendulums, and flour sacks in a chosen tool (2D or 3D) to internalize timing, spacing, squash and stretch, and arcs. By the end, the person can produce short tests that read clearly without feedback.
+
+**Typical time:** 2–4 months · **Done when:** A reel of 5–8 principle exercises (ball bounce, pendulum, sack jump) posted as a video link.
+
+**Resources:**
+
+- [The Animator's Survival Kit – Richard Williams](https://openlibrary.org/books/OL24424817M/The_animator's_survival_kit) (Book)
+- [Blender (free 3D animation software)](https://www.blender.org/download/) (Tool)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/animator/drilling-core-animation-principles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Animating Body Mechanics
+
+Shifting from objects to characters: walk cycles, runs, jumps, lifts, and weight shifts using rigs or drawn figures, studying reference footage and getting critique. Produces believable full-body motion with clear weight and balance.
+
+**Typical time:** 3–6 months · **Done when:** A video link showing a walk cycle, a run, and one heavy-lift or jump shot with believable weight.
+
+**Resources:**
+
+- [Animation Mentor – 11 Second Club resource](https://www.animationmentor.com/resources/11-second-club/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/animator/animating-body-mechanics?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Acting and Dialogue Shots
+
+Moving into performance: animating characters thinking, emoting, and lip-syncing to audio clips, planning shots with thumbnails and acted reference. Produces polished shots that convey personality and intent.
+
+**Typical time:** 3–6 months · **Done when:** A finished dialogue shot with lip-sync and acting choices, uploaded as a video link.
+
+**Resources:**
+
+- [11 Second Club – Monthly Character Animation Competition](https://www.11secondclub.com/home/FAQ) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/animator/acting-and-dialogue-shots?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Building a Targeted Demo Reel
+
+Stopping practice exercises and instead producing and polishing 3–5 portfolio-grade shots aimed at a specific niche (feature, games, TV, motion design), then cutting them into a tight reel under 90 seconds. Gathers critique from working animators and iterates.
+
+**Typical time:** 3–5 months · **Done when:** A public link to a sub-90-second demo reel tailored to one animation niche.
+
+**Resources:**
+
+- [The Animation Podcast (Apple Podcasts)](https://podcasts.apple.com/gb/podcast/animation-podcast/id73331075) (Podcast)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/animator/building-a-targeted-demo-reel?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Applying and Landing Work
+
+Sending the reel to studios, applying to internships, mentorship programs, or freelance gigs, networking at festivals and online communities, and completing animation tests. Ends with a paid role or contract on a real production.
+
+**Typical time:** 2–6 months · **Done when:** A signed offer letter or freelance contract for paid animation work.
+
+**Resources:**
+
+- [Annecy Festival – Mifa (animation market)](https://www.annecyfestival.com/en/the-mifa/mifa-presentation) (Community)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/animator/applying-and-landing-work?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Delivering Shots in Production
+
+Animating assigned shots to director and lead feedback under production deadlines, working within a pipeline and team style. Proves the person can hit quota and quality consistently on a shipped project.
+
+**Typical time:** 6–12 months · **Done when:** A screen credit or released project listing the person as animator.
+
+**Resources:**
+
+- [The Animation Guild – FAQs](https://animationguild.org/faqs/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/animator/delivering-shots-in-production?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 

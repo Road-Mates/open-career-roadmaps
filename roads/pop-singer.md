@@ -17,11 +17,103 @@
 | 6 | [Building Professional Team Deals](https://roadmates.co/roadmaps/pop-singer/building-professional-team-deals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | 6–18 months | A signed management, label, or publishing contract, or a tour date listing. |
 | 7 | [Touring and Sustaining Releases](https://roadmates.co/roadmaps/pop-singer/touring-and-sustaining-releases?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps) | Ongoing | A published tour schedule or a released album or EP page. |
 
-## Free resources
+## Phase by phase
 
-- [10 Minute Vocal Workout for Singers – Cheryl Porter](https://www.youtube.com/watch?v=6tbii7Azhzg) (Video, phase 1)
-- [Audacity (free audio recorder/editor)](https://audio.com/download/audacity) (Tool, phase 2)
-- [Berklee Songwriting Specialization (Coursera)](https://www.coursera.org/specializations/songwriting) (Course, phase 3)
+### 1. Training Voice Daily Fundamentals
+
+Working with a vocal coach and practicing daily on breath support, pitch, range, and healthy technique, while learning basic music theory. By the end, the person can sing pop songs in tune with consistent tone and no strain.
+
+**Typical time:** 6–12 months · **Done when:** A raw, unedited video of you singing a full pop cover live in tune.
+
+**Resources:**
+
+- [10 Minute Vocal Workout for Singers – Cheryl Porter](https://www.youtube.com/watch?v=6tbii7Azhzg) (Video)
+- [Cheryl Porter Vocal Coach (YouTube)](https://www.youtube.com/channel/UCiuFR-m7cy1GW-JMMYBd1TQ) (Video)
+- [musictheory.net Ear & Theory Trainers](https://www.musictheory.net/tools) (Tool)
+- [musictheory.net Lessons](https://www.musictheory.net/) (Course)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pop-singer/training-voice-daily-fundamentals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 2. Posting Covers and Performing
+
+Recording and posting covers regularly on social platforms and playing open mics or local gigs to build stage presence and find a distinctive vocal style. The output is a body of public performances and early audience feedback.
+
+**Typical time:** 6–12 months · **Done when:** A social profile link showing 20+ posted covers or performances.
+
+**Resources:**
+
+- [Audacity (free audio recorder/editor)](https://audio.com/download/audacity) (Tool)
+- [Ari's Take – Advice for the New Music Business](https://aristake.com/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pop-singer/posting-covers-and-performing?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 3. Writing and Co-writing Originals
+
+Shifting from covers to creating original songs, either writing solo or in sessions with producers and topliners, and recording demos. By the end, there is a catalog of original songs that define a clear artist sound and identity.
+
+**Typical time:** 6–12 months · **Done when:** A private folder or playlist of 10+ original song demos.
+
+**Resources:**
+
+- [Berklee Songwriting Specialization (Coursera)](https://www.coursera.org/specializations/songwriting) (Course)
+- [Pat Pattison (Berklee lyric writing professor)](https://www.patpattison.com/bio) (Person)
+- [Song Exploder Podcast](https://podcasts.apple.com/us/podcast/song-exploder/id788236947) (Podcast)
+- [Join BMI as a Songwriter](https://www.bmi.com/join) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pop-singer/writing-and-co-writing-originals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 4. Releasing Professional Original Singles
+
+Producing, mixing, and mastering the strongest songs, then distributing them to streaming platforms with cover art, a release plan, and short-form promo content. The result is a released catalog with measurable listener data.
+
+**Typical time:** 6–12 months · **Done when:** A streaming platform artist profile link with 3+ released singles.
+
+**Resources:**
+
+- [BMI Music Creators Resources](https://www.bmi.com/creators) (Doc)
+- [Spotify for Artists: Pitching to Playlist Editors](https://support.spotify.com/us/artists/article/pitching-music-and-videos-to-playlist-editors/) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pop-singer/releasing-professional-original-singles?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 5. Growing Audience Through Promotion
+
+Running consistent content campaigns, pitching to playlists and blogs, collaborating with other artists, and headlining or opening shows to convert listeners into fans. The person proves there is real, growing demand for their music.
+
+**Typical time:** 1–2 years · **Done when:** A screenshot of streaming analytics showing 10,000+ monthly listeners.
+
+**Resources:**
+
+- [Bandsintown for Artists: Defining Fan Demographics](https://www.artists.bandsintown.com/blog/how-to-market-better-by-defining-fan-demographics) (Article)
+- [How To Make It in the New Music Business (Ari Herstand)](https://aristake.com/book-intro/) (Book)
+- [Spotify for Artists Playlisting](https://artists.spotify.com/playlisting) (Doc)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pop-singer/growing-audience-through-promotion?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 6. Building Professional Team Deals
+
+Using traction to sign with a manager, booking agent, and possibly a label or publishing deal, or setting up a sustainable independent business. The person now earns income from music through releases, touring, and licensing.
+
+**Typical time:** 6–18 months · **Done when:** A signed management, label, or publishing contract, or a tour date listing.
+
+**Resources:**
+
+- [All You Need to Know About the Music Business (Donald Passman)](https://www.simonandschuster.co.uk/books/All-You-Need-to-Know-About-the-Music-Business/Donald-S-Passman/9781668011065) (Book)
+- [Ari Herstand](https://aristake.com/author/) (Person)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pop-singer/building-professional-team-deals?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
+
+### 7. Touring and Sustaining Releases
+
+Running a regular cycle of album or EP releases, tours, press, and brand work as a full-time career. The person proves they can sustain and grow a career over multiple release cycles.
+
+**Typical time:** Ongoing · **Done when:** A published tour schedule or a released album or EP page.
+
+**Resources:**
+
+- [Pollstar (concert industry news)](https://x.com/Pollstar)
+- [Ari's Take Q&A: Streaming, Royalties and Sync](https://aristake.com/ari-answers-4/) (Article)
+
+[This phase on Road Mates →](https://roadmates.co/roadmaps/pop-singer/touring-and-sustaining-releases?utm_source=github&utm_medium=referral&utm_campaign=open-roadmaps)
 
 ## Go deeper on Road Mates
 
