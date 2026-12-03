@@ -189,10 +189,10 @@ def readme_blocks(data):
         f'  <a href="#the-roadmaps"><img src="{badge("phases", n_phases, "b8975a")}" alt="{n_phases} phases"></a>',
         f'  <a href="LICENSE"><img src="{badge("content", "CC%20BY%204.0", "3e5c6b")}" alt="Content: CC BY 4.0"></a>',
         f'  <a href="CONTRIBUTING.md"><img src="{badge("PRs", "welcome", "2ea043")}" alt="PRs welcome"></a>',
-        f'  <a href="{with_utm(SITE, UTM_GITHUB)}"><img src="{badge("built%20by", "Road%20Mates", "0d0b09")}" alt="Built by Road Mates"></a>',
+        f'  <a href="{with_utm(SITE + '/', UTM_GITHUB)}"><img src="{badge("built%20by", "Road%20Mates", "0d0b09")}" alt="Built by Road Mates"></a>',
         "</p>",
         "",
-        f'<p align="center"><b>{len(roads)} careers, {n_phases} phases.</b> For every phase: what you do, how long it '
+        f'<p align="center"><b>{len(roads)} careers, {n_phases:,} phases.</b> For every phase: what you do, how long it '
         "typically takes, and the proof that shows it's done.</p>",
     ])
     jump = " · ".join(f"[{md_text(c['label'])}](#{gh_anchor(c['label'])}) ({c['roads']})" for c in cats)
@@ -202,7 +202,7 @@ def readme_blocks(data):
         for r in (r for r in roads if r["category"] == c["slug"]):
             last = r["phases"][-1]["done_when"] or "—"
             parts.append(f"| [{md_text(r['title'])}](roads/{r['slug']}.md) | {len(r['phases'])} | {md_text(last)} | "
-                         f"[roadmates.co ↗]({with_utm(r['url'], UTM_GITHUB)}) |")
+                         f"[Open ↗]({with_utm(r['url'], UTM_GITHUB)}) |")
         parts += ["", '<p align="right"><a href="#the-roadmaps">back to the index ↑</a></p>', ""]
     return {"stats": stats, "index": "\n".join(parts)}
 
@@ -233,7 +233,7 @@ def page(title, description, body, rel_root="", canonical_path=""):
       <a href="{rel_root}index.html#categories">Categories</a>
       <a href="{rel_root}embed.html">Embed</a>
       <a href="{REPO_URL}">GitHub</a>
-      <a class="nav-cta" href="{with_utm(SITE, UTM_PAGES)}">Road Mates ↗</a>
+      <a class="nav-cta" href="{with_utm(SITE + '/', UTM_PAGES)}">Road Mates ↗</a>
     </nav>
   </div>
 </header>
@@ -243,7 +243,7 @@ def page(title, description, body, rel_root="", canonical_path=""):
 <footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <p class="foot-brand">Built by <a href="{with_utm(SITE, UTM_PAGES)}">Road Mates</a></p>
+      <p class="foot-brand">Built by <a href="{with_utm(SITE + '/', UTM_PAGES)}">Road Mates</a></p>
       <p class="muted">Type who you want to become and get a phase-by-phase roadmap to get there. Walk it with a coach and people on the same road. Free to start.</p>
     </div>
     <div>
@@ -270,7 +270,7 @@ def road_card(r):
     return f"""<article class="card road" id="{r['slug']}">
   <h2><a href="{esc(pages(r['url']))}">{esc(r['title'])}</a></h2>
   <p class="summary">{esc(r['summary'])}</p>
-  <p class="meta"><span>{len(r['phases'])} phases</span>{'<span>Full guide</span>' if r['guide_url'] else ''}{f"<span>{len(r['resources'])} free resources</span>" if r['resources'] else ''}</p>
+  <p class="meta"><span>{len(r['phases'])} phases</span>{'<span>Guide</span>' if r['guide_url'] else ''}{f"<span>{len(r['resources'])} free resources</span>" if r['resources'] else ''}</p>
   <p class="actions"><a class="primary" href="{esc(pages(r['url']))}">Full roadmap ↗</a>{guide}<a href="embed.html#{r['slug']}">Embed</a><a href="{REPO_URL}/blob/main/roads/{r['slug']}.md">GitHub</a></p>
 </article>"""
 
